@@ -15,3 +15,7 @@ A small set of available resources.
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
 * [R Graphics Cookbook](https://r-graphics.org/). Winston Chang. 
+
+***
+
+Updated: 01/23/2022 (C. Lizarraga)
