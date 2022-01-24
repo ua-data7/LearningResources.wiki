@@ -13,4 +13,4 @@ A small collection about Data Science.
 
 ***
 
-University of Arizona. Data Science Initiative, 2022.
+Updated: 01/23/2022 (C. Lizarraga)
