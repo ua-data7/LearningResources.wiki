@@ -15,4 +15,4 @@ A curated list of common datasets used in data science.
 
 ***
 
-University of Arizona. Data Science Initiative, 2022.
+Updated: 01/23/2022 (C. Lizarraga)
