@@ -1,7 +1,5 @@
 
-
-![Reproducible Research](https://assets.pubpub.org/nhj7uiul/71606930028757.png)
-
+<img src="https://assets.pubpub.org/nhj7uiul/71606930028757.png" width="512">
 
 A small list of available resources.
 
