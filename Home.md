@@ -10,6 +10,10 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Python Programming Language](https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language)
 * [R Programming Language](https://github.com/ua-data7/LearningResources/wiki/R-Programming-Language) 
 
+
+***
+
+
 * [General Data Science](https://github.com/ua-data7/LearningResources/wiki/General-Data-Science)
 * [Machine Learning](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
 * [Probability & Statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
