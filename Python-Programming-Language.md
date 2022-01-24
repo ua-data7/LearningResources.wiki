@@ -10,3 +10,7 @@ A list of some available online resources.
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
 * [Python for Data Analysis, 3rd Edition](https://wesmckinney.com/book/). Wes McKinney.
 * [Python Programming and Numerical Methods: A guide for Engineers and Scientists](https://pythonnumericalmethods.berkeley.edu/notebooks/Index.html). Qingkai Kong, Timmy Siauw and Alexandre Bayen.
+
+***
+
+Updated: 01/23/2022 (C. Lizarraga)
