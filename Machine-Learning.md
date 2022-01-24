@@ -27,4 +27,4 @@ Available resources online.
 
 ***
 
-University of Arizona. Data Science Initiative, 2022.
+Updated: 01/23/2022 (C. Lizarraga)
