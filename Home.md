@@ -22,7 +22,14 @@ Here you will find a collection of digital resources for helping to learn about 
 
 ***
 
+### Training Workshops & Events
+
+* [Events Calendar](https://datascience.arizona.edu/calendar)
+* [UA DATA7 Workshops](https://github.com/ua-data7/Workshops/wiki)
+
+***
+
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 01/23/2022 (C. Lizarraga)
+Last update: 01/27/2022 (C. Lizarraga)
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
