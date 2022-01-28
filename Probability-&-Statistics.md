@@ -12,11 +12,12 @@ A list of some available resources.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
 * [Practical Statistics for Data Scientists](https://github.com/gedeck/practical-statistics-for-data-scientists). Peter Bruce, Andrew Bruce, and Peter Gedeck.
+* [Regression and Other Stories](https://avehtari.github.io/ROS-Examples/index.html) by Andrew Gelman, Jennifer Hill, and Aki Vehtari. 
 * [Bayesian Statistics using Julia and Turing](https://storopoli.io/Bayesian-Julia/). José Eduardo Storopoli.
 * [Think Bayes 2nd. Ed. ](http://allendowney.github.io/ThinkBayes2/). Allen B. Downey.
 
 
 ***
 
-Updated: 01/23/2022 (C. Lizarraga)
+Updated: 01/28/2022 (C. Lizarraga)
 
