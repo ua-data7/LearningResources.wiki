@@ -11,6 +11,7 @@
 * [Scientific Visualization. Python + Matplotlib](https://hal.inria.fr/hal-03427242/document). Nicolas Rougier.
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
 * [Python for Data Analysis, 3rd Edition](https://wesmckinney.com/book/). Wes McKinney.
+* [Introduction to Scientific Computing with Python](https://github.com/jrjohansson/scientific-python-lectures/blob/master/Scientific-Computing-with-Python.pdf). Robert Johansson.
 * [Python Programming and Numerical Methods: A guide for Engineers and Scientists](https://pythonnumericalmethods.berkeley.edu/notebooks/Index.html). Qingkai Kong, Timmy Siauw and Alexandre Bayen.
 
 ***
