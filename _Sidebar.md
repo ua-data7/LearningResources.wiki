@@ -15,6 +15,10 @@
 
 
 ***
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 University of Arizona. Data Science Initiative, 2022.
 
 <img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
