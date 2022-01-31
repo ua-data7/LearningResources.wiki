@@ -31,7 +31,7 @@ Available resources online.
 
 ***
 
-### Jupyter Notebooks.
+### Jupyter Notebooks Examples.
 
 * [Scikit-Learn Tutorial](https://nbviewer.org/github/jakevdp/sklearn_tutorial/blob/master/notebooks/Index.ipynb). Jake VanderPlas.
 
