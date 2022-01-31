@@ -1,8 +1,10 @@
 ![Python](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/240px-Python-logo-notext.svg.png)
 
-A list of some available online resources.
+**A list of some available online resources.**
 
 ***
+
+### Online books.
 
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
@@ -13,4 +15,11 @@ A list of some available online resources.
 
 ***
 
-Updated: 01/23/2022 (C. Lizarraga)
+### Jupyter Notebooks Examples.
+
+* [Numerical Python](https://jrjohansson.github.io/numericalpython.html). Robert Johansson. 
+
+***
+
+
+Updated: 01/30/2022 (C. Lizarraga)
