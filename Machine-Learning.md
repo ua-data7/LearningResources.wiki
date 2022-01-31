@@ -6,6 +6,7 @@ Available resources online.
 
 ***
 
+### Books online.
 
 * [Patterns, Predictions and Actions. A history about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong. 
@@ -30,4 +31,12 @@ Available resources online.
 
 ***
 
-Updated: 01/28/2022 (C. Lizarraga)
+### Jupyter Notebooks.
+
+* [Scikit-Learn Tutorial](https://nbviewer.org/github/jakevdp/sklearn_tutorial/blob/master/notebooks/Index.ipynb). Jake VanderPlas.
+
+
+***
+
+
+Updated: 01/30/2022 (C. Lizarraga)
