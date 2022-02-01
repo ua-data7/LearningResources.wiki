@@ -6,7 +6,7 @@
 
 ### Online Books.
 
-[R to Python. Thoughts of an R Programmer Learning Python.](https://medmatix.github.io/RPythonBook/)
+[R to Python. Thoughts of an R Programmer Learning Python.](https://medmatix.github.io/RPythonBook/). David A. York, 2018.
 
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
