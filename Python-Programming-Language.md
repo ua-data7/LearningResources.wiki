@@ -6,6 +6,8 @@
 
 ### Online Books.
 
+[R to Python. Thoughts of an R Programmer Learning Python.](https://medmatix.github.io/RPythonBook/)
+
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
 * [Scientific Visualization. Python + Matplotlib](https://hal.inria.fr/hal-03427242/document). Nicolas Rougier.
@@ -23,4 +25,4 @@
 ***
 
 
-Updated: 01/30/2022 (C. Lizarraga)
+Updated: 02/01/2022 (C. Lizarraga)
