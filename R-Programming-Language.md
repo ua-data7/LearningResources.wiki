@@ -18,4 +18,10 @@ A small set of available resources.
 
 ***
 
+### R Cheat Sheets
+
+* [Tidyverse for Beginners](https://datacamp-community-prod.s3.amazonaws.com/c1fae72f-d2d7-4646-9dce-dd0f8fb5c5e8)
+
+***
+
 Updated: 01/23/2022 (C. Lizarraga)
