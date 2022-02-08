@@ -35,7 +35,9 @@ Available resources online.
 
 * [Scikit-Learn Tutorial](https://nbviewer.org/github/jakevdp/sklearn_tutorial/blob/master/notebooks/Index.ipynb). Jake VanderPlas.
 
+### Other
 
+* [Machine Learning Glossary ](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 ***
 
 
