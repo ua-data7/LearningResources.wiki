@@ -19,7 +19,6 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Probability & Statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
 * [Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Reproducible-Research)
 
-
 ***
 
 ### Training Workshops & Events
