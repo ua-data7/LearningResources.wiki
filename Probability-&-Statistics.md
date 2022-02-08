@@ -19,5 +19,11 @@ A list of some available resources.
 
 ***
 
+### Other
+
+* [Probability Cheat Sheet (PDF)](https://github.com/wzchen/probability_cheatsheet/blob/master/probability_cheatsheet.pdf)
+
+***
+
 Updated: 01/28/2022 (C. Lizarraga)
 
