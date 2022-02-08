@@ -22,6 +22,7 @@ A list of some available resources.
 ### Other
 
 * [Probability Cheat Sheet (PDF)](https://github.com/wzchen/probability_cheatsheet/blob/master/probability_cheatsheet.pdf)
+* [Probability and Statistics Sheet Cheats](https://stanford.edu/~shervine/teaching/cme-106/cheatsheet-statistics)
 
 ***
 
