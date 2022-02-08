@@ -1,1 +1,1 @@
-University of Arizona.  Data Science Initiative 2022.
+University of Arizona.  Data Science Institute, 2022.
