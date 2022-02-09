@@ -1,5 +1,5 @@
 
-# Welcome to the Learning Resources Wiki!
+# Welcome to the Data Science Learning Resources Wiki!
 
 ![](https://github.com/trekhleb/homemade-machine-learning/blob/master/images/machine-learning-map.png)
 
