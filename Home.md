@@ -10,6 +10,11 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Python Programming Language](https://github.com/ua-data7/LearningResources/wiki/Python-Programming-Language)
 * [R Programming Language](https://github.com/ua-data7/LearningResources/wiki/R-Programming-Language) 
 
+***
+
+* [UNIX/Linux Command Line Interface (CLI)](https://github.com/ua-data7/LearningResources/wiki/Command-Line-Interface-(CLI))
+* Github
+* Github Pages
 
 ***
 
