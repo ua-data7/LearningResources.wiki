@@ -5,7 +5,7 @@ A list of some available resources.
 
 ***
 
-
+* [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
 * [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
 * [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [An Introduction to Statistical Learning](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/index.html). Gareth James, Daniela Witten, Trevor Hastie and Rob Tibshirani.
@@ -26,5 +26,5 @@ A list of some available resources.
 
 ***
 
-Updated: 01/28/2022 (C. Lizarraga)
+Updated: 02/17/2022 (C. Lizarraga)
 
