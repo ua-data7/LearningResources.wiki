@@ -13,8 +13,6 @@ Here you will find a collection of digital resources for helping to learn about 
 ***
 
 * [UNIX/Linux Command Line Interface (CLI)](https://github.com/ua-data7/LearningResources/wiki/Command-Line-Interface-(CLI))
-* Github
-* Github Pages
 
 ***
 
