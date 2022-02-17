@@ -14,7 +14,7 @@
 ***
 
 ## Cheat Sheets.
-![Linux/Unix](https://www.freepngimg.com/thumb/graphic_design/73392-shell-command-line-script-unix-linux-interface.png)
+
 * [Linux Command Line Cheatsheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
 
 
