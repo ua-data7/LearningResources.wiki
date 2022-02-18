@@ -14,7 +14,7 @@ A list of some available resources.
 * [Practical Statistics for Data Scientists](https://github.com/gedeck/practical-statistics-for-data-scientists). Peter Bruce, Andrew Bruce, and Peter Gedeck.
 * [Regression and Other Stories](https://avehtari.github.io/ROS-Examples/index.html) by Andrew Gelman, Jennifer Hill, and Aki Vehtari. 
 * [Bayesian Statistics using Julia and Turing](https://storopoli.io/Bayesian-Julia/). José Eduardo Storopoli.
-* [Think Bayes 2nd. Ed. ](http://allendowney.github.io/ThinkBayes2/). Allen B. Downey.
+* [Think Bayes 2nd. Ed. ](http://allendowney.github.io/ThinkBayes2/), Allen B. Downey.
 
 
 ***
