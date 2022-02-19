@@ -9,6 +9,7 @@ A curated list of common datasets used in data science.
 
 
 * [Data.gov](https://www.data.gov)
+* [University of California at Irvine](https://archive-beta.ics.uci.edu/ml/datasets)
 * [Kaggle Datasets](https://www.kaggle.com/datasets)
 * [Papers with code Datasets](https://paperswithcode.com/datasets)
 * [Dataset Search Google](https://datasetsearch.research.google.com)
