@@ -5,15 +5,16 @@ A list of some available resources.
 
 ***
 
-* [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
-* [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
-* [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [An Introduction to Statistical Learning](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/index.html). Gareth James, Daniela Witten, Trevor Hastie and Rob Tibshirani.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
+* [Bayesian Statistics using Julia and Turing](https://storopoli.io/Bayesian-Julia/). José Eduardo Storopoli.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
+* [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
+* [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
+* [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
+* [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
 * [Practical Statistics for Data Scientists](https://github.com/gedeck/practical-statistics-for-data-scientists). Peter Bruce, Andrew Bruce, and Peter Gedeck.
 * [Regression and Other Stories](https://avehtari.github.io/ROS-Examples/index.html) by Andrew Gelman, Jennifer Hill, and Aki Vehtari. 
-* [Bayesian Statistics using Julia and Turing](https://storopoli.io/Bayesian-Julia/). José Eduardo Storopoli.
 * [Think Bayes 2nd. Ed. ](http://allendowney.github.io/ThinkBayes2/), Allen B. Downey.
 
 
