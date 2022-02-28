@@ -25,7 +25,7 @@ Available resources online.
 * [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html). Kevin P. Murphy.
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili. 
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
-* [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/Papers/ESLII.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
+* [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
 
 
 
