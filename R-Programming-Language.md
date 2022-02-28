@@ -18,6 +18,12 @@ A small set of available resources.
 
 ***
 
+### RStudio 
+
+* [RStudio Cloud Guide](https://rstudio.cloud/learn/guide)
+* [RStudio Connect User Guide](https://viz.datascience.arizona.edu/__docs__/user/)
+
+
 ### R Cheat Sheets
 
 * [Tidyverse for Beginners](https://datacamp-community-prod.s3.amazonaws.com/c1fae72f-d2d7-4646-9dce-dd0f8fb5c5e8)
