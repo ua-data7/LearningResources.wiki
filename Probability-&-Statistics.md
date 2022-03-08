@@ -9,7 +9,9 @@ A list of some available resources.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
 * [Bayesian Statistics using Julia and Turing](https://storopoli.io/Bayesian-Julia/). José Eduardo Storopoli.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
-* [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
+* [Handbook on Statistical Distributions for Experimentalists]
+(http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
+* [Introduction to Modern Statistics](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
 * [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
 * [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
@@ -27,5 +29,5 @@ A list of some available resources.
 
 ***
 
-Updated: 02/17/2022 (C. Lizarraga)
+Updated: 03/07/2022 (C. Lizarraga)
 
