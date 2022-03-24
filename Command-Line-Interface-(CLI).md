@@ -10,7 +10,11 @@
 * [Data Science at the Command Line](https://datascienceatthecommandline.com/2e/index.html). Jeroen Janssens.
 * [The Missing Semester of your CS Education](https://missing.csail.mit.edu). MIT. 
 
+***
 
+## Online Help 
+* [ExplainShell.com](https://explainshell.com/#)
+* [Linux Man Pages](https://linux.die.net/man/)
 
 ***
 
