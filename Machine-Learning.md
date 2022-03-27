@@ -2,7 +2,8 @@
 ![Machine Learning](https://github.com/clizarraga-UAD7/Workshops/blob/main/MachineLearningTypes.png?raw=true)
 
 (Image Credit: Image via Abdul Rahid, via Dan Shewan) 
-Available resources online.
+
+## Available resources online.
 
 
 ***
@@ -31,11 +32,6 @@ Available resources online.
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
-
-
-
-
-
 
 
 ***
