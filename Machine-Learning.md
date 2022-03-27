@@ -1,6 +1,7 @@
 
-![Machine Learning](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kernel_Machine.svg/320px-Kernel_Machine.svg.png)
+![Machine Learning](https://github.com/clizarraga-UAD7/Workshops/blob/main/MachineLearningTypes.png?raw=true)
 
+(Image Credit: Image via Abdul Rahid, via Dan Shewan) 
 Available resources online.
 
 
@@ -16,14 +17,18 @@ Available resources online.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
+* [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
 * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html). Michael Nielsen.
+* [Notes on Data Science & Machine Learning](https://chrisalbon.com). Chris Albon.
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
 * [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/). Christopher Bishop. 
 * [Patterns, Predictions and Actions. A history about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
 * [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html). Kevin P. Murphy.
-* [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili. 
+* [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili.
+* [Python Machine Learning Book Code Repository](https://github.com/rasbt/python-machine-learning-book). Sebastian Raschka. 
+* [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
 
@@ -45,4 +50,4 @@ Available resources online.
 ***
 
 
-Updated: 01/30/2022 (C. Lizarraga)
+Updated: 03/27/2022 (C. Lizarraga)
