@@ -27,6 +27,7 @@
 * [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/). Christopher Bishop. 
 * [Patterns, Predictions and Actions. A history about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
 * [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html). Kevin P. Murphy.
+* [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili.
 * [Python Machine Learning Book Code Repository](https://github.com/rasbt/python-machine-learning-book). Sebastian Raschka. 
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
@@ -46,4 +47,4 @@
 ***
 
 
-Updated: 03/27/2022 (C. Lizarraga)
+Updated: 03/30/2022 (C. Lizarraga)
