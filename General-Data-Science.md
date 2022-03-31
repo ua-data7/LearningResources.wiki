@@ -7,6 +7,7 @@ A small collection of resources about Data Science.
 ***
 
 
+* [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
@@ -15,4 +16,4 @@ A small collection of resources about Data Science.
 
 ***
 
-Updated: 03/16/2022 (C. Lizarraga)
+Updated: 03/31/2022 (C. Lizarraga)
