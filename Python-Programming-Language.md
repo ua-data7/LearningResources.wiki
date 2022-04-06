@@ -14,6 +14,7 @@
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
 * [Python for Data Analysis, 3rd Edition](https://wesmckinney.com/book/). Wes McKinney.
 * [Python Programming and Numerical Methods: A guide for Engineers and Scientists](https://pythonnumericalmethods.berkeley.edu/notebooks/Index.html). Qingkai Kong, Timmy Siauw and Alexandre Bayen.
+* [Research Software Engineering in Python](https://merely-useful.tech/py-rse/index.html). Damien Irving, Kate Hertweck, Luke Johnston, Joel Ostblom, Charlotte Wickham, and Greg Wilson.
 * [Scientific Visualization. Python + Matplotlib](https://hal.inria.fr/hal-03427242/document). Nicolas Rougier.
 * [Think Python](https://greenteapress.com/thinkpython/html/index.html). How to Think Like a Computer Scientist. Allen B. Downe.
 
@@ -41,4 +42,4 @@
 ***
 
 
-Updated: 03/23/2022 (C. Lizarraga)
+Updated: 04/06/2022 (C. Lizarraga)
