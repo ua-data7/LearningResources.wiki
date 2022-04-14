@@ -6,6 +6,9 @@ A small list of available resources.
 
 ***
 
+* [Why is reproducible open science important, and how can it be accomplished?](https://emailarizona-my.sharepoint.com/:w:/g/personal/mohammadsmajdi_email_arizona_edu/EfgtZLwqbZNGrVLto3Q4mFEBdLg7mPEdb065Oy_6fluzvw?rtime=Ansz5kge2kg). Artin Majdi, UA Data Science Institute.
+* [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science.
+
 * [Papers with code](https://paperswithcode.com)
 
 ***
