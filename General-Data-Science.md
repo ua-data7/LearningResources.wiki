@@ -11,9 +11,9 @@ A small collection of resources about Data Science.
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
-* [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle.Microsoft, 2009.
-* [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
+* [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle. Microsoft, 2009.
 * [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science.
+* [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
 
 
 ***
