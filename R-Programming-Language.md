@@ -13,7 +13,7 @@ A small set of available resources.
 * [R for Data Science](https://r4ds.had.co.nz/). Hadley Wickham, Garrett Golemund
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
-* [R Graphics Cookbook](https://r-graphics.org/). Winston Chang. 
+* [R Graphics Cookbook, 2nd. Ed.](https://r-graphics.org/). Winston Chang. 
 * [Solutions to ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book-solutions-3ed.netlify.app/index.html). Howard Baek.
 
 ***
