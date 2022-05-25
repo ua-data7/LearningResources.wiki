@@ -21,4 +21,4 @@
 
 University of Arizona. Data Science Institute, 2022.
 
-<img src="https://datascience.arizona.edu/sites/default/files/footer-logo.png" width="256">
+<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">
