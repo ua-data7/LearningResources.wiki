@@ -10,6 +10,7 @@
 
 * [Introduction to Scientific Computing with Python](https://github.com/jrjohansson/scientific-python-lectures/blob/master/Scientific-Computing-with-Python.pdf). Robert Johansson.
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
+* [Python Crash Course, 2nd. Edition](https://ehmatthes.github.io/pcc_2e/regular_index/). Eric Matthes. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
 * [Python for Data Analysis, 3rd Edition](https://wesmckinney.com/book/). Wes McKinney.
