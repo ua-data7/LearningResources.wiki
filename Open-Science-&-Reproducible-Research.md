@@ -7,17 +7,32 @@ A small list of available resources.
 ***
 
 
+***
+
+## Digital Resources
+
+* [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
+* [FAIR Principles](https://www.go-fair.org/fair-principles/)
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
 * Journal [Papers with code](https://paperswithcode.com).
+* [ReproducibleScience.org](https://reproduciblescience.org/). New York University. 
+* [Reproducible data analysis platform (reana)](https://www.reanahub.io/). CERN. 
 * [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academy of Science. 
 * [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
 * [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science. 
 * [Why is reproducible open science important, and how can it be accomplished?](https://emailarizona-my.sharepoint.com/:w:/g/personal/mohammadsmajdi_email_arizona_edu/EfgtZLwqbZNGrVLto3Q4mFEBdLg7mPEdb065Oy_6fluzvw?rtime=Ansz5kge2kg). Artin Majdi, UA Data Science Institute.
 
+***
 
+### Archival Repositories / Open Data Platforms
 
+* [Fishare.com](https://figshare.com/). [UA Figshare](https://arizona.figshare.com/)
+* [Directory of Open Access Repositories - OpenDOAR](https://v2.sherpa.ac.uk/opendoar/). University of Nottingham, University of Lund. JISC, UK.
+* [Open Source Framework - OSF](https://osf.io/)
+* [Registry of Open Access Repositories - ROAR](http://roar.eprints.org/). University of Southampton, UK.
+* [Zenodo.org](https://zenodo.org/). CERN, CH. 
 
 
 ***
