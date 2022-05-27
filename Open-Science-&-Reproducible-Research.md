@@ -9,7 +9,7 @@ A small list of available resources.
 
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
-* [Papers with code](https://paperswithcode.com)
+* Journal [Papers with code](https://paperswithcode.com).
 * [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academy of Science. 
 * [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
