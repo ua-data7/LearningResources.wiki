@@ -11,8 +11,10 @@ A small list of available resources.
 
 ## Digital Resources
 
+* [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
 * [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
 * [FAIR Principles](https://www.go-fair.org/fair-principles/)
+* [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
 * Journal [Papers with code](https://paperswithcode.com).
