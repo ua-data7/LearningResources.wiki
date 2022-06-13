@@ -11,6 +11,7 @@ A list of some available resources.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
 * [Handbook on Statistical Distributions for Experimentalists]
 (http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
+* [Introduction to Mathematical Statistics, 8 ed.](https://minerva.it.manchester.ac.uk/~saralees/statbook2.pdf). Rober V. Hogg, Joseph W. McKean, Allen T. Craig.
 * [Introduction to Modern Statistics](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
 * [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
