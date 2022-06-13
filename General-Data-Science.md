@@ -12,6 +12,7 @@ A small collection of resources about Data Science.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
+* [Linear Algebra for Data Science](https://shainarace.github.io/LinearAlgebra/index.html). Shaina Race Bennett.
 * [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle. Microsoft, 2009.
 * [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
 
