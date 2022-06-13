@@ -17,6 +17,7 @@
 * [Python Programming and Numerical Methods: A guide for Engineers and Scientists](https://pythonnumericalmethods.berkeley.edu/notebooks/Index.html). Qingkai Kong, Timmy Siauw and Alexandre Bayen.
 * [Research Software Engineering in Python](https://merely-useful.tech/py-rse/index.html). Damien Irving, Kate Hertweck, Luke Johnston, Joel Ostblom, Charlotte Wickham, and Greg Wilson.
 * [Scientific Visualization. Python + Matplotlib](https://hal.inria.fr/hal-03427242/document). Nicolas Rougier.
+* [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). [Edouard Duchesnay](https://duchesnay.github.io/), [Tommy Löfstedt](https://www.umu.se/en/staff/toklot02/), Feki Younes.
 * [Think Python](https://greenteapress.com/thinkpython/html/index.html). How to Think Like a Computer Scientist. Allen B. Downe.
 
 ***
