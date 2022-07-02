@@ -15,6 +15,7 @@ A small list of available resources.
 * [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
 * [FAIR Principles](https://www.go-fair.org/fair-principles/)
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
+* [FOSTER](https://www.fosteropenscience.eu) Open Science Portal.
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
 * Journal [Papers with code](https://paperswithcode.com).
@@ -39,5 +40,5 @@ A small list of available resources.
 
 ***
 
-Updated: 05/26/2022. (C. Lizarraga)
+Updated: 07/01/2022. (C. Lizarraga)
 
