@@ -33,6 +33,7 @@
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili.
 * [Python Machine Learning Book Code Repository](https://github.com/rasbt/python-machine-learning-book). Sebastian Raschka. 
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
+* [Speech and Language Processing.An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
 
