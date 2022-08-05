@@ -48,6 +48,7 @@
 ### Other
 
 * [Machine Learning Glossary ](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
+* [Mathematics for Machine Learning - dependency structure of knowledge](https://app.learney.me). 
 ***
 
 
