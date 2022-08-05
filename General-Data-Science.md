@@ -6,13 +6,14 @@ A small collection of resources about Data Science.
 
 ***
 
-
+* [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
 * [Linear Algebra for Data Science](https://shainarace.github.io/LinearAlgebra/index.html). Shaina Race Bennett.
+* [Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf). Eric Lehman, Tom Leighton, and Albert Meyer. 
 * [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle. Microsoft, 2009.
 * [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
 
