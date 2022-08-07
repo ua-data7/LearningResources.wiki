@@ -29,7 +29,10 @@ A small set of available resources.
 * [Tidyverse for Beginners](https://datacamp-community-prod.s3.amazonaws.com/c1fae72f-d2d7-4646-9dce-dd0f8fb5c5e8)
 * [RStudio](https://rstudio.cloud/learn/cheat-sheets)
 
+### Other
+
+* [Awesome Quarto - Resources](https://github.com/mcanouil/awesome-quarto). Github Repo.  
 
 ***
 
-Updated: 02/27/2022 (C. Lizarraga)
+Updated: 07/08/2022 (C. Lizarraga)
