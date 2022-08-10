@@ -11,7 +11,7 @@
 * [General Data Science](https://github.com/ua-data7/LearningResources/wiki/General-Data-Science)
 * [Machine Learning](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
 * [Probability & Statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
-* [Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Reproducible-Research)
+* [Open Science & Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
 
 
 ***
