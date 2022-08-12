@@ -8,6 +8,7 @@ A small set of available resources.
 * [Advanced R Solutions](https://advanced-r-solutions.rbind.io/index.html). 3rd. Ed.  Malte Grosser, Henning Bumann, Hadley Wickham.
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
 * [Introduction to Data Science](https://rafalab.github.io/dsbook/). Data Analysis and Prediction Algorithms with R. Rafael A. Irizarry.
+* [Tidy Modeling with R](https://www.tmwr.org). Max Kuhn and Julia Silge.
 * [Mastering Shiny](https://mastering-shiny.org/index.html). Hadley Wickam.
 * [Mastering Shiny Solutions](https://mastering-shiny-solutions.org/). Maya Gans and Marly Gotti.
 * [Modern Data Science with R, 2ed.](https://mdsr-book.github.io/mdsr2e/) Benjamin S. Baumer, Daniel T. Kaplan, and Nicholas J. Horton.
