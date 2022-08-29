@@ -12,6 +12,7 @@
 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
 * [CS229: Machine Learning](https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf). Andrew Ng, Tengyu Ma. Stanford University.  
+* [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
@@ -52,4 +53,4 @@
 ***
 
 
-Updated: 03/30/2022 (C. Lizarraga)
+Updated: 08/28/2022 (C. Lizarraga)
