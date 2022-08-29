@@ -8,6 +8,7 @@ A small collection of resources about Data Science.
 
 * [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
+* [Data Science. Concepts and Practice](https://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf). 2nd. Ed. Vijay Kotu and Bal Deshpande. 
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
@@ -20,4 +21,4 @@ A small collection of resources about Data Science.
 
 ***
 
-Updated: 04/14/2022 (C. Lizarraga)
+Updated: 08/28/2022 (C. Lizarraga)
