@@ -14,7 +14,7 @@ A small list of available resources.
 * [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
 * [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
-* [FAIR Principles](https://www.go-fair.org/fair-principles/)
+* [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
 * [FOSTER](https://www.fosteropenscience.eu) Open Science Portal.
