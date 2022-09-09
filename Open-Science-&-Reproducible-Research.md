@@ -20,6 +20,7 @@ A small list of available resources.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
 * [FOSTER](https://www.fosteropenscience.eu) Open Science Portal.
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
+* [Open Science Manifesto](https://ocsdnet.org/manifesto/open-science-manifesto/). Open and Collaborative Science (OCS).
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
 * Journal [Papers with code](https://paperswithcode.com).
 * [ReproducibleScience.org](https://reproduciblescience.org/). New York University. 
@@ -27,6 +28,7 @@ A small list of available resources.
 * [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academy of Science. 
 * [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
+* [The CARE Principles for Indigenous Data Governance](https://datascience.codata.org/articles/10.5334/dsj-2020-043/). The Data Science Journal (DSJ).
 * [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science. 
 * [Why is reproducible open science important, and how can it be accomplished?](https://emailarizona-my.sharepoint.com/:w:/g/personal/mohammadsmajdi_email_arizona_edu/EfgtZLwqbZNGrVLto3Q4mFEBdLg7mPEdb065Oy_6fluzvw?rtime=Ansz5kge2kg). Artin Majdi, UA Data Science Institute.
 
