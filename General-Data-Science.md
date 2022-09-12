@@ -18,6 +18,7 @@ A small collection of resources about Data Science.
 * [Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf). Eric Lehman, Tom Leighton, and Albert Meyer. 
 * [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle. Microsoft, 2009.
 * [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
+* [What makes a visualization elegant](https://nightingaledvs.com/what-makes-a-data-visualisation-elegant/). Andy Kirk.
 
 
 ***
