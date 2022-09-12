@@ -29,6 +29,7 @@ A small list of available resources.
 * [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
 * [The CARE Principles for Indigenous Data Governance](https://datascience.codata.org/articles/10.5334/dsj-2020-043/). The Data Science Journal (DSJ).
+* [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618). Wilkinson, M., Dumontier, M., Aalbersberg, I. et al., Sci Data 3, 160018 (2016). 
 * [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science. 
 * [Why is reproducible open science important, and how can it be accomplished?](https://emailarizona-my.sharepoint.com/:w:/g/personal/mohammadsmajdi_email_arizona_edu/EfgtZLwqbZNGrVLto3Q4mFEBdLg7mPEdb065Oy_6fluzvw?rtime=Ansz5kge2kg). Artin Majdi, UA Data Science Institute.
 
