@@ -21,6 +21,7 @@ A small list of available resources.
 * [FOSTER](https://www.fosteropenscience.eu) Open Science Portal.
 * [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph. 
 * [NIH Data Management & Sharing Policy](https://sharing.nih.gov/data-management-and-sharing-policy). NIH Scientific Data Sharing.
+* [Open educational resources for Openscapes Champions](https://openscapes.github.io/series/). The Openscapes Core Team, Lowndes & Robinson (2021). Openscapes Champions Lesson Series (Version v0.0.1).
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
 * [Open Science Manifesto](https://ocsdnet.org/manifesto/open-science-manifesto/). Open and Collaborative Science (OCS).
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
