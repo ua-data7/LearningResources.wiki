@@ -23,6 +23,7 @@
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
+* [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
 * [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver and Yordan Zaykov.
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
