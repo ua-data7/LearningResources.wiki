@@ -12,6 +12,7 @@ A small collection of resources about Data Science.
 * [Data Science. Concepts and Practice](https://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf). 2nd. Ed. Vijay Kotu and Bal Deshpande. 
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
+* [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
 * [Linear Algebra for Data Science](https://shainarace.github.io/LinearAlgebra/index.html). Shaina Race Bennett.
