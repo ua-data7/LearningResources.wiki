@@ -6,6 +6,7 @@ A small set of available resources.
 
 * [A succint introduction to R](http://r-guide.steveharoz.com/). Steve Haroz.
 * [Advanced R Solutions](https://advanced-r-solutions.rbind.io/index.html). 3rd. Ed.  Malte Grosser, Henning Bumann, Hadley Wickham.
+* [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/index.html). Claus O. Wilke.
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
 * [Introduction to Data Science](https://rafalab.github.io/dsbook/). Data Analysis and Prediction Algorithms with R. Rafael A. Irizarry.
