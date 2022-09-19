@@ -9,6 +9,7 @@ A small collection of resources about Data Science.
 * [50 years of Data Science](http://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf). David Donoho.
 * [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
+* [Computer Age Statistical Inference. Algorithms, Evidence and Data Science](https://hastie.su.domains/CASI_files/PDF/casi.pdf). Bradley Efron and Trevor Hastie. Stanford University. 
 * [Data Science. Concepts and Practice](https://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf). 2nd. Ed. Vijay Kotu and Bal Deshpande. 
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
