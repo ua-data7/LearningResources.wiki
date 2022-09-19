@@ -24,7 +24,7 @@
 
 ### Python Cheat Sheets.
 
-* [Python 3 Cheat Sheet](http://www2.cs.uh.edu/~paris/1306/mementopython3-english.pdf)
+* [Python 3 Cheat Sheet](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
 * [Data Wrangling](https://datacamp-community-prod.s3.amazonaws.com/d4efb29b-f9c6-4f1c-8c98-6f568d88b48f)
 * [Importing Data](https://datacamp-community-prod.s3.amazonaws.com/72e88aa1-b4f2-4658-9d86-15becf8263df)
 * [Jupyter Notebook](http://datacamp-community-prod.s3.amazonaws.com/21fdc814-3f08-4aa9-90fa-247eedefd655)
