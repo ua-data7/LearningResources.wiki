@@ -13,18 +13,21 @@ A small list of available resources.
 
 * [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
-* [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care)
+* [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care).
+* [Cyverse: Introduction to Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/)
+* [Cyverse: Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/).
 * [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
 * [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
-* [FOSTER](https://www.fosteropenscience.eu) Open Science Portal.
+* [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
 * [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph. 
 * [NIH Data Management & Sharing Policy](https://sharing.nih.gov/data-management-and-sharing-policy). NIH Scientific Data Sharing.
 * [Open educational resources for Openscapes Champions](https://openscapes.github.io/series/). The Openscapes Core Team, Lowndes & Robinson (2021). Openscapes Champions Lesson Series (Version v0.0.1).
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
 * [Open Science Manifesto](https://ocsdnet.org/manifesto/open-science-manifesto/). Open and Collaborative Science (OCS).
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
+* [Open Science Training Handbook](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN//). FosterOpenScience.EU.
 * Journal [Papers with code](https://paperswithcode.com).
 * [ReproducibleScience.org](https://reproduciblescience.org/). New York University. 
 * [Reproducible data analysis platform (reana)](https://www.reanahub.io/). CERN. 
