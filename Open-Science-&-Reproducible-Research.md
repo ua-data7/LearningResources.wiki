@@ -12,16 +12,16 @@ A small list of available resources.
 ## Digital Resources
 
 * [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
+* [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
 * [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care).
-* [Cyverse: Introduction to Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/)
-* [Cyverse: Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/).
 * [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
 * [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
 * [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph. 
+* [Introduction to Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/). Cyverse.
 * [NIH Data Management & Sharing Policy](https://sharing.nih.gov/data-management-and-sharing-policy). NIH Scientific Data Sharing.
 * [Open educational resources for Openscapes Champions](https://openscapes.github.io/series/). The Openscapes Core Team, Lowndes & Robinson (2021). Openscapes Champions Lesson Series (Version v0.0.1).
 * [Open Science](https://en.unesco.org/science-sustainable-future/open-science/recommendation). UNESCO Recommendation on Open Science.
@@ -52,5 +52,5 @@ A small list of available resources.
 
 ***
 
-Updated: 07/01/2022. (C. Lizarraga)
+Updated: 09/21/2022. (C. Lizarraga)
 
