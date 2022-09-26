@@ -19,6 +19,7 @@
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
+* [Intuitive Machine Learning](https://github.com/VincentGranville/Machine-Learning). Vincent Granville. 
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
@@ -57,4 +58,4 @@
 ***
 
 
-Updated: 08/28/2022 (C. Lizarraga)
+Updated: 09/26/2022 (C. Lizarraga)
