@@ -42,6 +42,7 @@
 * [Speech and Language Processing.An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
+* [The Principles of Deep Learning Theory](https://deeplearningtheory.com). [Daniel A. Roberts](https://danintheory.com/), [Sho Yaida](https://www.shoyaida.com/), [Boris Hanin](https://hanin.princeton.edu/). Cambridge University Press.
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). [Shai Shalev-Shwartz](http://www.cs.huji.ac.il/~shais) and [Shai Ben-David](https://cs.uwaterloo.ca/~shai).
 
 
