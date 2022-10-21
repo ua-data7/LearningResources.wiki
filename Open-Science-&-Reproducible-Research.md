@@ -20,6 +20,7 @@ A small list of available resources.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
+* [F*ck Workflows: when parts of FAIR are missing](https://arxiv.org/pdf/2209.09022.pdf). Sean R. Wilkinson _et al._, Arrive.org (2022). 
 * [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph. 
 * [Introduction to Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/). Cyverse.
 * [NIH Data Management & Sharing Policy](https://sharing.nih.gov/data-management-and-sharing-policy). NIH Scientific Data Sharing.
