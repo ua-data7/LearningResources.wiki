@@ -32,6 +32,7 @@ A small list of available resources.
 * [ReproducibleScience.org](https://reproduciblescience.org/). New York University. 
 * [Reproducible data analysis platform (reana)](https://www.reanahub.io/). CERN. 
 * [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academy of Science. 
+* [Reproducibility vs. Replicability: A Brief History of the Confused Terminology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778115/). Hans E. Plesser. Frontiers in Neuroinformatics (2018).
 * [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
 * [The CARE Principles for Indigenous Data Governance](https://datascience.codata.org/articles/10.5334/dsj-2020-043/). The Data Science Journal (DSJ).
@@ -52,5 +53,5 @@ A small list of available resources.
 
 ***
 
-Updated: 09/21/2022. (C. Lizarraga)
+Updated: 10/21/2022. (C. Lizarraga)
 
