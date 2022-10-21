@@ -23,7 +23,8 @@ A small collection of resources about Data Science.
 * [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
 * [What makes a visualization elegant](https://nightingaledvs.com/what-makes-a-data-visualisation-elegant/). Andy Kirk.
 
-
+**Other readings**
+* [Making Kin with the Machines](https://jods.mitpress.mit.edu/pub/lewis-arista-pechawis-kite/release/1). by [Jason Edward Lewis](https://jods.mitpress.mit.edu/user/jason-edward-lewis), Noelani Arista, Archer Pechawis, and [Suzanne Kite](https://jods.mitpress.mit.edu/user/suzanne-kite). Journal of Design and Science (2018).
 ***
 
 Updated: 08/28/2022 (C. Lizarraga)
