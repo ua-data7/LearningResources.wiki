@@ -43,6 +43,17 @@ A small list of available resources.
 
 ***
 
+### AI Open Science Research Tools
+
+* [Connected Papers](https://www.connectedpapers.com)
+* [Elicit](https://elicit.org)
+* [Google Scholar](https://scholar.google.com)
+* [Mendeley](https://www.mendeley.com)
+* [Open Knowledge Maps](https://openknowledgemaps.org)
+* [Semantic Scholar](https://www.semanticscholar.org)
+
+***
+
 ### Archival Repositories / Open Data Platforms
 
 * [Fishare.com](https://figshare.com/). [UA Figshare](https://arizona.figshare.com/)
