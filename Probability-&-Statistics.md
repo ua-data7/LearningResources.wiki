@@ -7,7 +7,7 @@ A list of some available resources.
 
 * [An Introduction to Statistical Learning](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/index.html). Gareth James, Daniela Witten, Trevor Hastie and Rob Tibshirani.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
-* [Bayesian Statistics using Julia and Turing](https://storopoli.io/Bayesian-Julia/). José Eduardo Storopoli.
+* [Bayesian Statistics using Julia and Turing](https://storopoli.github.io/Bayesian-Julia/). José Eduardo Storopoli.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
 * [Forecasting in Economics, Business, Finance and Beyond](https://www.sas.upenn.edu/~fdiebold/Teaching221/Forecasting.pdf). Francis X. Diebold. University of Pennsylvania.
 * [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
