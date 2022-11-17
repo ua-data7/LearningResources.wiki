@@ -11,6 +11,7 @@
 ### Online Books.
 
 * [Introduction to Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
+* [A course in MAchine Learning](http://ciml.info/). Hal Daumé III. 
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
 * [CS229: Machine Learning](https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf). Andrew Ng, Tengyu Ma. Stanford University.  
@@ -23,9 +24,11 @@
 * [Intuitive Machine Learning](https://github.com/VincentGranville/Machine-Learning). Vincent Granville. 
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
+* [Machine Learning in Action](https://www.manning.com/books/machine-learning-in-action).Peter Harrington. 
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
+* [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman 
 * [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver and Yordan Zaykov.
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
