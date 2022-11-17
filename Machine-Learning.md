@@ -49,6 +49,12 @@
 * [The Principles of Deep Learning Theory](https://deeplearningtheory.com). [Daniel A. Roberts](https://danintheory.com/), [Sho Yaida](https://www.shoyaida.com/), [Boris Hanin](https://hanin.princeton.edu/). Cambridge University Press.
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). [Shai Shalev-Shwartz](http://www.cs.huji.ac.il/~shais) and [Shai Ben-David](https://cs.uwaterloo.ca/~shai).
 
+***
+
+### Open Courses
+
+* [Applied Machine Learning](https://cornelltech.github.io/cs5785-fall-2019/). 2019 Fall CS5785 Cornell Tech. 
+* [Full Stack Machine Learning](https://fullstackdeeplearning.com/). Full Stack Deep Learning. 
 
 ***
 
@@ -63,4 +69,4 @@
 ***
 
 
-Updated: 09/26/2022 (C. Lizarraga)
+Updated: 11/17/2022 (C. Lizarraga)
