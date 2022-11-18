@@ -14,6 +14,7 @@ A small set of available resources.
 * [Mastering Shiny](https://mastering-shiny.org/index.html). Hadley Wickam.
 * [Mastering Shiny Solutions](https://mastering-shiny-solutions.org/). Maya Gans and Marly Gotti.
 * [Modern Data Science with R, 2ed.](https://mdsr-book.github.io/mdsr2e/) Benjamin S. Baumer, Daniel T. Kaplan, and Nicholas J. Horton.
+* [R for Data Analysis](https://trevorfrench.github.io/R-for-Data-Analysis/). Trevor French.
 * [R for Data Science](https://r4ds.had.co.nz/). Hadley Wickham, Garrett Golemund
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
