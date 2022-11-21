@@ -14,6 +14,7 @@
 * [A course in Machine Learning](http://ciml.info/). Hal Daumé III. 
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
+* [Big Data and AI Strategies](https://www.cfasociety.org/cleveland/Lists/Events%20Calendar/Attachments/1045/BIG-Data_AI-JPMmay2017.pdf). Marco Kolanovic, Rajesh T. Krishnamachari. JPMorgan Chase & Co.
 * [CS229: Machine Learning](https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf). Andrew Ng, Tengyu Ma. Stanford University.  
 * [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
