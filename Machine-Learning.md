@@ -12,6 +12,7 @@
 
 
 * [A Brief Introduction to Machine Learning for Engineers](https://arxiv.org/abs/1709.02840). Osvaldo Simeone.
+* [A Comprehensive Guide to Machine Learning](https://www.eecs189.org/static/resources/comprehensive-guide.pdf). Soroush Nasiriany, Garrett Thomas, William Wang, Alex Yang, UC Berkeley.
 * [A course in Machine Learning](http://ciml.info/). Hal Daumé III. 
 * [Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
