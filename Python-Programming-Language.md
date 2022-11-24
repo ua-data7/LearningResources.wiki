@@ -11,6 +11,7 @@
 * [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. 
 * [Introduction to Scientific Computing with Python](https://github.com/jrjohansson/scientific-python-lectures/blob/master/Scientific-Computing-with-Python.pdf). Robert Johansson.
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
+* [Learning Scientific Programming with Python](https://scipython.com/about/the-book/). Christian Hill. 
 * [Python Crash Course, 2nd. Edition](https://ehmatthes.github.io/pcc_2e/regular_index/). Eric Matthes. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
@@ -46,4 +47,4 @@
 ***
 
 
-Updated: 04/06/2022 (C. Lizarraga)
+Updated: 11/23/2022 (C. Lizarraga)
