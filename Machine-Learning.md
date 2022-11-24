@@ -10,7 +10,7 @@
 
 ### Online Books.
 
-* [Introduction to Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
+* [Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
 * [A course in Machine Learning](http://ciml.info/). Hal Daumé III. 
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
