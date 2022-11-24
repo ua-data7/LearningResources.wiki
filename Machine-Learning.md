@@ -10,8 +10,10 @@
 
 ### Online Books.
 
-* [Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
+
+* [A Brief Introduction to Machine Learning for Engineers](https://arxiv.org/abs/1709.02840). Osvaldo Simeone.
 * [A course in Machine Learning](http://ciml.info/). Hal Daumé III. 
+* [Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
 * [Big Data and AI Strategies](https://www.cfasociety.org/cleveland/Lists/Events%20Calendar/Attachments/1045/BIG-Data_AI-JPMmay2017.pdf). Marco Kolanovic, Rajesh T. Krishnamachari. JPMorgan Chase & Co.
