@@ -20,6 +20,7 @@ A small set of available resources.
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
 * [R Graphics Cookbook, 2nd. Ed.](https://r-graphics.org/). Winston Chang. 
+* [Simple R. Using R for Introductory Statistics](https://cran.r-project.org/doc/contrib/Verzani-SimpleR.pdf). John Verzani. 
 * [Solutions to ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book-solutions-3ed.netlify.app/index.html). Howard Baek.
 
 ***
