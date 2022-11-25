@@ -22,6 +22,7 @@
 * [Scientific Visualization. Python + Matplotlib](https://hal.inria.fr/hal-03427242/document). Nicolas Rougier.
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). [Edouard Duchesnay](https://duchesnay.github.io/), [Tommy Löfstedt](https://www.umu.se/en/staff/toklot02/), Feki Younes.
 * [Think Python](https://greenteapress.com/thinkpython/html/index.html). How to Think Like a Computer Scientist. Allen B. Downe.
+* [Tiny Python Projects](http://tinypythonprojects.com).  Ken Youens-Clark. 
 
 ***
 
