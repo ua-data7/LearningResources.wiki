@@ -10,6 +10,7 @@ A small set of available resources.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/index.html). Claus O. Wilke.
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
 * [Introduction to Data Science](https://rafalab.github.io/dsbook/). Data Analysis and Prediction Algorithms with R. Rafael A. Irizarry.
+* [Introduction to R](https://intro2r.com/index.html). Alex Douglas, Deon Roos, Francesca Mancini, Ana Couto & David Lusseau. 
 * [Tidy Modeling with R](https://www.tmwr.org). Max Kuhn and Julia Silge.
 * [Mastering Shiny](https://mastering-shiny.org/index.html). Hadley Wickam.
 * [Mastering Shiny Solutions](https://mastering-shiny-solutions.org/). Maya Gans and Marly Gotti.
