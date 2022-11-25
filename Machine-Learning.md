@@ -46,6 +46,7 @@
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili.
 * [Python Machine Learning Book Code Repository](https://github.com/rasbt/python-machine-learning-book). Sebastian Raschka. 
+* [Python Machine Learning By Example 3rd. Ed., Book Code Repository](https://github.com/PacktPublishing/Python-Machine-Learning-By-Example-Third-Edition). Yuxi (Hayden) Liu. 
 * [Rules of Machine Learning: Best Practices for ML Engineering](https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf). Martin Zinkevich. 
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
 * [Speech and Language Processing.An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
