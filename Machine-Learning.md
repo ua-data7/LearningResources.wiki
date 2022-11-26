@@ -34,14 +34,14 @@
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
 * [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman 
-* [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver and Yordan Zaykov.
+* [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver, and Yordan Zaykov.
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
 * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html). Michael Nielsen.
 * [Notes on Data Science & Machine Learning](https://chrisalbon.com). Chris Albon.
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
 * [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/). Christopher Bishop. 
-* [Patterns, Predictions and Actions. A history about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
+* [Patterns, Predictions, and Actions. A history about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
 * [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html). Kevin P. Murphy.
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili.
@@ -49,12 +49,12 @@
 * [Python Machine Learning By Example 3rd. Ed., Book Code Repository](https://github.com/PacktPublishing/Python-Machine-Learning-By-Example-Third-Edition). Yuxi (Hayden) Liu. 
 * [Rules of Machine Learning: Best Practices for ML Engineering](https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf). Martin Zinkevich. 
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
-* [Speech and Language Processing.An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
+* [Speech and Language Processing. An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [Text Mining with R](https://www.tidytextmining.com/index.html). Julia Silge and David Robinson.
-* [The Elements of Statistical Learning. Data Mining, Inference and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani and Jerome Friedman.
-* [The Principles of Deep Learning Theory](https://deeplearningtheory.com). [Daniel A. Roberts](https://danintheory.com/), [Sho Yaida](https://www.shoyaida.com/), [Boris Hanin](https://hanin.princeton.edu/). Cambridge University Press.
-* [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). [Shai Shalev-Shwartz](http://www.cs.huji.ac.il/~shais) and [Shai Ben-David](https://cs.uwaterloo.ca/~shai).
+* [The Elements of Statistical Learning. Data Mining, Inference, and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani, and Jerome Friedman.
+* [The Principles of Deep Learning Theory](https://deeplearningtheory.com). Daniel A. Roberts, Sho Yaida, Boris Hanin. Cambridge University Press.
+* [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). Shai Shalev-Shwartz and Shai Ben-David.
 
 ***
 
@@ -77,4 +77,4 @@
 ***
 
 
-Updated: 11/23/2022 (C. Lizarraga)
+Updated: 11/26/2022 (C. Lizarraga)
