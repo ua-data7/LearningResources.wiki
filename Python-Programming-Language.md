@@ -8,7 +8,8 @@
 
 [R to Python. Thoughts of an R Programmer Learning Python.](https://medmatix.github.io/RPythonBook/). David A. York, 2018.
 
-* [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. 
+* [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. ç
+* [Introduction to Cultural Analytics & Python](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html). Melanie Walsh.
 * [Introduction to Scientific Computing with Python](https://github.com/jrjohansson/scientific-python-lectures/blob/master/Scientific-Computing-with-Python.pdf). Robert Johansson.
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
 * [Learning Scientific Programming with Python](https://scipython.com/about/the-book/). Christian Hill. 
@@ -49,4 +50,4 @@
 ***
 
 
-Updated: 11/23/2022 (C. Lizarraga)
+Updated: 11/30/2022 (C. Lizarraga)
