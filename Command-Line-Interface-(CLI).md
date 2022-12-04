@@ -8,6 +8,7 @@
 ## Online books
 
 * [Data Science at the Command Line](https://datascienceatthecommandline.com/2e/index.html). Jeroen Janssens.
+* [Introduction to Bash Scripting](https://github.com/bobbyiliev/introduction-to-bash-scripting). Bobby Iliev. 
 * [The Missing Semester of your CS Education](https://missing.csail.mit.edu). MIT. 
 
 ***
