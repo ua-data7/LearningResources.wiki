@@ -5,11 +5,12 @@ A list of some available resources.
 
 ***
 
-* [An Introduction to Statistical Learning](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/index.html). Gareth James, Daniela Witten, Trevor Hastie and Rob Tibshirani.
+* [An Introduction to Statistical Learning](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/index.html). Gareth James, Daniela Witten, Trevor Hastie, and Rob Tibshirani.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
 * [Bayesian Statistics using Julia and Turing](https://storopoli.github.io/Bayesian-Julia/). José Eduardo Storopoli.
+* [Beyond Multiple Linear Regression. Applied Generalized Linear Models and Multilevel Models in R](https://bookdown.org/roback/bookdown-BeyondMLR/). Paul Roback and Julie Legler.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
-* [Forecasting in Economics, Business, Finance and Beyond](https://www.sas.upenn.edu/~fdiebold/Teaching221/Forecasting.pdf). Francis X. Diebold. University of Pennsylvania.
+* [Forecasting in Economics, Business, Finance, and Beyond](https://www.sas.upenn.edu/~fdiebold/Teaching221/Forecasting.pdf). Francis X. Diebold. The University of Pennsylvania.
 * [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
 * [Introduction to Mathematical Statistics, 8 ed.](https://minerva.it.manchester.ac.uk/~saralees/statbook2.pdf). Rober V. Hogg, Joseph W. McKean, Allen T. Craig.
 * [Introduction to Modern Statistics](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
