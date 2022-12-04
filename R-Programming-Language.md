@@ -4,8 +4,12 @@ A small set of available resources.
 
 ***
 
+* [An Introduction to ggplot2](https://bookdown.org/ozancanozdemir/introduction-to-ggplot2/). Ozancan Ozdemir.
+* [An Introduction to R](https://cran.r-project.org/doc/manuals/R-intro.html). CRAN R Core Team.
+* [An Introduction to Statistical Learning with Applications in R, 2nd. Ed.](https://hastie.su.domains/ISLR2/ISLRv2_website.pdf). Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani.
 * [A succint introduction to R](http://r-guide.steveharoz.com/). Steve Haroz.
-* [Advanced R Solutions](https://advanced-r-solutions.rbind.io/index.html). 3rd. Ed.  Malte Grosser, Henning Bumann, Hadley Wickham.
+* [Advanced R, 2nd. Ed.](http://adv-r.had.co.nz/Introduction.html). Hadley Wickham.
+* [Advanced R Solutions](https://advanced-r-solutions.rbind.io/index.html). 3rd. Ed.  Malte Grosser, Henning Baumann, Hadley Wickham.
 * [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/index.html). Claus O. Wilke.
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
@@ -43,4 +47,4 @@ A small set of available resources.
 
 ***
 
-Updated: 08/08/2022 (C. Lizarraga)
+Updated: 12/03/2022 (C. Lizarraga)
