@@ -10,8 +10,13 @@ A small set of available resources.
 * [A succint introduction to R](http://r-guide.steveharoz.com/). Steve Haroz.
 * [Advanced R, 2nd. Ed.](http://adv-r.had.co.nz/Introduction.html). Hadley Wickham.
 * [Advanced R Solutions](https://advanced-r-solutions.rbind.io/index.html). 3rd. Ed.  Malte Grosser, Henning Baumann, Hadley Wickham.
-* [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
+* [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy.
+* [Data Visualization with R](https://ladal.edu.au/dviz.html#Introduction). Martin Schweinberger.
+* [Efficient R programming](https://csgillespie.github.io/efficientR/). Colin Gillespie.
+* [Forecasting: Principles and Practice (3rd ed)](https://otexts.com/fpp3/). Rob J Hyndman and George Athanasopoulos. 
+* [Functional Programming with tidyverse](https://dcl-prog.stanford.edu). Sara Altman, Bill Behrman, Hadley Wickham.  
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/index.html). Claus O. Wilke.
+* [Geocomputation with R](https://geocompr.robinlovelace.net). Robin Lovelace, Jakub Nowosad, Jannes Muenchow.
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
 * [Introduction to Data Science](https://rafalab.github.io/dsbook/). Data Analysis and Prediction Algorithms with R. Rafael A. Irizarry.
 * [Introduction to R](https://intro2r.com/index.html). Alex Douglas, Deon Roos, Francesca Mancini, Ana Couto & David Lusseau. 
@@ -19,14 +24,21 @@ A small set of available resources.
 * [Tidy Modeling with R](https://www.tmwr.org). Max Kuhn and Julia Silge.
 * [Mastering Shiny](https://mastering-shiny.org/index.html). Hadley Wickam.
 * [Mastering Shiny Solutions](https://mastering-shiny-solutions.org/). Maya Gans and Marly Gotti.
+* [Mastering Software Development in R](https://bookdown.org/rdpeng/RProgDA/). Roger D. Peng, Sean Kross, and Brooke Anderson.
 * [Modern Data Science with R, 2ed.](https://mdsr-book.github.io/mdsr2e/) Benjamin S. Baumer, Daniel T. Kaplan, and Nicholas J. Horton.
 * [R for Data Analysis](https://trevorfrench.github.io/R-for-Data-Analysis/). Trevor French.
-* [R for Data Science](https://r4ds.had.co.nz/). Hadley Wickham, Garrett Golemund
+* [R for Data Science](https://r4ds.had.co.nz/). Hadley Wickham, Garrett Grolemund.
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
 * [R Graphics Cookbook, 2nd. Ed.](https://r-graphics.org/). Winston Chang. 
+* [R language for programmers](https://www.johndcook.com/blog/r_language_for_programmers/). John D. Cook. 
+* [R Packages (2e)](https://r-pkgs.org). Hadley Wickham and Jenny Bryan. 
+* [R Programming for Data Science](https://bookdown.org/rdpeng/rprogdatascience/). Roger D. Peng.
 * [Simple R. Using R for Introductory Statistics](https://cran.r-project.org/doc/contrib/Verzani-SimpleR.pdf). John Verzani. 
+* [Spatial Epidemiology Notes. Applications and Vignettes in R](http://www.columbia.edu/~cjd11/charles_dimaggio/DIRE/resources/spatialEpiBook.pdf). Charles DiMaggio. 
+* [Statistical Inference via Data Science. A ModernDive into R and the Tidyverse](https://moderndive.com). Chester Ismay and Albert Y. Kim. 
 * [Solutions to ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book-solutions-3ed.netlify.app/index.html). Howard Baek.
+* [Text Mining with R](https://www.tidytextmining.com). Julia Silge and David Robinson.
 
 ***
 
