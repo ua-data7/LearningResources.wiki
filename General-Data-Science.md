@@ -6,8 +6,14 @@ A small collection of resources about Data Science.
 
 ***
 
-[ACM: Computing Competencies for Undergraduate Data Science Curricula
-ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/dstf_ccdsc2021.pdf)
+### Data Science Body of Knowledge & Competences  
+* [Computing Competencies for Undergraduate Data Science Curricula
+ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/dstf_ccdsc2021.pdf). ACM (Association for Computer Machinery).
+* [The EDISON Data Science Framework](https://edison-project.eu/edison/edison-data-science-framework-edsf/). 
+* [Data Science for Undergraduates: Opportunities and Options(2018)](https://nap.nationalacademies.org/catalog/25104/data-science-for-undergraduates-opportunities-and-options). National Academies Press. 
+
+***
+
 
 * [50 years of Data Science](http://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf). David Donoho.
 * [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
