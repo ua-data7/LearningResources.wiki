@@ -6,6 +6,9 @@ A small collection of resources about Data Science.
 
 ***
 
+[ACM: Computing Competencies for Undergraduate Data Science Curricula
+ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/education/curricula-recommendations/dstf_ccdsc2021.pdf)
+
 * [50 years of Data Science](http://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf). David Donoho.
 * [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
@@ -17,16 +20,16 @@ A small collection of resources about Data Science.
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
-* [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft and Ravindran Kannan.
+* [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft, and Ravindran Kannan.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
 * [Linear Algebra for Data Science](https://shainarace.github.io/LinearAlgebra/index.html). Shaina Race Bennett.
 * [Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf). Eric Lehman, Tom Leighton, and Albert Meyer. 
 * [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle. Microsoft, 2009.
-* [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginners guide to data science with Python and SQL. thinkwithdata.org.
+* [Thinking with Data](https://www.thinkwithdata.org/index.html#home). An Intuitive Approach to Data Science. A beginner's guide to data science with Python and SQL. thinkwithdata.org.
 * [What makes a visualization elegant](https://nightingaledvs.com/what-makes-a-data-visualisation-elegant/). Andy Kirk.
 
 **Other readings**
 * [Making Kin with the Machines](https://jods.mitpress.mit.edu/pub/lewis-arista-pechawis-kite/release/1). by [Jason Edward Lewis](https://jods.mitpress.mit.edu/user/jason-edward-lewis), Noelani Arista, Archer Pechawis, and [Suzanne Kite](https://jods.mitpress.mit.edu/user/suzanne-kite). Journal of Design and Science (2018).
 ***
 
-Updated: 11/25/2022 (C. Lizarraga)
+Updated: 12/14/2022 (C. Lizarraga)
