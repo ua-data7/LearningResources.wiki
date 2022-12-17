@@ -64,6 +64,7 @@
 
 * [Applied Machine Learning](https://cornelltech.github.io/cs5785-fall-2019/). 2019 Fall CS5785 Cornell Tech. 
 * [Full Stack Machine Learning](https://fullstackdeeplearning.com/). Full Stack Deep Learning. 
+* [Google Machine Learning Education](https://developers.google.com/machine-learning). Foundational courses by Google.
 * [Introduction to Machine Learning](https://www.simplilearn.com/tutorials/machine-learning-tutorial/introduction-to-machine-learning). Simpl¡Learn.com. 
 
 ***
@@ -79,4 +80,4 @@
 ***
 
 
-Updated: 11/26/2022 (C. Lizarraga)
+Updated: 12/17/2022 (C. Lizarraga)
