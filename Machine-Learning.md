@@ -23,7 +23,7 @@
 * [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
-* [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.][(https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
+* [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.][(https://github.com/ageron/handson-ml2) (ML Notebooks)]. Aurélien Géron.
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar.
 * [Introduction to Machine Learning](https://alex.smola.org/drafts/thebook.pdf). Alex Smola and S.V.N. Vishwanathan.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
