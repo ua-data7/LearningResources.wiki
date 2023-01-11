@@ -55,6 +55,7 @@
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [Text Mining with R](https://www.tidytextmining.com/index.html). Julia Silge and David Robinson.
 * [The Elements of Statistical Learning. Data Mining, Inference, and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani, and Jerome Friedman.
+* [The Illustrated Machine Learning Website](https://illustrated-machine-learning.github.io/index.html). Francesco di Salvo, Mateo Bernabito, Simone Raponi.
 * [The Principles of Deep Learning Theory](https://deeplearningtheory.com). Daniel A. Roberts, Sho Yaida, Boris Hanin. Cambridge University Press.
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). Shai Shalev-Shwartz and Shai Ben-David.
 
@@ -80,4 +81,4 @@
 ***
 
 
-Updated: 12/17/2022 (C. Lizarraga)
+Updated: 01/10/2023 (C. Lizarraga)
