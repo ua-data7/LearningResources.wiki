@@ -1,7 +1,5 @@
 
-![Machine Learning](https://github.com/clizarraga-UAD7/Workshops/blob/main/MachineLearningTypes.png?raw=true)
-
-(Image Credit: Image via Abdul Rahid, via Dan Shewan) 
+![Machine Learning](https://github.com/clizarraga-UAD7/Workshops/raw/main/ML_Landscape.png?raw=true)
 
 ## Available resources online.
 
@@ -34,7 +32,8 @@
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
-* [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman 
+* [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman.
+* [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained). DAIR-AI, Democratizing Artificial Intelligence Research, Education, and Technologies. 
 * [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver, and Yordan Zaykov.
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
@@ -58,6 +57,7 @@
 * [The Illustrated Machine Learning Website](https://illustrated-machine-learning.github.io/index.html). Francesco di Salvo, Mateo Bernabito, Simone Raponi.
 * [The Principles of Deep Learning Theory](https://deeplearningtheory.com). Daniel A. Roberts, Sho Yaida, Boris Hanin. Cambridge University Press.
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). Shai Shalev-Shwartz and Shai Ben-David.
+* [Understanding Deep Learning](https://udlbook.github.io/udlbook/). Simon J.D. Prince. 
 
 ***
 
@@ -81,4 +81,4 @@
 ***
 
 
-Updated: 01/10/2023 (C. Lizarraga)
+Updated: 01/28/2023 (C. Lizarraga)
