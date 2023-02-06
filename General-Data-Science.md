@@ -36,6 +36,13 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 
 **Other readings**
 * [Making Kin with the Machines](https://jods.mitpress.mit.edu/pub/lewis-arista-pechawis-kite/release/1). by [Jason Edward Lewis](https://jods.mitpress.mit.edu/user/jason-edward-lewis), Noelani Arista, Archer Pechawis, and [Suzanne Kite](https://jods.mitpress.mit.edu/user/suzanne-kite). Journal of Design and Science (2018).
+
+**On Research Software Engineering**
+
+* [An RSE Group Model: Operational and Organizational Approaches From Princeton University’s Central Research Software Engineering Group](https://arxiv.org/pdf/2210.16261.pdf). Ian Cosden.
+* [The Four Pillars of Research Software Engineering](https://ieeexplore.ieee.org/document/8994167). J. Cohen, D. S. Katz, M. Barker, N. Chue Hong, R. Haines and C. Jay.
+* [Towards Sustainable Research Software](https://zenodo.org/record/6607396#.Y-E_K-zML0r). Daniel S. Kats. 
+
 ***
 
-Updated: 12/14/2022 (C. Lizarraga)
+Updated: 02/06/2023 (C. Lizarraga)
