@@ -20,6 +20,7 @@ A small list of available resources.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
+* [Foundational Open Science Skills (FOSS) ](https://foss.cyverse.org/). Cyverse.
 * [F*ck Workflows: when parts of FAIR are missing](https://arxiv.org/pdf/2209.09022.pdf). Sean R. Wilkinson _et al._, Arrive.org (2022). 
 * [GIDA: Global Indigenous Data Allience](https://www.gida-global.org/). Promoting Indigenous Control of Indigenous Data. 
 * [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph. 
@@ -30,6 +31,7 @@ A small list of available resources.
 * [Open Science Manifesto](https://ocsdnet.org/manifesto/open-science-manifesto/). Open and Collaborative Science (OCS).
 * [Open-Source Science Initiative](https://science.nasa.gov/open-science-overview). NASA Science. 
 * [Open Science Training Handbook](https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN//). FosterOpenScience.EU.
+* [Primer on Data Management: What you always wanted to know](https://repository.oceanbestpractices.org/bitstream/handle/11329/502/DataONE_BP_Primer_020212.pdf?sequence=3&isAllowed=y). DataONE.
 * Journal [Papers with code](https://paperswithcode.com).
 * [ReproducibleScience.org](https://reproduciblescience.org/). New York University. 
 * [Reproducible data analysis platform (reana)](https://www.reanahub.io/). CERN. 
@@ -66,5 +68,5 @@ A small list of available resources.
 
 ***
 
-Updated: 01/26/2023. (C. Lizarraga)
+Updated: 02/09/2023. (C. Lizarraga)
 
