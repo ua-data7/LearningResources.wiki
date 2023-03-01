@@ -78,9 +78,10 @@
 
 ### Other
 
+* [Cheat Sheets for Machine Learning and Data Science](https://sites.google.com/view/datascience-cheat-sheets). Aqeel Anwar. 
 * [Machine Learning Glossary ](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Mathematics for Machine Learning - dependency structure of knowledge](https://app.learney.me). 
 ***
 
 
-Updated: 01/28/2023 (C. Lizarraga)
+Updated: 03/01/2023 (C. Lizarraga)
