@@ -18,6 +18,7 @@ A list of some available resources.
 * [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
 * [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
 * [Practical Statistics for Data Scientists](https://github.com/gedeck/practical-statistics-for-data-scientists). Peter Bruce, Andrew Bruce, and Peter Gedeck.
+ * [Practical Statistics in Medicine with R](https://bougioukas-medstats-r.netlify.app). Konstantinos I. Bougioukas.
 * [Regression and Other Stories](https://avehtari.github.io/ROS-Examples/index.html) by Andrew Gelman, Jennifer Hill, and Aki Vehtari. 
 * [Think Bayes 2nd. Ed. ](http://allendowney.github.io/ThinkBayes2/), Allen B. Downey.
 
@@ -32,5 +33,5 @@ A list of some available resources.
 
 ***
 
-Updated: 12/18/2022 (C. Lizarraga)
+Updated: 03/09/2023 (C. Lizarraga)
 
