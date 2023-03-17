@@ -17,6 +17,7 @@ A small set of available resources.
 * [Functional Programming with tidyverse](https://dcl-prog.stanford.edu). Sara Altman, Bill Behrman, Hadley Wickham.  
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/index.html). Claus O. Wilke.
 * [Geocomputation with R](https://geocompr.robinlovelace.net). Robin Lovelace, Jakub Nowosad, Jannes Muenchow.
+* [Geographic Data Science with R: Visualizing and Analyzing Environmental Change](https://bookdown.org/mcwimberly/gdswr-book/?utm_source=substack&utm_medium=email). Michael C. Wimberly.
 * [ggplot2: Elegant Graphics for Data Analysis.](https://ggplot2-book.org/index.html). Hadley Wickham, Danielle Navarro, and Thomas Lin Pedersen.
 * [Introduction to Data Science](https://rafalab.github.io/dsbook/). Data Analysis and Prediction Algorithms with R. Rafael A. Irizarry.
 * [Introduction to R](https://intro2r.com/index.html). Alex Douglas, Deon Roos, Francesca Mancini, Ana Couto & David Lusseau. 
