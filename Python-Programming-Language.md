@@ -12,6 +12,7 @@
 * [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. 
 * [From Python to Numpy](https://www.labri.fr/perso/nrougier/from-python-to-numpy/). Nicolas P. Rougier.
 * [Full Stack Python](https://www.fullstackpython.com). Matt Makai.
+* [Geographic Data Science with R: Visualizing and Analyzing Environmental Change](https://bookdown.org/mcwimberly/gdswr-book/?utm_source=substack&utm_medium=email). Michael C. Wimberly.
 * [Introduction to Cultural Analytics & Python](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html). Melanie Walsh.
 * [Introduction to Python for Econometrics, Statistics and Data Analysis. 4th Edition](https://www.kevinsheppard.com/files/teaching/python/notes/python_introduction_2020.pdf). Kevin Shepard.
 * [Introduction to Scientific Computing with Python](https://github.com/jrjohansson/scientific-python-lectures/blob/master/Scientific-Computing-with-Python.pdf). Robert Johansson.
