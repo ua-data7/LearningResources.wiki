@@ -1,0 +1,3 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Spurious_regression_with_non-stationary_time_series.svg/640px-Spurious_regression_with_non-stationary_time_series.svg.png" width=640>
+
+Time series analysis and forecasting is a statistical technique used to analyze and forecast data points collected over time. Time series data is a sequence of observations recorded at regular intervals over time, such as daily stock prices or monthly sales figures. Time series analysis involves modeling the underlying patterns in the data and forecasting future values based on these patterns.
