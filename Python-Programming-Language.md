@@ -8,6 +8,7 @@
 
 [R to Python. Thoughts of an R Programmer Learning Python.](https://medmatix.github.io/RPythonBook/). David A. York, 2018.
 
+* [Bioinformatics with Python Cookbook](https://github.com/PacktPublishing/Bioinformatics-with-Python-Cookbook-third-edition). Tiago Antao. 
 * [Biopython Tutorial and Cookbook](https://biopython.org/DIST/docs/tutorial/Tutorial.pdf). Jeff Chang, Brad Chapman, Iddo Friedberg, Thomas Hamelryck, Michiel de Hoon, Peter Cock, Tiago Antao, Eric Talevich, Bartek Wilczynski.
 * [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. 
 * [From Python to Numpy](https://www.labri.fr/perso/nrougier/from-python-to-numpy/). Nicolas P. Rougier.
