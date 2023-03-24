@@ -29,6 +29,7 @@
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Machine Learning in Action](https://www.manning.com/books/machine-learning-in-action).Peter Harrington. 
+* [Machine Learning with PyTorch and Scikit-Learn Book](https://github.com/rasbt/machine-learning-book). Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili.
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
