@@ -9,6 +9,7 @@
 [R to Python. Thoughts of an R Programmer Learning Python.](https://medmatix.github.io/RPythonBook/). David A. York, 2018.
 
 * [Bioinformatics with Python Cookbook](https://github.com/PacktPublishing/Bioinformatics-with-Python-Cookbook-third-edition). Tiago Antao. 
+* [BioPython](https://biopython.org/)
 * [Biopython Tutorial and Cookbook](https://biopython.org/DIST/docs/tutorial/Tutorial.pdf). Jeff Chang, Brad Chapman, Iddo Friedberg, Thomas Hamelryck, Michiel de Hoon, Peter Cock, Tiago Antao, Eric Talevich, Bartek Wilczynski.
 * [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. 
 * [From Python to Numpy](https://www.labri.fr/perso/nrougier/from-python-to-numpy/). Nicolas P. Rougier.
@@ -24,6 +25,7 @@
 * [Modeling Creativity. Case Studies in Python](https://arxiv.org/pdf/1410.0281.pdf). Tom De Smedt.  
 * [Python Crash Course, 2nd. Edition](https://ehmatthes.github.io/pcc_2e/regular_index/). Eric Matthes. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
+* [Python for Bioinformatics](https://hossainlab.github.io/PY4B/index.html). Jubayer Hossain. 
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
 * [Python for Data Analysis, 3rd Edition](https://wesmckinney.com/book/). Wes McKinney.
 * [Python in Hydrology](https://www.greenteapress.com/pythonhydro/pythonhydro.html). Sat Kumar Tomer. 
