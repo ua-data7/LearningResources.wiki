@@ -12,6 +12,7 @@
 * [BioPython](https://biopython.org/)
 * [Biopython Tutorial and Cookbook](https://biopython.org/DIST/docs/tutorial/Tutorial.pdf). Jeff Chang, Brad Chapman, Iddo Friedberg, Thomas Hamelryck, Michiel de Hoon, Peter Cock, Tiago Antao, Eric Talevich, Bartek Wilczynski.
 * [Coding for Economists](https://aeturrell.github.io/coding-for-economists/intro.html). Arthur Turrell. 
+* [Fluent Python, 2nd Ed. Code](https://github.com/fluentpython/example-code-2e). Luciano Ramalho.
 * [From Python to Numpy](https://www.labri.fr/perso/nrougier/from-python-to-numpy/). Nicolas P. Rougier.
 * [Full Stack Python](https://www.fullstackpython.com). Matt Makai.
 * [Introduction to Cultural Analytics & Python](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html). Melanie Walsh.
@@ -62,4 +63,4 @@
 ***
 
 
-Updated: 12/03/2022 (C. Lizarraga)
+Updated: 03/27/2023 (C. Lizarraga)
