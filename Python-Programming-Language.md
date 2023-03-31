@@ -26,6 +26,7 @@
 * [Modeling Creativity. Case Studies in Python](https://arxiv.org/pdf/1410.0281.pdf). Tom De Smedt.  
 * [Python Crash Course, 2nd. Edition](https://ehmatthes.github.io/pcc_2e/regular_index/). Eric Matthes. 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
+* [Python for Astronomers](https://prappleizer.github.io/textbook.pdf). Imad Pasha and Chris Agostino. ([Additional resources](https://prappleizer.github.io/))
 * [Python for Bioinformatics](https://hossainlab.github.io/PY4B/index.html). Jubayer Hossain. 
 * [Python for Data Analysis, 2nd Edition](https://github.com/wesm/pydata-book). Wes McKinney.
 * [Python for Data Analysis, 3rd Edition](https://wesmckinney.com/book/). Wes McKinney.
@@ -63,4 +64,4 @@
 ***
 
 
-Updated: 03/27/2023 (C. Lizarraga)
+Updated: 03/30/2023 (C. Lizarraga)
