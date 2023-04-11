@@ -79,6 +79,8 @@
 
 ### Other
 
+* [Machine Learning Glossary](https://developers.google.com/machine-learning/glossary/fundamentals)
+
 * [Cheat Sheets for Machine Learning and Data Science](https://sites.google.com/view/datascience-cheat-sheets). Aqeel Anwar. 
 * [Machine Learning Glossary ](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Mathematics for Machine Learning - dependency structure of knowledge](https://app.learney.me). 
