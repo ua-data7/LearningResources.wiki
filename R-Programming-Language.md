@@ -35,6 +35,7 @@ A small set of available resources.
 * [R language for programmers](https://www.johndcook.com/blog/r_language_for_programmers/). John D. Cook. 
 * [R Packages (2e)](https://r-pkgs.org). Hadley Wickham and Jenny Bryan. 
 * [R Programming for Data Science](https://bookdown.org/rdpeng/rprogdatascience/). Roger D. Peng.
+* [R Without Statistics](https://book.rwithoutstatistics.com/index.html). David Keys.
 * [Simple R. Using R for Introductory Statistics](https://cran.r-project.org/doc/contrib/Verzani-SimpleR.pdf). John Verzani. 
 * [Spatial Epidemiology Notes. Applications and Vignettes in R](http://www.columbia.edu/~cjd11/charles_dimaggio/DIRE/resources/spatialEpiBook.pdf). Charles DiMaggio. 
 * [Statistical Inference via Data Science. A ModernDive into R and the Tidyverse](https://moderndive.com). Chester Ismay and Albert Y. Kim. 
