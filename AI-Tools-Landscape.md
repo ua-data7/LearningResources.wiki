@@ -34,13 +34,14 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Ai Tools Lists
 
+* [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
 [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/), 
 [Dolly](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm), 
 [ChatGLM (Chinese)](https://chatglm.cn/blog),
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
-* [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list.
+
 
 ***
 
