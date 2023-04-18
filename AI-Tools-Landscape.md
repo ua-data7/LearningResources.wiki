@@ -22,15 +22,32 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Popular
 
-* [GPT-4.0](https://openai.com/product/gpt-4). (Chat-bot), OpenAI.com.
-* [Bard](https://bard.google.com/). (Chat-bot), Google.
-* [GPTzero](https://gptzero.me/). (Detection tool)
-* [ZeroGPT](https://www.zerogpt.com/). (Detection tool). 
-* [StableDiffusion](https://stablediffusionweb.com/). (Text-to-image).
-* [DALL-E-2.0](https://openai.com/product/dall-e-2). (Images & art from text), OpenAI.com.
-* [Github CoPilot](https://github.com/features/copilot). (Code AI programming helper).
-* [Genei](https://www.genei.io/). (Summarizes articles).
-* [SciSummary.com](https://scisummary.com/). (Summarizes scientific articles).
+#### Chat bots
+
+* [Bard](https://bard.google.com/). Google.
+* [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
+
+#### Detection tools
+
+* [GPTzero](https://gptzero.me/).
+* [ZeroGPT](https://www.zerogpt.com/).  
+
+#### Text-to-image
+
+* [StableDiffusion](https://stablediffusionweb.com/). 
+* [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
+
+#### Research papers search and text summarizers
+
+* [Consensus](https://consensus.app/).
+* [Elicit](https://elicit.org/). 
+* [Genei](https://www.genei.io/). 
+* [SciSummary.com](https://scisummary.com/). 
+
+#### Code assistants
+
+* [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
+* [Github CoPilot](https://github.com/features/copilot). 
 
 ### Ai Tools Lists
 
