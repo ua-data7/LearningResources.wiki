@@ -30,6 +30,7 @@ A list of some available resources.
 
 * [Probability Cheat Sheet](https://github.com/wzchen/probability_cheatsheet/blob/master/probability_cheatsheet.pdf)
 * [Probability and Statistics Cheat Sheets](https://stanford.edu/~shervine/teaching/cme-106/cheatsheet-statistics)
+* [StatQuest](https://www.youtube.com/@statquest). Bite-sized pieces of Machine Learning and Statistics concepts. 
 * [Understanding Probability Distributions using Python](https://towardsdatascience.com/understanding-probability-distributions-using-python-9eca9c1d9d38) | [Jupyter Notebook](https://github.com/reza-bagheri/probability_distributions/blob/main/probability_distributions.ipynb). Reza Bagheri.
 
 ***
