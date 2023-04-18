@@ -22,8 +22,12 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Popular
 
-* [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.com.
-* [Bard](https://bard.google.com/). Google.
+* [GPT-4.0](https://openai.com/product/gpt-4). (Chat-bot), OpenAI.com.
+* [Bard](https://bard.google.com/). (Chat-bot), Google.
+* [GPTzero](https://gptzero.me/). (Detection Tool)
+* [StableDiffusion](https://stablediffusionweb.com/). (Text-to-image).
+* [DALL-E-2.0](https://openai.com/product/dall-e-2). (Images & art from text), OpenAI.com.
+* [Github CoPilot](https://github.com/features/copilot)
 
 
 ### Ai Tools Lists
