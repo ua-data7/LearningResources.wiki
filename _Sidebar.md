@@ -13,12 +13,13 @@
 * [Probability & Statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
 * [Time Series Analysis & Forecasting](https://github.com/ua-data7/LearningResources/wiki/Time-Series-Analysis-and-Forecasting)
 * [Open Science & Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
+* [AI Tools Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
 
 
 ***
 
 
-<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 University of Arizona. Data Science Institute, 2022.
 
