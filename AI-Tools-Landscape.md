@@ -29,7 +29,8 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [StableDiffusion](https://stablediffusionweb.com/). (Text-to-image).
 * [DALL-E-2.0](https://openai.com/product/dall-e-2). (Images & art from text), OpenAI.com.
 * [Github CoPilot](https://github.com/features/copilot). (Code AI programming helper).
-* [SciSummary.com](https://scisummary.com/). (summarize scientific articles).
+* [Genei](https://www.genei.io/). (Summarizes articles).
+* [SciSummary.com](https://scisummary.com/). (Summarizes scientific articles).
 
 ### Ai Tools Lists
 
