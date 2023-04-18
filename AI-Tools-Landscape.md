@@ -1,5 +1,5 @@
 
-## A Landscape of AI Tools
+## Current Landscape of AI Tools
 
 <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/0*PK7Fcjha33_Jn36q.png" width=640> <br>
 ([Image credit: HungryMind, Medium](https://medium.com/seeds-for-the-future/the-landscape-of-ai-tools-b5bb62c46022))
