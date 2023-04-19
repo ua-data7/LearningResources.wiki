@@ -22,12 +22,14 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Popular
 
-#### Chat bots
+#### AI Chat bots
 
 * [Bard](https://bard.google.com/). Google.
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
+* [Jasper](https://www.jasper.ai/)
+* [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
 
-#### Detection tools
+#### AI Detection tools
 
 * [GPTzero](https://gptzero.me/).
 * [ZeroGPT](https://www.zerogpt.com/).  
@@ -41,12 +43,13 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Segment Anything](https://segment-anything.com). Facebook.
 
-#### Research papers search and text summarizers
-
+#### AI Research assistants
 * [Consensus](https://consensus.app/).
 * [Elicit](https://elicit.org/). 
 * [Genei](https://www.genei.io/). 
-* [SciSummary.com](https://scisummary.com/). 
+* [SciSummary](https://scisummary.com/). 
+* [SciSpace - typeset.io](https://typeset.io/)
+* [TextLayer](https://textlayer.ai/search)
 
 #### Code assistants
 
