@@ -56,7 +56,12 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
 * [Github CoPilot](https://github.com/features/copilot). 
 
-### Ai Tools Lists
+#### Web browsers tab managers
+
+* [One-Tab](https://www.one-tab.com/)
+* [Workona](https://workona.com/)
+
+#### Ai Tools Lists
 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
@@ -66,10 +71,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 
-### Web browsers tab managers
-
-* [One-Tab](https://www.one-tab.com/)
-* [Workona](https://workona.com/)
 
 ***
 
