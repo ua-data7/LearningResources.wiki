@@ -66,6 +66,10 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 
+### Web browsers tab managers
+
+* [One-Tab](https://www.one-tab.com/)
+* [Workona](https://workona.com/)
 
 ***
 
