@@ -45,6 +45,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Segment Anything](https://segment-anything.com). Facebook.
 
 #### AI Research assistants
+
 * [Consensus](https://consensus.app/).
 * [Elicit](https://elicit.org/). 
 * [Genei](https://www.genei.io/). 
@@ -72,11 +73,20 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 
+#### ChatGPT Tutorials
+
+* [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
+
+
+#### Github Awesome Repositories
+
+* [Computational Biology](https://github.com/csbl-br/awesome-compbio-chatgpt)
+
 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 04/18/2023 (C. Lizárraga)
+Last update: 04/27/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
