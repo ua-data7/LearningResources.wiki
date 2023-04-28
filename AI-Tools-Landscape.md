@@ -25,8 +25,10 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### AI Chat bots
 
 * [Bard](https://bard.google.com/). Google.
+* [ChatGPT](https://chat.openai.com/)
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
 * [Jasper](https://www.jasper.ai/)
+* [Notion AI](https://www.notion.so/product/ai)
 * [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
 
 #### AI Detection tools
@@ -36,9 +38,16 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### Text-to-image
 
+* [Image Creator](https://www.bing.com/create). Bing.
 * [StableDiffusion](https://stablediffusionweb.com/). 
 * [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
 * [Midjourney](https://midjourney.com/)
+
+#### Text-to-video
+
+* [Runway](https://runwayml.com/)
+* [Fliki](https://fliki.ai/)
+* [Wonder](https://www.wonder-ai.com/)
 
 #### Image processing
 
@@ -56,14 +65,16 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### Code assistants
 
 * [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
-* [Github CoPilot](https://github.com/features/copilot). 
+* [Codex](https://openai.com/blog/openai-codex). OpenAI.
+* [Code Whisperer](https://aws.amazon.com/codewhisperer/). Amazon. 
+* [CoPilot](https://github.com/features/copilot). Github.
 
 #### Web browsers tab managers
 
 * [One-Tab](https://www.one-tab.com/)
 * [Workona](https://workona.com/)
 
-#### Ai Tools Lists
+#### AI Tools Lists
 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
