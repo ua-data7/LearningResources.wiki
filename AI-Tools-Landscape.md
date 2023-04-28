@@ -53,6 +53,11 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Segment Anything](https://segment-anything.com). Facebook.
 
+#### Text-to-audio
+
+* [Jukebox](https://openai.com/research/jukebox). OpenAI.
+* [Murf AI](https://murf.ai/)
+
 #### AI Research assistants
 
 * [Consensus](https://consensus.app/).
