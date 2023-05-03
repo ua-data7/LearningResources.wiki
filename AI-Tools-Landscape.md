@@ -29,6 +29,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
 * [Jasper](https://www.jasper.ai/)
 * [Notion AI](https://www.notion.so/product/ai)
+* [OpenIndex.ai](https://www.openindex.ai/chat)
 * [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
 
 #### AI Detection tools
