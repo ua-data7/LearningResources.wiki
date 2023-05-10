@@ -120,7 +120,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
 * [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
-* [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w)
+* [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). Nature, News | 17 April 2023.
 
 ***
 
