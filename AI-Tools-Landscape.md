@@ -22,15 +22,17 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Popular
 
-#### AI Chat bots
+#### General AI Chat bots
 
 * [Bard](https://bard.google.com/). Google.
 * [ChatGPT](https://chat.openai.com/)
+* [glean](https://www.glean.com).
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
-* [Jasper](https://www.jasper.ai/)
-* [Notion AI](https://www.notion.so/product/ai)
-* [OpenIndex.ai](https://www.openindex.ai/chat)
-* [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
+* [mem](https://get.mem.ai).
+* [Notion AI](https://www.notion.so/product/ai).
+* [OpenIndex.ai](https://www.openindex.ai/chat).
+* [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly).
+* [Rewind](https://www.rewind.ai). 
 
 #### AI Detection tools
 
@@ -39,6 +41,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### Text-to-image
 
+* [Deep Dream Generator](https://deepdreamgenerator.com)
 * [Image Creator](https://www.bing.com/create). Bing.
 * [StableDiffusion](https://stablediffusionweb.com/). 
 * [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
@@ -62,6 +65,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### AI Research assistants
 
 * [Consensus](https://consensus.app/).
+* [Cradle](https://cradle.bio) (Proteins design)
 * [Elicit](https://elicit.org/). 
 * [Genei](https://www.genei.io/). 
 * [SciSummary](https://scisummary.com/). 
@@ -69,6 +73,14 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [scite_](https://scite.ai). 
 * [Semantic Scholar](https://www.semanticscholar.org)
 * [TextLayer](https://textlayer.ai/search)
+* [Wisdom.ai](https://www.wizdom.ai)
+
+#### General Writing Assistants
+
+* [Jasper](https://www.jasper.ai/?fpr=anne-laure13)
+* [Lex](https://lex.page)
+* [Rytr](https://rytr.me)
+
 
 #### Code assistants
 
@@ -76,6 +88,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Codex](https://openai.com/blog/openai-codex). OpenAI.
 * [Code Whisperer](https://aws.amazon.com/codewhisperer/). Amazon. 
 * [CoPilot](https://github.com/features/copilot). Github.
+* [Ghostwriter](https://replit.com/site/ghostwriter). Replit.
 
 #### Web browsers tab managers
 
@@ -85,6 +98,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### AI Tools Lists
 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
+* [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
 [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/), 
 [Dolly](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm), 
@@ -95,6 +109,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### ChatGPT Tutorials
 
 * [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
+* [Unlocking the Power of AI: How tools like ChatGPT can make Teaching easier and more effective](https://hbsp.harvard.edu/webinars/unlocking-the-power-of-ai/?cid=email%7Cmarketo%7C2023-05-03-webinar-recording-unlocking-the-power-of-ai%7C42189827%7Cwebinar%7Cwebinar-registrant%7Cwebinar-recording-page%7Cmay2023&acctID=none&mkt_tok=ODU1LUFUWi0yOTQAAAGLgOYzmQ7C6RJtOVA8JKv4DKqpaJK1S03xhzRY_VclZbnOkD-eIdPvUgm7iinZcc70UoCWDD-JrHbyfD-sU6nxu52OBk4NcMmjBl2inFE4vTc). Webinar Recording. Harvard Business Publication.
 
 
 #### Github Awesome Repositories
