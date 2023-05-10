@@ -26,24 +26,24 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Bard](https://bard.google.com/). Google.
 * [ChatGPT](https://chat.openai.com/)
-* [glean](https://www.glean.com).
+* [glean](https://www.glean.com)
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
-* [mem](https://get.mem.ai).
-* [Notion AI](https://www.notion.so/product/ai).
-* [OpenIndex.ai](https://www.openindex.ai/chat).
-* [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly).
-* [Rewind](https://www.rewind.ai). 
+* [mem](https://get.mem.ai)
+* [Notion AI](https://www.notion.so/product/ai)
+* [OpenIndex.ai](https://www.openindex.ai/chat)
+* [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
+* [Rewind](https://www.rewind.ai) 
 
 #### AI Detection tools
 
-* [GPTzero](https://gptzero.me/).
-* [ZeroGPT](https://www.zerogpt.com/).  
+* [GPTzero](https://gptzero.me/)
+* [ZeroGPT](https://www.zerogpt.com/)  
 
 #### Text-to-image
 
 * [Deep Dream Generator](https://deepdreamgenerator.com)
 * [Image Creator](https://www.bing.com/create). Bing.
-* [StableDiffusion](https://stablediffusionweb.com/). 
+* [StableDiffusion](https://stablediffusionweb.com/) 
 * [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
 * [Midjourney](https://midjourney.com/)
 
@@ -64,13 +64,13 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### AI Research assistants
 
-* [Consensus](https://consensus.app/).
-* [Cradle](https://cradle.bio) (Proteins design)
-* [Elicit](https://elicit.org/). 
-* [Genei](https://www.genei.io/). 
-* [SciSummary](https://scisummary.com/). 
+* [Consensus](https://consensus.app/)
+* [Cradle](https://cradle.bio). (Proteins design).
+* [Elicit](https://elicit.org/) 
+* [Genei](https://www.genei.io/) 
+* [SciSummary](https://scisummary.com/) 
 * [SciSpace - typeset.io](https://typeset.io/)
-* [scite_](https://scite.ai). 
+* [scite_](https://scite.ai) 
 * [Semantic Scholar](https://www.semanticscholar.org)
 * [TextLayer](https://textlayer.ai/search)
 * [Wisdom.ai](https://www.wizdom.ai)
@@ -97,8 +97,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### AI Tools Lists
 
-* [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
-* [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
 [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/), 
 [Dolly](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm), 
@@ -116,11 +114,18 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Computational Biology](https://github.com/csbl-br/awesome-compbio-chatgpt)
 
+****
+
+### General References
+
+* [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
+* [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
+* [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w)
 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 04/27/2023 (C. Lizárraga)
+Last update: 05/10/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
