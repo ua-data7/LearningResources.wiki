@@ -67,6 +67,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [SciSummary](https://scisummary.com/). 
 * [SciSpace - typeset.io](https://typeset.io/)
 * [scite_](https://scite.ai). 
+* [Semantic Scholar](https://www.semanticscholar.org)
 * [TextLayer](https://textlayer.ai/search)
 
 #### Code assistants
