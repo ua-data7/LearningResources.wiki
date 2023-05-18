@@ -128,6 +128,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). _Nature, News_ | 17 April 2023.
 * [ChatGPT and Higher Education: Initial Prevalence and Areas of Interest](https://er.educause.edu/articles/2023/3/chatgpt-and-higher-education-initial-prevalence-and-areas-of-interest). _Educause Review_, March 15th, 2023. 
+* [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
 
 ***
