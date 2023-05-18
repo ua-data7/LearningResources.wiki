@@ -104,7 +104,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 
-#### ChatGPT/Bard Tutorials
+***
+
+### ChatGPT/Bard Tutorials
 
 * [The Prompt's The Thing: An Essential Guide To Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 * [250+ Best Google Bard Prompts](https://www.theinsaneapp.com/2023/05/best-google-bard-prompts.html). Insane.
@@ -113,18 +115,19 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Unlocking the Power of AI: How tools like ChatGPT can make Teaching easier and more effective](https://hbsp.harvard.edu/webinars/unlocking-the-power-of-ai/?cid=email%7Cmarketo%7C2023-05-03-webinar-recording-unlocking-the-power-of-ai%7C42189827%7Cwebinar%7Cwebinar-registrant%7Cwebinar-recording-page%7Cmay2023&acctID=none&mkt_tok=ODU1LUFUWi0yOTQAAAGLgOYzmQ7C6RJtOVA8JKv4DKqpaJK1S03xhzRY_VclZbnOkD-eIdPvUgm7iinZcc70UoCWDD-JrHbyfD-sU6nxu52OBk4NcMmjBl2inFE4vTc). Webinar Recording. Harvard Business Publication.
 
 
-#### Github Awesome Repositories
+### Github Awesome Repositories
 
 * [Awesome ChatGPT/Bard Prompts](https://github.com/f/awesome-chatgpt-prompts)
 * [Computational Biology](https://github.com/csbl-br/awesome-compbio-chatgpt)
 
 ****
 
-### General References
+## General References
 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
 * [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
-* [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). Nature, News | 17 April 2023.
+* [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). _Nature, News_ | 17 April 2023.
+* [ChatGPT and Higher Education: Initial Prevalence and Areas of Interest](https://er.educause.edu/articles/2023/3/chatgpt-and-higher-education-initial-prevalence-and-areas-of-interest). _Educause Review_, March 15th, 2023. 
 
 ***
 
