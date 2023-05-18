@@ -106,6 +106,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### ChatGPT Tutorials
 
+* [Awesome ChatGPT/Bard Prompts](https://github.com/f/awesome-chatgpt-prompts)
 * [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
 * [Unlocking the Power of AI: How tools like ChatGPT can make Teaching easier and more effective](https://hbsp.harvard.edu/webinars/unlocking-the-power-of-ai/?cid=email%7Cmarketo%7C2023-05-03-webinar-recording-unlocking-the-power-of-ai%7C42189827%7Cwebinar%7Cwebinar-registrant%7Cwebinar-recording-page%7Cmay2023&acctID=none&mkt_tok=ODU1LUFUWi0yOTQAAAGLgOYzmQ7C6RJtOVA8JKv4DKqpaJK1S03xhzRY_VclZbnOkD-eIdPvUgm7iinZcc70UoCWDD-JrHbyfD-sU6nxu52OBk4NcMmjBl2inFE4vTc). Webinar Recording. Harvard Business Publication.
 
@@ -125,7 +126,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 05/10/2023 (C. Lizárraga)
+Last update: 05/17/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
