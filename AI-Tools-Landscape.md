@@ -103,6 +103,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [ChatGLM (Chinese)](https://chatglm.cn/blog),
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
+* [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
 
 ***
 
