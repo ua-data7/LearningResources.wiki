@@ -80,11 +80,13 @@
 ### Other
 
 * [Machine Learning Glossary](https://developers.google.com/machine-learning/glossary/fundamentals)
-
-* [Cheat Sheets for Machine Learning and Data Science](https://sites.google.com/view/datascience-cheat-sheets). Aqeel Anwar. 
 * [Machine Learning Glossary ](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
+* [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5) | ([in Github](https://github.com/mdnoorit/letslearnai/blob/master/awesome_machine_learning_visualizations.md))
+* [Cheat Sheets for Machine Learning and Data Science](https://sites.google.com/view/datascience-cheat-sheets). Aqeel Anwar.
+* [ConvNetJS: Deep Learning in your browser](https://cs.stanford.edu/people/karpathy/convnetjs/)
 * [Mathematics for Machine Learning - dependency structure of knowledge](https://app.learney.me). 
+
 ***
 
 
-Updated: 03/01/2023 (C. Lizarraga)
+Updated: 05/23/2023 (C. Lizarraga)
