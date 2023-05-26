@@ -133,12 +133,13 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Creating a collection of creative ideas to use AI in education](https://creativehecommunity.wordpress.com/2023/02/02/creating-a-collection-of-creative-ideas-to-use-ai-in-education/). [See in Google Slides](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). March, 2023.
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
+* [Ten Years of AI in Review. From image classification to chatbot therapy](https://towardsdatascience.com/ten-years-of-ai-in-review-85decdb2a540). Thomas A. Dorfer. Towards Data Science, Medium. May 23, 2023. 
 
 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 05/17/2023 (C. Lizárraga)
+Last update: 05/25/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
