@@ -79,6 +79,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Jasper](https://www.jasper.ai/?fpr=anne-laure13)
 * [Lex](https://lex.page)
+* [LuciaAI](https://luciaai.com)
 * [Rytr](https://rytr.me)
 
 
