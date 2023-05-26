@@ -141,7 +141,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ### ChatGPT in Education
 
 * [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
-* [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start.](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). UNESCO. April, 2023. 
+* [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). UNESCO. April, 2023. 
 * [ChatGPT and Higher Education: Initial Prevalence and Areas of Interest](https://er.educause.edu/articles/2023/3/chatgpt-and-higher-education-initial-prevalence-and-areas-of-interest). _Educause Review_, March 15th, 2023. 
 * [Creating a collection of creative ideas to use AI in education](https://creativehecommunity.wordpress.com/2023/02/02/creating-a-collection-of-creative-ideas-to-use-ai-in-education/). [See in Google Slides](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). March, 2023.
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
