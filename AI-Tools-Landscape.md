@@ -137,6 +137,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
 * [Ten Years of AI in Review. From image classification to chatbot therapy](https://towardsdatascience.com/ten-years-of-ai-in-review-85decdb2a540). Thomas A. Dorfer. Towards Data Science, Medium. May 23, 2023. 
+* [The state of GPT](https://threadreaderapp.com/thread/1661236778458832896.html?s=20). Andrej Karpathy via Alex Volkov.
 
 
 ***
