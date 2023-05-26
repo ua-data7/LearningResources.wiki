@@ -106,7 +106,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 * [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
 * [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
-* [topAI Tools](https://topai.tools/)
+* [topAI Tools](https://topai.tools/). Searchable AI tools site by categories.
 
 ***
 
