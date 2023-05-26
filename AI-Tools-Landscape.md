@@ -95,7 +95,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [One-Tab](https://www.one-tab.com/)
 * [Workona](https://workona.com/)
 
-#### AI Tools Lists
+#### AI Tools
 
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
 [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/), 
@@ -104,6 +104,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 * [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
+* [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
 
 ***
 
