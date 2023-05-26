@@ -127,25 +127,30 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ****
 
-## More General References
+## More References
+
+### GPT Technologies 
 
 * [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). _Nature, News_ | 17 April 2023.
+* [Ten Years of AI in Review. From image classification to chatbot therapy](https://towardsdatascience.com/ten-years-of-ai-in-review-85decdb2a540). Thomas A. Dorfer. Towards Data Science, Medium. May 23, 2023. 
+* [The state of GPT](https://threadreaderapp.com/thread/1661236778458832896.html?s=20). Andrej Karpathy via Alex Volkov.
+
+### ChatGPT in Education
+
 * [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
+* [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start.](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). UNESCO. April, 2023. 
 * [ChatGPT and Higher Education: Initial Prevalence and Areas of Interest](https://er.educause.edu/articles/2023/3/chatgpt-and-higher-education-initial-prevalence-and-areas-of-interest). _Educause Review_, March 15th, 2023. 
 * [Creating a collection of creative ideas to use AI in education](https://creativehecommunity.wordpress.com/2023/02/02/creating-a-collection-of-creative-ideas-to-use-ai-in-education/). [See in Google Slides](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). March, 2023.
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
 * [How to use ChatGPT to support teachers: The good, the bad, and the ugly](https://blogs.worldbank.org/education/how-use-chatgpt-support-teachers-good-bad-and-ugly?cid=edu_tt_education_en_ext). [Tracy Wilichowski](https://blogs.worldbank.org/team/tracy-wilichowski),[Cristóbal Cobo](https://blogs.worldbank.org/team/cristobal-cobo). May 02, 2023.
-* [Ten Years of AI in Review. From image classification to chatbot therapy](https://towardsdatascience.com/ten-years-of-ai-in-review-85decdb2a540). Thomas A. Dorfer. Towards Data Science, Medium. May 23, 2023. 
-* [The state of GPT](https://threadreaderapp.com/thread/1661236778458832896.html?s=20). Andrej Karpathy via Alex Volkov.
-
 
 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 05/25/2023 (C. Lizárraga)
+Last update: 05/26/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
