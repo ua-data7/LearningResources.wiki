@@ -97,6 +97,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### AI Tools
 
+* [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0). An extended list of Tools.
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
 [Koala](https://bair.berkeley.edu/blog/2023/04/03/koala/), 
 [Dolly](https://www.databricks.com/blog/2023/04/12/dolly-first-open-commercially-viable-instruction-tuned-llm), 
@@ -105,6 +106,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 * [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
 * [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
+* [topAI Tools](https://topai.tools/)
 
 ***
 
@@ -126,7 +128,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ## More General References
 
-* [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0?v=eca67607940b4225b834af22b129a139). An extended list of Tools.
 * [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). _Nature, News_ | 17 April 2023.
 * [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
