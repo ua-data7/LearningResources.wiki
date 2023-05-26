@@ -111,13 +111,15 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ***
 
-### ChatGPT/Bard Tutorials
+### Prompt Engineering Tutorials
 
-* [The Prompt's The Thing: An Essential Guide To Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 * [250+ Best Google Bard Prompts](https://www.theinsaneapp.com/2023/05/best-google-bard-prompts.html). Insane.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
 * [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
-* [Unlocking the Power of AI: How tools like ChatGPT can make Teaching easier and more effective](https://hbsp.harvard.edu/webinars/unlocking-the-power-of-ai/?cid=email%7Cmarketo%7C2023-05-03-webinar-recording-unlocking-the-power-of-ai%7C42189827%7Cwebinar%7Cwebinar-registrant%7Cwebinar-recording-page%7Cmay2023&acctID=none&mkt_tok=ODU1LUFUWi0yOTQAAAGLgOYzmQ7C6RJtOVA8JKv4DKqpaJK1S03xhzRY_VclZbnOkD-eIdPvUgm7iinZcc70UoCWDD-JrHbyfD-sU6nxu52OBk4NcMmjBl2inFE4vTc). Webinar Recording. Harvard Business Publication.
+* [Learn Prompting](https://learnprompting.org/docs/intro)
+* [Openai Cookbook](https://github.com/openai/openai-cookbook)
+* [Prompt Engineering Guide](https://www.promptingguide.ai)
+* [The Prompt's The Thing: An Essential Guide To Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 
 
 ### Github Awesome Repositories
