@@ -111,7 +111,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ***
 
-### Prompt Engineering Tutorials
+### Prompt Engineering Tutorials / Cheat Sheets
 
 * [250+ Best Google Bard Prompts](https://www.theinsaneapp.com/2023/05/best-google-bard-prompts.html). Insane.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
@@ -119,6 +119,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Learn Prompting](https://learnprompting.org/docs/intro)
 * [Openai Cookbook](https://github.com/openai/openai-cookbook)
 * [Prompt Engineering Guide](https://www.promptingguide.ai)
+* [ChatGPT Cheat Sheet](https://www.kdnuggets.com/publications/sheets/ChatGPT_Cheatsheet_Costa.pdf). Neural Magic. 
 * [The Prompt's The Thing: An Essential Guide To Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 
 
