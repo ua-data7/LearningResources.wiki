@@ -145,9 +145,11 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). Emma Sabzalieva and Arianna Valentini, UNESCO. April, 2023. 
 * [ChatGPT and Higher Education: Initial Prevalence and Areas of Interest](https://er.educause.edu/articles/2023/3/chatgpt-and-higher-education-initial-prevalence-and-areas-of-interest). _Educause Review_, March 15th, 2023. 
 * [Creating a collection of creative ideas to use AI in education](https://creativehecommunity.wordpress.com/2023/02/02/creating-a-collection-of-creative-ideas-to-use-ai-in-education/). [See in Google Slides](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). March, 2023.
+* [Educators considerations for ChatGPT](https://platform.openai.com/docs/chatgpt-education). OpenAI Documentation.
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
 * [How to use ChatGPT to support teachers: The good, the bad, and the ugly](https://blogs.worldbank.org/education/how-use-chatgpt-support-teachers-good-bad-and-ugly?cid=edu_tt_education_en_ext). [Tracy Wilichowski](https://blogs.worldbank.org/team/tracy-wilichowski),[Cristóbal Cobo](https://blogs.worldbank.org/team/cristobal-cobo). May 02, 2023.
+* [Why GPT detectors aren't a solution to the AI cheating problem](https://techxplore.com/news/2023-05-gpt-detectors-solution-ai-problem.html). Techxplore. May 18, 2023.
 
 
 ***
