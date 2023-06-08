@@ -111,12 +111,21 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ***
 
+### LLM Applications
+
+* [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
+* [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
+* [Prompt Engineering Basics for Educators](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
+* [Using ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education)
+
+***
+
 ### Prompt Engineering Tutorials / Cheat Sheets
 
 * [250+ Best Google Bard Prompts](https://www.theinsaneapp.com/2023/05/best-google-bard-prompts.html). Insane.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
 * [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
-* [Learn Prompting](https://learnprompting.org/docs/intro)
+* [Learn Prompting](https://learnprompting.org/docs/intro) 
 * [Openai Cookbook](https://github.com/openai/openai-cookbook)
 * [Prompt Engineering Guide](https://www.promptingguide.ai)
 * [ChatGPT Cheat Sheet](https://www.kdnuggets.com/publications/sheets/ChatGPT_Cheatsheet_Costa.pdf). Neural Magic. 
