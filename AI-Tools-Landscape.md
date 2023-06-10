@@ -64,16 +64,18 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### AI Research assistants
 
+* [chatPDF](https://www.chatpdf.com/)
 * [Consensus](https://consensus.app/)
 * [Cradle](https://cradle.bio). (Proteins design).
 * [Elicit](https://elicit.org/) 
-* [Genei](https://www.genei.io/) 
+* [Genei](https://www.genei.io/)
+* [Research Rabbit](https://www.researchrabbit.ai/) 
 * [SciSummary](https://scisummary.com/) 
 * [SciSpace - typeset.io](https://typeset.io/)
-* [scite_](https://scite.ai) 
+* [scite](https://scite.ai) 
 * [Semantic Scholar](https://www.semanticscholar.org)
 * [TextLayer](https://textlayer.ai/search)
-* [Wisdom.ai](https://www.wizdom.ai)
+* [Wizdom.ai](https://www.wizdom.ai)
 
 #### General Writing Assistants
 
@@ -164,7 +166,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 05/26/2023 (C. Lizárraga)
+Last update: 06/10/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
