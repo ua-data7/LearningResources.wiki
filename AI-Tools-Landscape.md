@@ -124,6 +124,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Prompt Engineering Tutorials / Cheat Sheets
 
+* [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
 * [250+ Best Google Bard Prompts](https://www.theinsaneapp.com/2023/05/best-google-bard-prompts.html). Insane.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
 * [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
@@ -152,6 +153,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### ChatGPT in Education
 
+* [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education)
 * [Artificial Intelligence and the Future of Teaching and Learning. Insights and Recommendations](https://tech.ed.gov/files/2023/05/ai-future-of-teaching-and-learning-report.pdf). Office of Educational Technology. May, 2023. 
 * [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
 * [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). Emma Sabzalieva and Arianna Valentini, UNESCO. April, 2023. 
