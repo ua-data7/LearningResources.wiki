@@ -155,6 +155,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
 * [Artificial Intelligence and the Future of Teaching and Learning. Insights and Recommendations](https://tech.ed.gov/files/2023/05/ai-future-of-teaching-and-learning-report.pdf). Office of Educational Technology. May, 2023. 
+* [Assigning AI: Seven Ways of Using AI in Class](https://www.oneusefulthing.org/p/assigning-ai-seven-ways-of-using). Ethan Mollick. Jun, 2023.
 * [Assigning AI: Seven Approaches for Students, with Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4475995). Ethan R. Mollick and Lilach Mollick. Jun, 2023.
 * [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
 * [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). Emma Sabzalieva and Arianna Valentini, UNESCO. April, 2023. 
