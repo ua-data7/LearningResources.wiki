@@ -173,7 +173,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 06/12/2023 (C. Lizárraga)
+Last update: 07/03/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
