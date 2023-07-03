@@ -155,7 +155,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
 * [Artificial Intelligence and the Future of Teaching and Learning. Insights and Recommendations](https://tech.ed.gov/files/2023/05/ai-future-of-teaching-and-learning-report.pdf). Office of Educational Technology. May, 2023. 
-* [Assigning AI: Seven Approaches for Students, with Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4475995). Ethan R. Mollick and Lilach Mollick.
+* [Assigning AI: Seven Approaches for Students, with Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4475995). Ethan R. Mollick and Lilach Mollick. Jun, 2023.
 * [Can large language models write reflectively](https://www.sciencedirect.com/science/article/pii/S2666920X2300019X#se0170). [Computers and Education: Artificial Intelligence](https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence), Vol. 4, 2023.
 * [ChatGPT and Artificial Intelligence in Higher Education. A Quick Start](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf). Emma Sabzalieva and Arianna Valentini, UNESCO. April, 2023. 
 * [ChatGPT and Higher Education: Initial Prevalence and Areas of Interest](https://er.educause.edu/articles/2023/3/chatgpt-and-higher-education-initial-prevalence-and-areas-of-interest). _Educause Review_, March 15th, 2023. 
@@ -165,6 +165,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
 * [How to use ChatGPT to support teachers: The good, the bad, and the ugly](https://blogs.worldbank.org/education/how-use-chatgpt-support-teachers-good-bad-and-ugly?cid=edu_tt_education_en_ext). [Tracy Wilichowski](https://blogs.worldbank.org/team/tracy-wilichowski),[Cristóbal Cobo](https://blogs.worldbank.org/team/cristobal-cobo). May 02, 2023.
 * [Rethinking the entwinement between artificial intelligence and human learning: What capabilities do learners need for a world with AI?](https://www.sciencedirect.com/science/article/pii/S2666920X2200011X). Lina Markauskaite et al., Computers and Education: Artificial Intelligence, Volume 3, 2022.
+* [Using AI to Implement Effective Teaching Strategies in Classrooms: Five Strategies, Including Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4391243). Ethan R. Mollick and Lilach Mollick. March, 2023.
 * [Why GPT detectors aren't a solution to the AI cheating problem](https://techxplore.com/news/2023-05-gpt-detectors-solution-ai-problem.html). Techxplore. May 18, 2023.
 
 
