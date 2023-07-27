@@ -15,6 +15,7 @@ A small list of available resources.
 * [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
 * [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care).
+* [Data Science Cookie Cutter Template](https://github.com/khuyentran1401/data-science-template/tree/prefect-poetry).
 * [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
 * [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
