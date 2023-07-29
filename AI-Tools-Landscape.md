@@ -26,6 +26,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Bard](https://bard.google.com/). Google.
 * [ChatGPT](https://chat.openai.com/)
+* [Claude](https://claude.ai/login). ANTHROP\C.
 * [glean](https://www.glean.com)
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
 * [mem](https://get.mem.ai)
@@ -41,11 +42,12 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### Text-to-image
 
+* [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
 * [Deep Dream Generator](https://deepdreamgenerator.com)
 * [Image Creator](https://www.bing.com/create). Bing.
-* [StableDiffusion](https://stablediffusionweb.com/) 
-* [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
+* [Leonardo](https://leonardo.ai)
 * [Midjourney](https://midjourney.com/)
+* [StableDiffusion](https://stablediffusionweb.com/) 
 
 #### Text-to-video
 
