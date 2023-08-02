@@ -25,6 +25,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### General AI Chat bots
 
 * [Bard](https://bard.google.com/). Google.
+* [Bing Chat](https://www.bing.com/new). Microsoft.
 * [ChatGPT](https://chat.openai.com/)
 * [Claude](https://claude.ai/login). ANTHROP\C.
 * [glean](https://www.glean.com)
@@ -93,8 +94,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
 * [Codex](https://openai.com/blog/openai-codex). OpenAI.
 * [Code Whisperer](https://aws.amazon.com/codewhisperer/). Amazon. 
-* [CoPilot](https://github.com/features/copilot). Github.
+* [CoPilot X](https://github.com/features/preview/copilot-x). Github.
 * [Ghostwriter](https://replit.com/site/ghostwriter). Replit.
+* [Tabnine](https://www.tabnine.com/)
 
 #### Web browsers tab managers
 
@@ -111,6 +113,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html),
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 * [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
+* [Eleuther AI](https://www.eleuther.ai/). AI Research.
 * [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
 * [topAI Tools](https://topai.tools/). Searchable AI tools site by categories.
 
@@ -122,6 +125,8 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Educators](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
 * [Using ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education)
+* [There is an AI for that](https://theresanaiforthat.com/). AI aggregator.
+* [Future Tools](https://www.futuretools.io/). AI Tools.
 
 ***
 
@@ -176,7 +181,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 07/29/2023 (C. Lizárraga)
+Last update: 08/01/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
