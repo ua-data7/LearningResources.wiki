@@ -56,6 +56,7 @@ A small list of available resources.
 * [Mendeley](https://www.mendeley.com)
 * [Open Knowledge Maps](https://openknowledgemaps.org)
 * [Semantic Scholar](https://www.semanticscholar.org)
+* [Workflowhub.eu](https://workflowhub.eu/). A registry for describing, sharing and publishing scientific computational workflows.
 
 ***
 
@@ -63,6 +64,7 @@ A small list of available resources.
 
 * [Fishare.com](https://figshare.com/). [UA Figshare](https://arizona.figshare.com/)
 * [Directory of Open Access Repositories - OpenDOAR](https://v2.sherpa.ac.uk/opendoar/). University of Nottingham, University of Lund. JISC, UK.
+* [Image Data Resource](https://idr.openmicroscopy.org/). 
 * [Open Source Framework - OSF](https://osf.io/)
 * [Registry of Open Access Repositories - ROAR](http://roar.eprints.org/). University of Southampton, UK.
 * [Zenodo.org](https://zenodo.org/). CERN, CH. 
