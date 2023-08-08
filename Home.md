@@ -29,12 +29,12 @@ Here you will find a collection of digital resources for helping to learn about 
 ### Training Workshops & Events
 
 * [UA Data Science Institute Events Calendar](https://datascience.arizona.edu/calendar)
-* [UA DATA7 Workshops](https://github.com/ua-data7/Workshops/wiki)
+* [UA Data Science Trainings](https://workshops-uad7.github.io/)
 
 ***
 
 Created: 01/22/2022 (C. Lizarraga); 
-Last update: 01/27/2022 (C. Lizarraga)
+Last update: 08/08/2023 (C. Lizarraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
