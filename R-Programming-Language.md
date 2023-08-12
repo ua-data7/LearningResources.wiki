@@ -10,6 +10,7 @@ A small set of available resources.
 * [A succint introduction to R](http://r-guide.steveharoz.com/). Steve Haroz.
 * [Advanced R, 2nd. Ed.](http://adv-r.had.co.nz/Introduction.html). Hadley Wickham.
 * [Advanced R Solutions](https://advanced-r-solutions.rbind.io/index.html). 3rd. Ed.  Malte Grosser, Henning Baumann, Hadley Wickham.
+* [Best Practices for Data Visualization](https://royal-statistical-society.github.io/datavisguide/docs/principles.html). Andreas Krause, Nicola Rennie, Brian Tarran. Royal Statistical Society.
 * [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy.
 * [Data Visualization with R](https://ladal.edu.au/dviz.html#Introduction). Martin Schweinberger.
 * [Efficient R programming](https://csgillespie.github.io/efficientR/). Colin Gillespie.
@@ -61,4 +62,4 @@ A small set of available resources.
 
 ***
 
-Updated: 12/03/2022 (C. Lizarraga)
+Updated: 08/11/2023 (C. Lizarraga)
