@@ -121,6 +121,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### LLM Applications
 
+* [Introduction to Large Language Models](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). Data Science Institute, University of Arizona.
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Educators](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
