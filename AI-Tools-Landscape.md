@@ -27,7 +27,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Bard](https://bard.google.com/). Google.
 * [Bing Chat](https://www.bing.com/new). Microsoft.
 * [ChatGPT](https://chat.openai.com/)
-* [Claude](https://claude.ai/login). ANTHROP\C.
+* [Claude](https://claude.ai/login). Anthropic.
 * [glean](https://www.glean.com)
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
 * [mem](https://get.mem.ai)
