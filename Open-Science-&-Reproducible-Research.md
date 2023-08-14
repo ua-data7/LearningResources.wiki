@@ -11,6 +11,7 @@ A small list of available resources.
 
 ## Digital Resources
 
+* [Applying the ‘CARE Principles for Indigenous Data Governance’ to ecology and biodiversity research](https://www.nature.com/articles/s41559-023-02161-2). Lydia Jennings _et al._. Nature, (2023). 
 * [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
 * [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
