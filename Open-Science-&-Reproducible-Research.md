@@ -56,6 +56,7 @@ A small list of available resources.
 * [Google Scholar](https://scholar.google.com)
 * [Mendeley](https://www.mendeley.com)
 * [Open Knowledge Maps](https://openknowledgemaps.org)
+* [ResearchRabbit](https://www.researchrabbit.ai/)
 * [Semantic Scholar](https://www.semanticscholar.org)
 * [Workflowhub.eu](https://workflowhub.eu/). A registry for describing, sharing and publishing scientific computational workflows.
 
@@ -73,5 +74,5 @@ A small list of available resources.
 
 ***
 
-Updated: 02/09/2023. (C. Lizarraga)
+Updated: 08/16/2023. (C. Lizarraga)
 
