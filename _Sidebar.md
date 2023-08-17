@@ -15,6 +15,7 @@
 * [Open Science & Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
 * [AI Tools Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
 
+[**UArizona Data Science Workshops**](https://workshops-uad7.github.io/)
 
 ***
 
