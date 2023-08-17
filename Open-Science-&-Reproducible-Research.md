@@ -49,6 +49,12 @@ A small list of available resources.
 
 ***
 
+### Other Open Science Resources
+
+* [Delightful Open Science](https://codeberg.org/teaserbot-labs/delightful-open-science)
+* [FOSS - Foundational Open Science Skills](https://foss.cyverse.org/). CyVerse, University of Arizona. 
+
+
 ### AI Open Science Research Tools
 
 * [Connected Papers](https://www.connectedpapers.com)
