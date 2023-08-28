@@ -25,6 +25,7 @@
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar.
 * [Introduction to Machine Learning](https://alex.smola.org/drafts/thebook.pdf). Alex Smola and S.V.N. Vishwanathan.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
+* [Introduction to Reinforcement Learning](https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf). Richard S. Sutton, Andrew G. Barto. 
 * [Intuitive Machine Learning](https://github.com/VincentGranville/Machine-Learning). Vincent Granville. 
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
