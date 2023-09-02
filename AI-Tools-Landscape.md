@@ -66,13 +66,14 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Jukebox](https://openai.com/research/jukebox). OpenAI.
 * [Murf AI](https://murf.ai/)
 
-#### AI Research assistants
+#### AI Knowledge Discovery / Research Assistants
 
 * [chatPDF](https://www.chatpdf.com/)
 * [Consensus](https://consensus.app/)
 * [Cradle](https://cradle.bio). (Proteins design).
 * [Elicit](https://elicit.org/) 
 * [Genei](https://www.genei.io/)
+* [Perplexity](https://www.perplexity.ai/)
 * [Research Rabbit](https://www.researchrabbit.ai/) 
 * [SciSummary](https://scisummary.com/) 
 * [SciSpace - typeset.io](https://typeset.io/)
