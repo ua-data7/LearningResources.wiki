@@ -30,6 +30,7 @@ A small set of available resources.
 * [Modern Data Science with R, 2ed.](https://mdsr-book.github.io/mdsr2e/) Benjamin S. Baumer, Daniel T. Kaplan, and Nicholas J. Horton.
 * [R for Data Analysis](https://trevorfrench.github.io/R-for-Data-Analysis/). Trevor French.
 * [R for Data Science](https://r4ds.had.co.nz/). Hadley Wickham, Garrett Grolemund.
+* [R for Data Science. 2nd Edition](https://r4ds.hadley.nz/). Hadley Wickhan, Mine Çentinkaya-Rundel, Garrett Grolemund. 
 * [R for Data Science: Exercise Solutions](https://jrnold.github.io/r4ds-exercise-solutions/). Jeffery B. Arnold.
 * [R Cookbook](https://rc2e.com/). James D. Long and Paul Teetor.
 * [R Graphics Cookbook, 2nd. Ed.](https://r-graphics.org/). Winston Chang. 
@@ -62,4 +63,4 @@ A small set of available resources.
 
 ***
 
-Updated: 08/11/2023 (C. Lizarraga)
+Updated: 09/05/2023 (C. Lizarraga)
