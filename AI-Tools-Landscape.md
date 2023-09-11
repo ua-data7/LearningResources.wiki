@@ -82,11 +82,17 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [TextLayer](https://textlayer.ai/search)
 * [Wizdom.ai](https://www.wizdom.ai)
 
+#### Chrome Extensions
+
+* [WebChatGPT](https://chrome.google.com/webstore/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn). ChatGPT/Claude/Bard/Bing.
+* [Google Search Labs](https://labs.google.com/search/experiments?authuser=0&source=smp.23q2USLabs.29&is=ag)
+
 #### General Writing Assistants
 
 * [Jasper](https://www.jasper.ai/?fpr=anne-laure13)
 * [Lex](https://lex.page)
 * [LuciaAI](https://luciaai.com)
+* [Notion](https://www.notion.so/product)
 * [Rytr](https://rytr.me)
 
 
@@ -186,7 +192,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 08/01/2023 (C. Lizárraga)
+Last update: 09/11/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
