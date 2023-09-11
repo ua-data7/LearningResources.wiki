@@ -31,15 +31,16 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [glean](https://www.glean.com)
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
 * [mem](https://get.mem.ai)
-* [Notion AI](https://www.notion.so/product/ai)
+* [Notion](https://www.notion.so/product/ai)
 * [OpenIndex.ai](https://www.openindex.ai/chat)
 * [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
 * [Rewind](https://www.rewind.ai) 
 
-#### AI Detection tools
+#### Chat bots as Chrome Extensions
 
-* [GPTzero](https://gptzero.me/)
-* [ZeroGPT](https://www.zerogpt.com/)  
+* [WebChatGPT](https://chrome.google.com/webstore/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn). ChatGPT/Claude/Bard/Bing.
+* [Google Search Labs - Generative](https://labs.google.com/search/experiments?authuser=0&source=smp.23q2USLabs.29&is=ag)
+
 
 #### Text-to-image
 
@@ -82,10 +83,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [TextLayer](https://textlayer.ai/search)
 * [Wizdom.ai](https://www.wizdom.ai)
 
-#### Chrome Extensions
-
-* [WebChatGPT](https://chrome.google.com/webstore/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn). ChatGPT/Claude/Bard/Bing.
-* [Google Search Labs](https://labs.google.com/search/experiments?authuser=0&source=smp.23q2USLabs.29&is=ag)
 
 #### General Writing Assistants
 
