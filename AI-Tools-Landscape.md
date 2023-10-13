@@ -167,7 +167,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### ChatGPT in Education
 
-* [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/multimedia). University of Arizona Libraries. 
+* [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
 * [Introduction to Large Language Models (LLMs)](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). Data Science Institute, University of Arizona.
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
