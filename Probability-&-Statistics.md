@@ -14,7 +14,7 @@ A list of some available resources.
 * [Forecasting in Economics, Business, Finance, and Beyond](https://www.sas.upenn.edu/~fdiebold/Teaching221/Forecasting.pdf). Francis X. Diebold. The University of Pennsylvania.
 * [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
 * [Introduction to Mathematical Statistics, 8 ed.](https://minerva.it.manchester.ac.uk/~saralees/statbook2.pdf). Rober V. Hogg, Joseph W. McKean, Allen T. Craig.
-* [Introduction to Modern Statistics](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
+* [Introduction to Modern Statistics, 2nd. Ed.](https://openintro-ims2.netlify.app/) | [1st. Ed.](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
 * [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
 * [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
@@ -36,5 +36,5 @@ A list of some available resources.
 
 ***
 
-Updated: 03/22/2023 (C. Lizarraga)
+Updated: 10/15/2023 (C. Lizarraga)
 
