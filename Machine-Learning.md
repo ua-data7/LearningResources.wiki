@@ -33,6 +33,7 @@
 * [Machine Learning with PyTorch and Scikit-Learn Book](https://github.com/rasbt/machine-learning-book). Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili.
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Machine Learning Yearning](https://github.com/ajaymache/machine-learning-yearning/blob/master/full%20book/machine-learning-yearning.pdf). Andrew Ng.
+* [Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory](https://arxiv.org/pdf/2310.20360.pdf). Arnulf Jentzen, Benno Kuckuck and Philippe von Wurstemberger.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
 * [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman.
@@ -99,4 +100,4 @@
 ***
 
 
-Updated: 11/02/2023 (C. Lizarraga)
+Updated: 11/10/2023 (C. Lizarraga)
