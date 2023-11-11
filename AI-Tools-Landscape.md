@@ -125,6 +125,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### LLM Applications
 
+* [GPT 101. Prompt Engineering & AI Application deployment](https://ua-data7.github.io/introllms/). Data Science Institute, University of Arizona. 
 * [Introduction to Large Language Models](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). Data Science Institute, University of Arizona.
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
@@ -169,8 +170,13 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
+* [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig,University of Arizona. 
 * [Introduction to Large Language Models (LLMs)](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). Data Science Institute, University of Arizona.
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
+
+*** 
+
+* [AI Toolkit for Educators](https://www.ai4t.eu/wp-content/uploads/2023/10/AI-Toolkit-for-Educators_v2_def_for_now.pdf). Stella Lee. 
 * [Artificial Intelligence and the Future of Teaching and Learning. Insights and Recommendations](https://tech.ed.gov/files/2023/05/ai-future-of-teaching-and-learning-report.pdf). Office of Educational Technology. May, 2023. 
 * [Assigning AI: Seven Ways of Using AI in Class](https://www.oneusefulthing.org/p/assigning-ai-seven-ways-of-using). Ethan Mollick. Jun, 2023.
 * [Assigning AI: Seven Approaches for Students, with Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4475995). Ethan R. Mollick and Lilach Mollick. Jun, 2023.
@@ -180,9 +186,11 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Creating a collection of creative ideas to use AI in education](https://creativehecommunity.wordpress.com/2023/02/02/creating-a-collection-of-creative-ideas-to-use-ai-in-education/). [See in Google Slides](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). ([Download PDF book](https://zenodo.org/record/8072950/files/2023_06_22_101%20101%20creative%20ideas%20on%20using%20AI%20in%20Education.pdf))March, 2023.
 * [Educators considerations for ChatGPT](https://platform.openai.com/docs/chatgpt-education). OpenAI Documentation.
 * [EDUCAUSE QuickPoll Results: Adopting and Adapting to Generative AI in Higher Ed Tech](https://er.educause.edu/articles/2023/4/educause-quickpoll-results-adopting-and-adapting-to-generative-ai-in-higher-ed-tech). _Educause Research Notes_, April 17, 2023.
+* [Guidance for generative AI in education and research](https://unesdoc.unesco.org/ark:/48223/pf0000386693). UNESCO, 2023. 
 * [GPT detectors are biased against non-native English writers](https://arxiv.org/abs/2304.02819). ArXiv. April 18, 2023.
 * [How to use ChatGPT to support teachers: The good, the bad, and the ugly](https://blogs.worldbank.org/education/how-use-chatgpt-support-teachers-good-bad-and-ugly?cid=edu_tt_education_en_ext). [Tracy Wilichowski](https://blogs.worldbank.org/team/tracy-wilichowski), [Cristóbal Cobo](https://blogs.worldbank.org/team/cristobal-cobo). May 02, 2023.
 * [Rethinking the entwinement between artificial intelligence and human learning: What capabilities do learners need for a world with AI?](https://www.sciencedirect.com/science/article/pii/S2666920X2200011X). Lina Markauskaite et al., Computers and Education: Artificial Intelligence, Volume 3, 2022.
+* [Understanding AI for School: tips for school leaders](https://tdtrust.org/2023/09/08/download-understanding-ai-for-school-tips-for-school-leaders/). Teacher Development Trust (TDT), in collaboration with ISTE, NAHT, ASCL, and CST, UK. 
 * [Using AI to Implement Effective Teaching Strategies in Classrooms: Five Strategies, Including Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4391243). Ethan R. Mollick and Lilach Mollick. March, 2023.
 * [Why GPT detectors aren't a solution to the AI cheating problem](https://techxplore.com/news/2023-05-gpt-detectors-solution-ai-problem.html). Techxplore. May 18, 2023.
 
@@ -190,7 +198,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 09/11/2023 (C. Lizárraga)
+Last update: 11/10/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
