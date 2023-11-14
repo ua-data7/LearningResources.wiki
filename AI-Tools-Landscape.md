@@ -68,7 +68,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### Text-to-audio
 
 * [Eleven Labs](https://elevenlabs.io)
-* [Jukebox](https://openai.com/research/jukebox). OpenAI.
 * [Murf AI](https://murf.ai/)
 
 #### AI Knowledge Discovery / Research Assistants
