@@ -52,7 +52,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Firefly](https://firefly.adobe.com/). Adobe
 * [Image Creator](https://www.bing.com/create). (Use [Microsoft Edge](https://www.microsoft.com/en-us/edge/download))
 * [Leonardo](https://leonardo.ai)
-* [Midjourney](https://midjourney.com/)
+* [Midjourney](https://midjourney.com/)(via Discord channel)
 * [StableDiffusion](https://stablediffusionweb.com/) 
 
 #### Text-to-video
