@@ -28,7 +28,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Bing Chat](https://www.bing.com/chat). (Use [Microsoft Edge](https://www.microsoft.com/en-us/edge/download)).
 * [GPT 3.5](https://chat.openai.com/) | [GPT 4.0](https://openai.com/product/gpt-4). OpenAI.
 * [Claude](https://claude.ai/login). Anthropic.
-* [Notion.so](https://www.notion.so/product/ai)
 * [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
 
@@ -88,10 +87,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### General Writing Assistants
 
-* [Jasper](https://www.jasper.ai/?fpr=anne-laure13)
+* [Jasper](https://www.jasper.ai/)
 * [Lex](https://lex.page)
-* [LuciaAI](https://luciaai.com)
-* [Notion](https://www.notion.so/product)
+* [Notion.so](https://www.notion.so/product)
 * [Rytr](https://rytr.me)
 
 
