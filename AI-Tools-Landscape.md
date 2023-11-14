@@ -26,14 +26,15 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Bard](https://bard.google.com/). Google.
 * [Bing Chat](https://www.bing.com/new). Microsoft.
-* [ChatGPT](https://chat.openai.com/)
+* [ChatGPT](https://chat.openai.com/). OpenAI.
 * [Claude](https://claude.ai/login). Anthropic.
 * [glean](https://www.glean.com)
 * [GPT-4.0](https://openai.com/product/gpt-4). OpenAI.
 * [mem](https://get.mem.ai)
 * [Notion](https://www.notion.so/product/ai)
 * [OpenIndex.ai](https://www.openindex.ai/chat)
-* [Poe](https://poe.com/) (Collection: Sage, GPT-4, [Claude+](https://www.anthropic.com/), Claude-instant, ChatGPT, [NeevaAI](https://neeva.com/index), DragonFly)
+* [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
+* [Poe](https://poe.com/). (Offers a wide collection of bots).
 * [Rewind](https://www.rewind.ai) 
 
 #### Chat bots as Chrome Extensions
