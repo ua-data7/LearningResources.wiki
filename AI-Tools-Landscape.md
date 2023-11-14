@@ -26,14 +26,17 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [Bard](https://bard.google.com/). Google.
 * [Bing Chat](https://www.bing.com/new). Microsoft.
-* [ChatGPT 3.5](https://chat.openai.com/) | [chatGPT 4.0 + DALL-E 3.0](https://openai.com/product/gpt-4). OpenAI.
+* [GPT 3.5](https://chat.openai.com/) | [GPT 4.0](https://openai.com/product/gpt-4). OpenAI.
 * [Claude](https://claude.ai/login). Anthropic.
-* [glean](https://www.glean.com)
-* [mem](https://get.mem.ai)
-* [Notion](https://www.notion.so/product/ai)
-* [OpenIndex.ai](https://www.openindex.ai/chat)
+* [Notion.so](https://www.notion.so/product/ai)
 * [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
+
+**other options**
+
+* [glean](https://www.glean.com)
+* [mem](https://get.mem.ai)
+* [OpenIndex.ai](https://www.openindex.ai/chat)
 * [Rewind](https://www.rewind.ai) 
 
 #### Chat bots as Chrome Extensions
@@ -43,7 +46,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 
 #### Text-to-image
-
 
 * [DALL-E 3.0](https://openai.com/dall-e-3). OpenAI.
 * [Deep Dream Generator](https://deepdreamgenerator.com)
