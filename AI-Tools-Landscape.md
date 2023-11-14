@@ -44,8 +44,10 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### Text-to-image
 
-* [DALL-E-2.0](https://openai.com/product/dall-e-2). OpenAI.
+
+* [DALL-E 3.0](https://openai.com/dall-e-3). OpenAI.
 * [Deep Dream Generator](https://deepdreamgenerator.com)
+* [Firefly](https://firefly.adobe.com/). Adobe
 * [Image Creator](https://www.bing.com/create). Bing.
 * [Leonardo](https://leonardo.ai)
 * [Midjourney](https://midjourney.com/)
@@ -198,7 +200,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 11/10/2023 (C. Lizárraga)
+Last update: 11/13/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
