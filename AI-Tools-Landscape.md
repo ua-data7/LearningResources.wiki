@@ -25,7 +25,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### General AI Chat bots
 
 * [Bard](https://bard.google.com/). Google.
-* [Bing Chat](https://www.bing.com/new). Microsoft.
+* [Bing Chat](https://www.bing.com/chat). (Use [Microsoft Edge](https://www.microsoft.com/en-us/edge/download)).
 * [GPT 3.5](https://chat.openai.com/) | [GPT 4.0](https://openai.com/product/gpt-4). OpenAI.
 * [Claude](https://claude.ai/login). Anthropic.
 * [Notion.so](https://www.notion.so/product/ai)
@@ -48,12 +48,14 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### Text-to-image
 
 * [DALL-E 3.0](https://openai.com/dall-e-3). OpenAI.
-* [Deep Dream Generator](https://deepdreamgenerator.com)
 * [Firefly](https://firefly.adobe.com/). Adobe
-* [Image Creator](https://www.bing.com/create). Bing.
+* [Image Creator](https://www.bing.com/create). (Use [Microsoft Edge](https://www.microsoft.com/en-us/edge/download))
 * [Leonardo](https://leonardo.ai)
 * [Midjourney](https://midjourney.com/)
 * [StableDiffusion](https://stablediffusionweb.com/) 
+
+**other options**
+* [Deep Dream Generator](https://deepdreamgenerator.com)
 
 #### Text-to-video
 
