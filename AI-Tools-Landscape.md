@@ -127,7 +127,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ***
 
-### LLM Applications Materials by the Educators Team, Data Science Institute, University of Arizona. 
+### LLM Applications Materials 
+
+#### Educators Team, Data Science Institute, University of Arizona. 
 
 * [GPT 101. Prompt Engineering & AI Application deployment](https://ua-data7.github.io/introllms/). 
 * [Introduction to Large Language Models](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). 
@@ -135,7 +137,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Educators](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
 * [Using ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education)
-
 
 ***
 
