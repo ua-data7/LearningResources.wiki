@@ -77,7 +77,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Cradle](https://cradle.bio). (Proteins design).
 * [Elicit](https://elicit.org/) 
 * [Genei](https://www.genei.io/)
-* [Perplexity](https://www.perplexity.ai/)
 * [Research Rabbit](https://www.researchrabbit.ai/) 
 * [SciSummary](https://scisummary.com/) 
 * [SciSpace - typeset.io](https://typeset.io/)
