@@ -122,6 +122,8 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Eleuther AI](https://www.eleuther.ai/). AI Research.
 * [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
 * [topAI Tools](https://topai.tools/). Searchable AI tools site by categories.
+* [There is an AI for that](https://theresanaiforthat.com/). AI aggregator.
+* [Future Tools](https://www.futuretools.io/). AI Tools.
 
 ***
 
@@ -133,8 +135,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Educators](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
 * [Using ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education)
-* [There is an AI for that](https://theresanaiforthat.com/). AI aggregator.
-* [Future Tools](https://www.futuretools.io/). AI Tools.
+
 
 ***
 
