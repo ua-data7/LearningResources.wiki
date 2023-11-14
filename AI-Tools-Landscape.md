@@ -96,7 +96,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### Code assistants
 
 * [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
-* [Codex](https://openai.com/blog/openai-codex). OpenAI.
+* Included in [Bard](https://bard.google.com/). Google.
+* Included in [GPT 3.5](https://chat.openai.com/) | [GPT 4.0](https://openai.com/product/gpt-4). OpenAI.
+* Included in [Claude](https://claude.ai/login). Anthropic.
 * [Code Whisperer](https://aws.amazon.com/codewhisperer/). Amazon. 
 * [CoPilot X](https://github.com/features/preview/copilot-x). Github.
 * [Ghostwriter](https://replit.com/site/ghostwriter). Replit.
