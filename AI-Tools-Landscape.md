@@ -120,17 +120,17 @@ These are just a few of the many AI Tools innovations that are happening today. 
 [LLaMA](https://arxiv.org/abs/2302.13971)). Demos.
 * [CLI Tools for working with ChatGPT and other LLMs](https://simonwillison.net/2023/May/18/cli-tools-for-llms/)
 * [Eleuther AI](https://www.eleuther.ai/). AI Research.
-* [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
-* [topAI Tools](https://topai.tools/). Searchable AI tools site by categories.
-* [There is an AI for that](https://theresanaiforthat.com/). AI aggregator.
 * [Future Tools](https://www.futuretools.io/). AI Tools.
+* [OpenIndex chats](https://www.openindex.ai/chat). Chat agents.
+* [There is an AI for that](https://theresanaiforthat.com/). AI aggregator.
+* [topAI Tools](https://topai.tools/). Searchable AI tools site by categories.
 
 ***
 
-### LLM Applications
+### LLM Applications Materials by the Educators Team, Data Science Institute, University of Arizona. 
 
-* [GPT 101. Prompt Engineering & AI Application deployment](https://ua-data7.github.io/introllms/). Data Science Institute, University of Arizona. 
-* [Introduction to Large Language Models](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). Data Science Institute, University of Arizona.
+* [GPT 101. Prompt Engineering & AI Application deployment](https://ua-data7.github.io/introllms/). 
+* [Introduction to Large Language Models](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). 
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Educators](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
@@ -141,7 +141,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### Prompt Engineering Tutorials / Cheat Sheets
 
-* [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics). Data Science Institute, University of Arizona.
 * [250+ Best Google Bard Prompts](https://www.theinsaneapp.com/2023/05/best-google-bard-prompts.html). Insane.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
 * [A Guide to Using ChatGPT For Data Science Projects](https://www.datacamp.com/tutorial/chatgpt-data-science-projects). Datacamp.
@@ -164,7 +163,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ### GPT Technologies 
 
-* [Ai and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
+* [AI and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). _Nature, News_ | 17 April 2023.
 * [Ten Years of AI in Review. From image classification to chatbot therapy](https://towardsdatascience.com/ten-years-of-ai-in-review-85decdb2a540). Thomas A. Dorfer. Towards Data Science, Medium. May 23, 2023. 
 * [The state of GPT](https://threadreaderapp.com/thread/1661236778458832896.html?s=20). Andrej Karpathy via Alex Volkov. May 24, 2023.
@@ -174,7 +173,6 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
 * [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig,University of Arizona. 
-* [Introduction to Large Language Models (LLMs)](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). Data Science Institute, University of Arizona.
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
 
 *** 
