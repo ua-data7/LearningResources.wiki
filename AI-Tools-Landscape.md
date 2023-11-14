@@ -48,14 +48,12 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### Text-to-image
 
 * [DALL-E 3.0](https://openai.com/dall-e-3). OpenAI.
+* [Deep Dream Generator](https://deepdreamgenerator.com)
 * [Firefly](https://firefly.adobe.com/). Adobe
 * [Image Creator](https://www.bing.com/create). (Use [Microsoft Edge](https://www.microsoft.com/en-us/edge/download))
 * [Leonardo](https://leonardo.ai)
 * [Midjourney](https://midjourney.com/)
 * [StableDiffusion](https://stablediffusionweb.com/) 
-
-**other options**
-* [Deep Dream Generator](https://deepdreamgenerator.com)
 
 #### Text-to-video
 
