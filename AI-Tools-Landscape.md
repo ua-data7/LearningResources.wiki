@@ -92,6 +92,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Notion.so](https://www.notion.so/product)
 * [Rytr](https://rytr.me)
 
+#### AI Generated Presentation Templates
+
+* [SlidesPilot](https://www.slidespilot.com/)
 
 #### Code assistants
 
