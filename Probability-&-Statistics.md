@@ -17,6 +17,7 @@ A list of some available resources.
 * [Introduction to Modern Statistics, 2nd. Ed.](https://openintro-ims2.netlify.app/) | [1st. Ed.](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
 * [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
+* [Modern Statistics for Modern Biology](https://www.huber.embl.de/msmb/). Susan Holmes, Wolfang Huber. 
 * [Modern Statistics with R](http://www.modernstatisticswithr.com/). Mans Thulin.
 * [Practical Statistics for Data Scientists](https://github.com/gedeck/practical-statistics-for-data-scientists). Peter Bruce, Andrew Bruce, and Peter Gedeck.
 * [Practical Statistics in Medicine with R](https://bougioukas-medstats-r.netlify.app). Konstantinos I. Bougioukas.
