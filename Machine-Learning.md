@@ -76,6 +76,7 @@
 
 ### Open Courses
 
+* [Applications of Deep Neural Networks](https://github.com/jeffheaton/app_deep_learning). T81 558, Jeff Heaton. Washington University in Saint Louis.
 * [Applied Machine Learning](https://cornelltech.github.io/cs5785-fall-2019/). 2019 Fall CS5785 Cornell Tech. 
 * [Full Stack Machine Learning](https://fullstackdeeplearning.com/). Full Stack Deep Learning. 
 * [Introduction to Deep Learning](https://cds.nyu.edu/deep-learning/). Yann LeCun, NYU. 
