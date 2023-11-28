@@ -1,6 +1,8 @@
 
 ## Current Landscape of AI Tools
 
+**(This page: https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)**
+
 <img src="https://miro.medium.com/v2/resize:fit:1400/format:webp/0*PK7Fcjha33_Jn36q.png" width=640> <br>
 ([Image credit: HungryMind, Medium](https://medium.com/seeds-for-the-future/the-landscape-of-ai-tools-b5bb62c46022))
 
