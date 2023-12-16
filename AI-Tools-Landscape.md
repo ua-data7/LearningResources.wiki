@@ -171,6 +171,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 * [AI and I: The Age of Artificial Creativity](https://nesslabs.com/artificial-creativity). Nesslabs. 
 * [AI science search engines are exploding in number — are they any good?](https://www.nature.com/articles/d41586-023-01273-w). _Nature, News_ | 17 April 2023.
+* [Language Models: A Guide for the Perplexed](https://arxiv.org/abs/2311.17301)
 * [Ten Years of AI in Review. From image classification to chatbot therapy](https://towardsdatascience.com/ten-years-of-ai-in-review-85decdb2a540). Thomas A. Dorfer. Towards Data Science, Medium. May 23, 2023. 
 * [The state of GPT](https://threadreaderapp.com/thread/1661236778458832896.html?s=20). Andrej Karpathy via Alex Volkov. May 24, 2023.
 
