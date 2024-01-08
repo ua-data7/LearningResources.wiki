@@ -11,19 +11,27 @@ A small list of available resources.
 
 ## Digital Resources
 
+### Data Principles
+
 * [Applying the ‘CARE Principles for Indigenous Data Governance’ to ecology and biodiversity research](https://www.nature.com/articles/s41559-023-02161-2). Lydia Jennings _et al._. Nature, (2023). 
+* [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care).
+* [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
+* [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
+* [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons.
+* [F*ck Workflows: when parts of FAIR are missing](https://arxiv.org/pdf/2209.09022.pdf). Sean R. Wilkinson _et al._, Arrive.org (2022). 
+* [TRUST](https://www.rd-alliance.org/rda-community-effort-trust-principles-digital-repositories)
+* [The CARE Principles for Indigenous Data Governance](https://datascience.codata.org/articles/10.5334/dsj-2020-043/). The Data Science Journal (DSJ).
+* [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618). Wilkinson, M., Dumontier, M., Aalbersberg, I. et al., Sci Data 3, 160018 (2016). 
+
+## General references
+
 * [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
 * [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
-* [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care).
 * [Data Science Cookie Cutter Template](https://github.com/khuyentran1401/data-science-template/tree/prefect-poetry).
 * [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
-* [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
-* [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
-* [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
 * [Foundational Open Science Skills (FOSS) ](https://foss.cyverse.org/). Cyverse.
-* [F*ck Workflows: when parts of FAIR are missing](https://arxiv.org/pdf/2209.09022.pdf). Sean R. Wilkinson _et al._, Arrive.org (2022). 
 * [GIDA: Global Indigenous Data Allience](https://www.gida-global.org/). Promoting Indigenous Control of Indigenous Data. 
 * [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph.
 * [Indigenous Peoples and Research Sovereignty](https://www.frontiersin.org/research-topics/40770/indigenous-people-and-research-sovereignty#articles). Frontiers Research Topics (2023).
@@ -43,8 +51,6 @@ A small list of available resources.
 * [Reproducibility vs. Replicability: A Brief History of the Confused Terminology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778115/). Hans E. Plesser. Frontiers in Neuroinformatics (2018).
 * [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
-* [The CARE Principles for Indigenous Data Governance](https://datascience.codata.org/articles/10.5334/dsj-2020-043/). The Data Science Journal (DSJ).
-* [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618). Wilkinson, M., Dumontier, M., Aalbersberg, I. et al., Sci Data 3, 160018 (2016). 
 * [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science. 
 * [Why is reproducible open science important, and how can it be accomplished?](https://emailarizona-my.sharepoint.com/:w:/g/personal/mohammadsmajdi_email_arizona_edu/EfgtZLwqbZNGrVLto3Q4mFEBdLg7mPEdb065Oy_6fluzvw?rtime=Ansz5kge2kg). Artin Majdi, UA Data Science Institute.
 
@@ -63,6 +69,7 @@ A small list of available resources.
 * [Google Scholar](https://scholar.google.com)
 * [Mendeley](https://www.mendeley.com)
 * [Open Knowledge Maps](https://openknowledgemaps.org)
+* [Perplexity AI](https://www.perplexity.ai/)
 * [ResearchRabbit](https://www.researchrabbit.ai/)
 * [Semantic Scholar](https://www.semanticscholar.org)
 * [Workflowhub.eu](https://workflowhub.eu/). A registry for describing, sharing and publishing scientific computational workflows.
@@ -81,5 +88,5 @@ A small list of available resources.
 
 ***
 
-Updated: 11/29/2023. (C. Lizarraga)
+Updated: 01/08/2024. (C. Lizarraga)
 
