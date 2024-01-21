@@ -56,6 +56,7 @@
 #### Deep Learning
 
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
+* [Deep Learning. Foundations and Concepts](https://issuu.com/cmb321/docs/deep_learning_ebook). Christopher M. Bishop, Hugh Bishop. 
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
 * [Introduction to Reinforcement Learning](https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf). Richard S. Sutton, Andrew G. Barto. 
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
@@ -110,4 +111,4 @@
 ***
 
 
-Updated: 11/10/2023 (C. Lizarraga)
+Updated: 01/21/2024 (C. Lizarraga)
