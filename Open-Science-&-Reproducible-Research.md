@@ -30,11 +30,12 @@ A small list of available resources.
 * [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
 * [Data Science Cookie Cutter Template](https://github.com/khuyentran1401/data-science-template/tree/prefect-poetry).
+* [Data Management Short Course for Scientists](https://commons.esipfed.org/datamanagementshortcourse). ESIP Commons. 
 * [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
 * [Foundational Open Science Skills (FOSS) ](https://foss.cyverse.org/). Cyverse.
 * [GIDA: Global Indigenous Data Allience](https://www.gida-global.org/). Promoting Indigenous Control of Indigenous Data. 
-* [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infograph.
+* [How Open is it? Open Access Spectrum](https://www.plos.org/files/HowOpenIsIt_English.pdf). Public Library of Science Infographics.
 * [Indigenous Peoples and Research Sovereignty](https://www.frontiersin.org/research-topics/40770/indigenous-people-and-research-sovereignty#articles). Frontiers Research Topics (2023).
 * [Introduction to Open Science](https://cyverse-learning-materials.github.io/foss/01_intro_open_sci/). Cyverse.
 * [NIH Data Management & Sharing Policy](https://sharing.nih.gov/data-management-and-sharing-policy). NIH Scientific Data Sharing.
