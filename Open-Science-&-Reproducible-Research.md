@@ -53,10 +53,10 @@ A small list of available resources.
 * [Reproducible data analysis platform (reana)](https://www.reanahub.io/). CERN. 
 * [Reproducibility and Replicability in Science](https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science). National Academy of Science. 
 * [Reproducibility vs. Replicability: A Brief History of the Confused Terminology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5778115/). Hans E. Plesser. Frontiers in Neuroinformatics (2018).
-* [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani.  
+* [Reproducibility in Research](https://ayamitani.github.io/files/Reproducibility-in-research.pdf). Aya Mitani. 
+* [Research Data Alliance](https://rd-alliance.org/) 
 * [Software Development Resources for Data Scientists](https://www.rstudio.com/blog/software-development-resources-for-data-scientists/). Isabella Velásquez. RStudio/Blog.
-* [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical and collaborative data science. 
-* [Why is reproducible open science important, and how can it be accomplished?](https://emailarizona-my.sharepoint.com/:w:/g/personal/mohammadsmajdi_email_arizona_edu/EfgtZLwqbZNGrVLto3Q4mFEBdLg7mPEdb065Oy_6fluzvw?rtime=Ansz5kge2kg). Artin Majdi, UA Data Science Institute.
+* [The Turing Way](https://the-turing-way.netlify.app/welcome.html). A handbook to reproducible, ethical, and collaborative data science. 
 
 ***
 
