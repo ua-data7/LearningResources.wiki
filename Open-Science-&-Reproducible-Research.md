@@ -30,6 +30,7 @@ A small list of available resources.
 * [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
 * [Data Science Cookie Cutter Template](https://github.com/khuyentran1401/data-science-template/tree/prefect-poetry).
+* [Data management plan scorecard](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.325). Bradley Wade Bishop, Judit Ungvari, Hannah Gunderman, Heather Moulaison-Sandy. 
 * [Data Management Short Course for Scientists](https://commons.esipfed.org/datamanagementshortcourse). ESIP Commons. 
 * [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
