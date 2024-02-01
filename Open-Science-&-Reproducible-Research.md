@@ -15,6 +15,7 @@ A small list of available resources.
 
 * [Applying the ‘CARE Principles for Indigenous Data Governance’ to ecology and biodiversity research](https://www.nature.com/articles/s41559-023-02161-2). Lydia Jennings _et al._. Nature, (2023). 
 * [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care).
+* [Data and Digital Outputs Management Plan (DDOMP)](https://bfe-inf.github.io/toolkit/ddomp.html). The Belmont Forum e-Infrastructures and Data Management Collaborative Research Action 2018. 
 * [FAIR Principles](https://www.go-fair.org/fair-principles/). GO FAIR Initiative.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons.
