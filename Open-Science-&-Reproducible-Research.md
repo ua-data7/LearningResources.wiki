@@ -20,9 +20,9 @@ A small list of available resources.
 * [FAIR Cookbook](https://faircookbook.elixir-europe.org/content/home.html). FAIRplus project. ELIXIR community.
 * [FAIR self assessment tool](https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/). Australian Research Data Commons.
 * [F*ck Workflows: when parts of FAIR are missing](https://arxiv.org/pdf/2209.09022.pdf). Sean R. Wilkinson _et al._, Arrive.org (2022). 
-* [The TRUST Principles - An RDA Community Effort](https://www.rd-alliance.org/rda-community-effort-trust-principles-digital-repositories). Research Data Alliance.
 * [The CARE Principles for Indigenous Data Governance](https://datascience.codata.org/articles/10.5334/dsj-2020-043/). The Data Science Journal (DSJ).
-* [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618). Wilkinson, M., Dumontier, M., Aalbersberg, I. et al., Sci Data 3, 160018 (2016). 
+* [The FAIR Guiding Principles for scientific data management and stewardship](https://www.nature.com/articles/sdata201618). Wilkinson, M., Dumontier, M., Aalbersberg, I. et al., Sci Data 3, 160018 (2016).
+* [The TRUST Principles - An RDA Community Effort](https://www.rd-alliance.org/rda-community-effort-trust-principles-digital-repositories). Research Data Alliance. 
 
 ## General references
 
