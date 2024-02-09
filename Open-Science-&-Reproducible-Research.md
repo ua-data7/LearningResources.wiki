@@ -72,6 +72,7 @@ A small list of available resources.
 * [Elicit](https://elicit.org)
 * [Google Scholar](https://scholar.google.com)
 * [Mendeley](https://www.mendeley.com)
+* [OA.mg](https://oa.mg/)
 * [Open Knowledge Maps](https://openknowledgemaps.org)
 * [Perplexity AI](https://www.perplexity.ai/)
 * [ResearchRabbit](https://www.researchrabbit.ai/)
