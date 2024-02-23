@@ -26,23 +26,20 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 #### General AI Chat bots
 
-* [Bard](https://bard.google.com/). Google.
-* [Bing Chat](https://www.bing.com/chat). (Use [Microsoft Edge](https://www.microsoft.com/en-us/edge/download)).
-* [GPT 3.5](https://chat.openai.com/) | [GPT 4.0](https://openai.com/product/gpt-4). OpenAI.
-* [Claude](https://claude.ai/login). Anthropic.
+* [Anthropic's Claude](https://claude.ai/login). 
+* [Microsoft Copilot](https://www.microsoft.com/en-us/bing?ep=140&form=MA13LX&es=31).
+* [Google Gemini](https://gemini.google.com/app). 
+* [chatGPT 3.5](https://chat.openai.com/) | [chatGPT 4.0](https://openai.com/product/gpt-4). OpenAI.
 * [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
 
 **other options**
 
-* [glean](https://www.glean.com)
-* [mem](https://get.mem.ai)
-* [OpenIndex.ai](https://www.openindex.ai/chat)
-* [Rewind](https://www.rewind.ai) 
+* [YouChat](https://you.com/)
+* [ChatSonic](https://writesonic.com/chat)
 
-#### Chat bots as Chrome Extensions
+#### GenerativeAI as Chrome Extensions
 
-* [WebChatGPT](https://chrome.google.com/webstore/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn). ChatGPT/Claude/Bard/Bing.
 * [Google Search Labs - Generative](https://labs.google.com/search/experiments?authuser=0&source=smp.23q2USLabs.29&is=ag)
 
 
@@ -74,18 +71,28 @@ These are just a few of the many AI Tools innovations that are happening today. 
 #### AI Knowledge Discovery / Research Assistants
 
 * [chatPDF](https://www.chatpdf.com/)
+
+**Accelerating Search Speed**
 * [Consensus](https://consensus.app/)
-* [Cradle](https://cradle.bio). (Proteins design).
-* [Elicit](https://elicit.org/) 
-* [Genei](https://www.genei.io/)
-* [Research Rabbit](https://www.researchrabbit.ai/) 
-* [SciSummary](https://scisummary.com/) 
-* [SciSpace - typeset.io](https://typeset.io/)
-* [scite](https://scite.ai) 
+* [Litmaps](https://app.litmaps.com/)
 * [Semantic Scholar](https://www.semanticscholar.org)
+
+**Evaluating Depth Critically**
+* [Elicit](https://elicit.org/) 
+* [Scite](https://scite.ai) 
+* [SciSpace - typeset.io](https://typeset.io/)
+
+**Expanding Interdisciplinary Breadth**
+* [Connected Papers](https://www.connectedpapers.com/)
+* [Research Rabbit](https://www.researchrabbit.ai/) 
+* [Inciteful](https://inciteful.xyz/)
+
+**Other**
+* [Genei](https://www.genei.io/)
+* [SciSummary](https://scisummary.com/) 
 * [TextLayer](https://textlayer.ai/search)
 * [Wizdom.ai](https://www.wizdom.ai)
-
+* [Cradle](https://cradle.bio). (Proteins design).
 
 #### General Writing Assistants
 
@@ -94,25 +101,20 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Notion.so](https://www.notion.so/product)
 * [Rytr](https://rytr.me)
 
-#### AI Generated Presentation Templates
+#### AI-Generated Presentation Templates
 
 * [SlidesPilot](https://www.slidespilot.com/)
 
 #### Code assistants
 
 * [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
-* Included in [Bard](https://bard.google.com/). Google.
+* Included in [Gemini](https://gemini.google.com/app). Google.
 * Included in [GPT 3.5](https://chat.openai.com/) | [GPT 4.0](https://openai.com/product/gpt-4). OpenAI.
 * Included in [Claude](https://claude.ai/login). Anthropic.
 * [Code Whisperer](https://aws.amazon.com/codewhisperer/). Amazon. 
 * [CoPilot X](https://github.com/features/preview/copilot-x). Github.
 * [Ghostwriter](https://replit.com/site/ghostwriter). Replit.
 * [Tabnine](https://www.tabnine.com/)
-
-#### Web browsers tab managers
-
-* [One-Tab](https://www.one-tab.com/)
-* [Workona](https://workona.com/)
 
 #### AI Tools
 
@@ -180,7 +182,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [AI Literacy in the Age of ChatGPT](https://libguides.library.arizona.edu/ai-literacy-instructors/intro). University of Arizona Libraries. 
 * [Generative AI](https://libguides.library.arizona.edu/learn-tutorials/specific-subjects). University of Arizona Libraries. 
 * [Generative AI Hub](https://www.ucl.ac.uk/teaching-learning/generative-ai-hub). University College London.
-* [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig,University of Arizona.
+* [How I use generative AI in my work](https://nicolehennig.com/how-i-use-generative-ai-in-my-work/). Nicole Hennig, University of Arizona.
 * [Practical AI for Teachers and Students](https://youtube.com/playlist?list=PLwRdpYzPkkn302_rL5RrXvQE8j0jLP02j&si=M-EGJHfZMUXSa-qD). Mollick, Ethan R. and Mollick, Lilach.
 * [Using ChatGPT/Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education). Data Science Institute, University of Arizona.
 
@@ -209,7 +211,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 11/30/2023 (C. Lizárraga)
+Last update: 02/22/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
