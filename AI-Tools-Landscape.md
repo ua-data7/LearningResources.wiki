@@ -22,9 +22,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ***
 
-### Popular
+## Popular
 
-#### General AI Chat bots
+### General AI Chat bots
 
 * [Anthropic's Claude](https://claude.ai/login). 
 * [Microsoft Copilot](https://www.microsoft.com/en-us/bing?ep=140&form=MA13LX&es=31).
@@ -38,12 +38,12 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [YouChat](https://you.com/)
 * [ChatSonic](https://writesonic.com/chat)
 
-#### GenerativeAI as Chrome Extensions
+### GenerativeAI as Chrome Extensions
 
 * [Google Search Labs - Generative](https://labs.google.com/search/experiments?authuser=0&source=smp.23q2USLabs.29&is=ag)
 
 
-#### Text-to-image
+### Text-to-image
 
 * [DALL-E 3.0](https://openai.com/dall-e-3). OpenAI.
 * [Deep Dream Generator](https://deepdreamgenerator.com)
@@ -53,22 +53,22 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Midjourney](https://midjourney.com/)(via Discord channel)
 * [StableDiffusion](https://stablediffusionweb.com/) 
 
-#### Text-to-video
+### Text-to-video
 
 * [Runway](https://runwayml.com/)
 * [Fliki](https://fliki.ai/)
 * [Wonder](https://www.wonder-ai.com/)
 
-#### Image processing
+### Image processing
 
 * [Segment Anything](https://segment-anything.com). Facebook.
 
-#### Text-to-audio
+### Text-to-audio
 
 * [Eleven Labs](https://elevenlabs.io)
 * [Murf AI](https://murf.ai/)
 
-#### AI Knowledge Discovery / Research Assistants
+### AI Knowledge Discovery / Research Assistants
 
 * [chatPDF](https://www.chatpdf.com/)
 
@@ -94,18 +94,18 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Wizdom.ai](https://www.wizdom.ai)
 * [Cradle](https://cradle.bio). (Proteins design).
 
-#### General Writing Assistants
+### General Writing Assistants
 
 * [Jasper](https://www.jasper.ai/)
 * [Lex](https://lex.page)
 * [Notion.so](https://www.notion.so/product)
 * [Rytr](https://rytr.me)
 
-#### AI-Generated Presentation Templates
+### AI-Generated Presentation Templates
 
 * [SlidesPilot](https://www.slidespilot.com/)
 
-#### Code assistants
+### Code assistants
 
 * [AlphaCode](https://alphacode.deepmind.com/). DeepMind.
 * Included in [Gemini](https://gemini.google.com/app). Google.
@@ -116,7 +116,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [Ghostwriter](https://replit.com/site/ghostwriter). Replit.
 * [Tabnine](https://www.tabnine.com/)
 
-#### AI Tools
+### AI Tools
 
 * [AI Tools Database](https://latecheckout.notion.site/eb41766a528a48c595dce5a0594056a0). An extended list of Tools.
 * [Chat with Open Language Models](https://chat.lmsys.org). ([Vicuna](https://vicuna.lmsys.org), 
@@ -134,9 +134,9 @@ These are just a few of the many AI Tools innovations that are happening today. 
 
 ***
 
-### LLM Applications Materials 
+## LLM Applications Materials 
 
-#### Educators Team, Data Science Institute, University of Arizona. 
+### Educators Team, Data Science Institute, University of Arizona. 
 
 * [GPT 101. Prompt Engineering & AI Application deployment](https://ua-data7.github.io/introllms/). 
 * [Introduction to Large Language Models](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs). 
