@@ -18,6 +18,7 @@
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
 * [Big Data and AI Strategies](https://www.cfasociety.org/cleveland/Lists/Events%20Calendar/Attachments/1045/BIG-Data_AI-JPMmay2017.pdf). Marco Kolanovic, Rajesh T. Krishnamachari. JPMorgan Chase & Co.
+* [Cluster Analysis, 5th. Edition](https://cicerocq.files.wordpress.com/2019/05/cluster-analysis_5ed_everitt.pdf). Brian S. Everitt,  Sabine Landau,  Morven Leese, and Daniel Stahl
 * [CS229: Machine Learning](https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf). Andrew Ng, Tengyu Ma. Stanford University.  
 * [Concise Machine Learning](https://people.eecs.berkeley.edu/~jrs/papers/machlearn.pdf). Jonathan Richard Shewchuk, UC Berkeley.
 * [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
@@ -112,4 +113,4 @@
 ***
 
 
-Updated: 01/23/2024 (C. Lizarraga)
+Updated: 02/29/2024 (C. Lizarraga)
