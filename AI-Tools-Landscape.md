@@ -156,6 +156,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 * [Learn Prompting](https://learnprompting.org/docs/intro) 
 * [Openai Cookbook](https://github.com/openai/openai-cookbook)
 * [Practical Prompt Engineering](https://cameronrwolfe.substack.com/p/practical-prompt-engineering-part). Cameron Wolfe. 
+* [Primers: Prompt Engineering](https://aman.ai/primers/ai/prompt-engineering/). Aman.ai.
 * [Prompt Engineering Guide](https://www.promptingguide.ai)
 * [ChatGPT Cheat Sheet](https://www.kdnuggets.com/publications/sheets/ChatGPT_Cheatsheet_Costa.pdf). Neural Magic. 
 * [The Prompt's The Thing: An Essential Guide To Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
