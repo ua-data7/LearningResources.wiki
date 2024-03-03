@@ -14,26 +14,27 @@ There are many AI Tools innovations, but some of the most notable include:
 
 * [Deep learning](https://en.wikipedia.org/wiki/Deep_learning): Deep learning is a type of [machine learning](https://en.wikipedia.org/wiki/Machine_learning) that uses [artificial neural networks](https://en.wikipedia.org/wiki/Neural_network) to learn from data. Deep learning has been used to achieve state-of-the-art results in a variety of tasks, including [image recognition](https://en.wikipedia.org/wiki/Computer_vision), [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing), and [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition).
 * [Generative adversarial networks (GANs)](https://en.wikipedia.org/wiki/Generative_adversarial_network): GANs are a type of deep learning model that can be used to generate realistic images, text, and other data. GANs have been used to create realistic images of people and objects that do not exist, to generate realistic text, and to generate music.
-* [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning): Reinforcement learning is a type of machine learning that allows agents to learn how to behave in an environment by trial and error. Reinforcement learning has been used to train agents to play games, to control robots, and to make decisions in complex environments.
-* [Self-supervised learning](https://en.wikipedia.org/wiki/Self-supervised_learning): Self-supervised learning is a type of machine learning that allows agents to learn from unlabeled data. Self-supervised learning has been used to train agents to recognize objects in images, to translate languages, and to answer questions.
+* [Reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning): Reinforcement learning is a type of machine learning that allows agents to learn how to behave in an environment by trial and error. Reinforcement learning has been used to train agents to play games, control robots, and make decisions in complex environments.
+* [Self-supervised learning](https://en.wikipedia.org/wiki/Self-supervised_learning): Self-supervised learning is a type of machine learning that allows agents to learn from unlabeled data. Self-supervised learning has been used to train agents to recognize objects in images, translate languages, and answer questions.
 * [Explainable AI (XAI)](https://en.wikipedia.org/wiki/Explainable_artificial_intelligence): XAI is a field of research that focuses on developing AI systems that are explainable to humans. XAI is important because it can help humans to understand how AI systems work and to trust the decisions that they make.
 
-These are just a few of the many AI Tools innovations that are happening today. As AI continues to develop, we can expect to see even more innovative AI tools that will change the way we live and work.
+These are just a few of the many AI tool innovations that are happening today. As AI continues to develop, we can expect to see even more innovative AI tools that will change the way we live and work.
 
 ***
 
 ## Popular
 
-### General AI Chat bots
+### General AI Chatbots
 
-* [Anthropic's Claude](https://claude.ai/login). 
-* [Microsoft Copilot](https://www.microsoft.com/en-us/bing?ep=140&form=MA13LX&es=31).
-* [Google Gemini](https://gemini.google.com/app). 
 * [chatGPT 3.5](https://chat.openai.com/) | [chatGPT 4.0](https://openai.com/product/gpt-4). OpenAI.
+* [Claude](https://claude.ai/login). Anthropic. 
+* [Copilot](https://www.microsoft.com/en-us/bing?ep=140&form=MA13LX&es=31). Microsoft.
+* [Gemini](https://gemini.google.com/app). Google.
+* [Le Chat](https://mistral.ai/). Mistral.
 * [Perplexity.ai](https://www.perplexity.ai/). (Try Perplexity Labs to play with different LLM)
 * [Poe](https://poe.com/). (Offers a wide collection of bots).
 
-**other options**
+**Other options**
 
 * [YouChat](https://you.com/)
 * [ChatSonic](https://writesonic.com/chat)
@@ -160,7 +161,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 * [The Prompt's The Thing: An Essential Guide To Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 
 
-### Github Awesome Repositories
+### GitHub Awesome Repositories
 
 * [Awesome ChatGPT/Bard Prompts](https://github.com/f/awesome-chatgpt-prompts)
 * [Computational Biology](https://github.com/csbl-br/awesome-compbio-chatgpt)
@@ -211,7 +212,7 @@ These are just a few of the many AI Tools innovations that are happening today. 
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 02/22/2024 (C. Lizárraga)
+Last update: 03/03/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
