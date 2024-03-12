@@ -36,9 +36,10 @@
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
 * [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman.
 * [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver, and Yordan Zaykov.
+* [Network Science](http://networksciencebook.com/). Albert-László Barabási.
 * [Notes on Data Science & Machine Learning](https://chrisalbon.com). Chris Albon.
 * [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/). Christopher Bishop. 
-* [Patterns, Predictions, and Actions. A history about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
+* [Patterns, Predictions, and Actions. A History about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
 * [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html). Kevin P. Murphy.
 * [Probabilistic Machine Learning: Advanced Topics](https://probml.github.io/pml-book/book2.html). Kevin P. Murphy.
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
