@@ -192,6 +192,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 
 *** 
 
+* [10 AI Tools for Researchers](https://www.educatorstechnology.com/2024/04/ai-tools-for-researchers.html). Med Kharbach. 
 * [AI Toolkit for Educators](https://www.ai4t.eu/wp-content/uploads/2023/10/AI-Toolkit-for-Educators_v2_def_for_now.pdf). Stella Lee. 
 * [Artificial Intelligence and the Future of Teaching and Learning. Insights and Recommendations](https://tech.ed.gov/files/2023/05/ai-future-of-teaching-and-learning-report.pdf). Office of Educational Technology. May, 2023. 
 * [Assigning AI: Seven Ways of Using AI in Class](https://www.oneusefulthing.org/p/assigning-ai-seven-ways-of-using). Ethan Mollick. Jun, 2023.
@@ -215,7 +216,7 @@ These are just a few of the many AI tool innovations that are happening today. A
 ***
 
 Created: 04/18/2023 (C. Lizárraga); 
-Last update: 03/03/2024 (C. Lizárraga)
+Last update: 04/09/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
