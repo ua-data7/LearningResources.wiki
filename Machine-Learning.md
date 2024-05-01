@@ -57,6 +57,7 @@
 
 #### Deep Learning
 
+* [Alice’s Adventures in a differentiable wonderland](https://www.sscardapane.it/alice-book#book-alices-adventures-in-a-differentiable-wonderland). A Primer on designing neural networks. Simone Scardapane.
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
 * [Deep Learning. Foundations and Concepts](https://issuu.com/cmb321/docs/deep_learning_ebook). Christopher M. Bishop, Hugh Bishop. 
 * [Deep Learning for Natural Language Processing: A Gentle Introduction](https://clulab.org/gentlenlp/text.html). Mihai Surdeanu and Marco A. Valenzuela-Escárcega.
