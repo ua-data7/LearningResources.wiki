@@ -82,8 +82,10 @@
 
 ### Open Courses
 
+* [AI Watchlist](https://aman.ai/watch/). Distilled AI. 
 * [Applications of Deep Neural Networks](https://github.com/jeffheaton/app_deep_learning). T81 558, Jeff Heaton. Washington University in Saint Louis.
 * [Applied Machine Learning](https://cornelltech.github.io/cs5785-fall-2019/). 2019 Fall CS5785 Cornell Tech. 
+* [Distilled AI](https://aman.ai/). Courses, Primers, Research, Coding, Lists. 
 * [Full Stack Machine Learning](https://fullstackdeeplearning.com/). Full Stack Deep Learning. 
 * [Introduction to Deep Learning](https://cds.nyu.edu/deep-learning/). Yann LeCun, NYU. 
 * [Google Machine Learning Education](https://developers.google.com/machine-learning). Foundational courses by Google.
@@ -116,4 +118,4 @@
 ***
 
 
-Updated: 03/11/2024 (C. Lizarraga)
+Updated: 05/09/2024 (C. Lizarraga)
