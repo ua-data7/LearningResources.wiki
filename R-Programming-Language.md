@@ -43,7 +43,7 @@ A small set of available resources.
 * [Statistical Inference via Data Science. A ModernDive into R and the Tidyverse](https://moderndive.com). Chester Ismay and Albert Y. Kim. 
 * [Solutions to ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book-solutions-3ed.netlify.app/index.html). Howard Baek.
 * [Text Mining with R](https://www.tidytextmining.com). Julia Silge and David Robinson.
-
+* [Visualize This (2ed)](https://book.flowingdata.com/). Nathan Yau.
 ***
 
 ### RStudio 
@@ -63,4 +63,4 @@ A small set of available resources.
 
 ***
 
-Updated: 09/05/2023 (C. Lizarraga)
+Updated: 06/29/2024 (C. Lizarraga)
