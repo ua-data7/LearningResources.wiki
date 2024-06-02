@@ -22,19 +22,19 @@ Here you will find a collection of digital resources for helping to learn about 
 * [Probability & Statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
 * [Time Series Analysis & Forecasting](https://github.com/ua-data7/LearningResources/wiki/Time-Series-Analysis-and-Forecasting)
 * [Open Science & Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
-* [AI Tools Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
+* [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 
 ***
 
 ### Training Workshops & Events
 
 * [UA Data Science Institute Events Calendar](https://datascience.arizona.edu/calendar)
-* [UA Data Science Trainings](https://workshops-uad7.github.io/)
+* [UA Data Science Trainings](https://ua-datalab.github.io/)
 
 ***
 
 Created: 01/22/2022 (C. Lizárraga); 
-Last update: 08/08/2023 (C. Lizárraga)
+Last update: 06/02/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
