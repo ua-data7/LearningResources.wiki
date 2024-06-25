@@ -22,11 +22,13 @@
 * [CS229: Machine Learning](https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf). Andrew Ng, Tengyu Ma. Stanford University.  
 * [Concise Machine Learning](https://people.eecs.berkeley.edu/~jrs/papers/machlearn.pdf). Jonathan Richard Shewchuk, UC Berkeley.
 * [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
+* [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/). 2nd. ed.  Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar.
 * [Introduction to Machine Learning](https://alex.smola.org/drafts/thebook.pdf). Alex Smola and S.V.N. Vishwanathan.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
 * [Intuitive Machine Learning](https://github.com/VincentGranville/Machine-Learning). Vincent Granville. 
+* [Machine Learning Engineering](https://www.mlebook.com/wiki/doku.php). Andriy Burkov.
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine Learning in Action](https://www.manning.com/books/machine-learning-in-action).Peter Harrington. 
 * [Machine Learning with PyTorch and Scikit-Learn Book](https://github.com/rasbt/machine-learning-book). Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili.
@@ -46,11 +48,14 @@
 * [Python Machine Learning. Machine Learning and Deep Learning with Python, scikit-learn and Tensorflow 2](https://github.com/rasbt/python-machine-learning-book-3rd-edition). Sebastian Raschka and Vahid Mirkalili.
 * [Python Machine Learning Book Code Repository](https://github.com/rasbt/python-machine-learning-book). Sebastian Raschka. 
 * [Python Machine Learning By Example 3rd. Ed., Book Code Repository](https://github.com/PacktPublishing/Python-Machine-Learning-By-Example-Third-Edition). Yuxi (Hayden) Liu. 
+* [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html). 2nd. ed. Richard S. Sutton and Andrew G. Barto.
 * [Rules of Machine Learning: Best Practices for ML Engineering](https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf). Martin Zinkevich. 
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
+*  [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) (3rd ed. draft). Dan Jurafsky and James H. Martin.
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [Text Mining with R](https://www.tidytextmining.com/index.html). Julia Silge and David Robinson.
 * [The Elements of Statistical Learning. Data Mining, Inference, and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani, and Jerome Friedman.
+* [The Hundred-Page Machine Learning Book](https://themlbook.com/wiki/doku.php). Andriy Burkov. 
 * [The Illustrated Machine Learning Website](https://illustrated-machine-learning.github.io/index.html). Francesco di Salvo, Mateo Bernabito, Simone Raponi.
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). Shai Shalev-Shwartz and Shai Ben-David.
 
