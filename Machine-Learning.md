@@ -42,6 +42,7 @@
 * [Notes on Data Science & Machine Learning](https://chrisalbon.com). Chris Albon.
 * [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/). Christopher Bishop. 
 * [Patterns, Predictions, and Actions. A History about Machine Learning](https://mlstory.org/). Morris Hardt and Benjamin Recht.
+* [Practical Machine Learning with PyTorch](https://jose.theoj.org/papers/10.21105/jose.00239). Atkinson, & Denholm. Journal of Open Source Education, 7(76), 239. |[Code](https://github.com/Cambridge-ICCS/practical-ml-with-pytorch?tab=readme-ov-file).
 * [Probabilistic Machine Learning: An Introduction](https://probml.github.io/pml-book/book1.html). Kevin P. Murphy.
 * [Probabilistic Machine Learning: Advanced Topics](https://probml.github.io/pml-book/book2.html). Kevin P. Murphy.
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Jake VanderPlas.
@@ -123,4 +124,4 @@
 ***
 
 
-Updated: 05/09/2024 (C. Lizarraga)
+Updated: 06/27/2024 (C. Lizarraga)
