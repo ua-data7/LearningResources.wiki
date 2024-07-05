@@ -59,6 +59,7 @@
 * [The Hundred-Page Machine Learning Book](https://themlbook.com/wiki/doku.php). Andriy Burkov. 
 * [The Illustrated Machine Learning Website](https://illustrated-machine-learning.github.io/index.html). Francesco di Salvo, Mateo Bernabito, Simone Raponi.
 * [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/w~shais/UnderstandingMachineLearning/index.html). Shai Shalev-Shwartz and Shai Ben-David.
+* [Unraveling Principal Component Analysis](https://peterbloem.nl/publications/unraveling-pca). Peter Bloem.
 
 
 #### Deep Learning
@@ -124,4 +125,4 @@
 ***
 
 
-Updated: 06/27/2024 (C. Lizarraga)
+Updated: 07/04/2024 (C. Lizarraga)
