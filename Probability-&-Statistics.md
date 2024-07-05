@@ -19,6 +19,7 @@ A list of some available resources.
 * [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
 * [Introduction to Mathematical Statistics, 8 ed.](https://minerva.it.manchester.ac.uk/~saralees/statbook2.pdf). Rober V. Hogg, Joseph W. McKean, Allen T. Craig.
 * [Introduction to Modern Statistics, 2nd. Ed.](https://openintro-ims2.netlify.app/) | [1st. Ed.](https://openintro-ims.netlify.app).  Mine Çetinkaya-Rundel and Johanna Hardin, OpenIntro.org
+* [Introduction to Probability for Computing](https://www.cs.cmu.edu/~harchol/Probability/book.html). Mor Harchol-Balter.
 * [Introduction to Probability for Data Science](https://probability4datascience.com/index.html). Stanley H. Chan.
 * [Introduction to Probability, 2ed.](https://drive.google.com/file/d/1VmkAAGOYCTORq1wxSQqy255qLJjTNvBI/view) Joseph K.  Blitzstein, Jessica Hwang. 
 * [Modern Statistics for Modern Biology](https://www.huber.embl.de/msmb/). Susan Holmes, Wolfang Huber. 
@@ -41,5 +42,5 @@ A list of some available resources.
 
 ***
 
-Updated: 11/16/2023 (C. Lizárraga)
+Updated: 07/04/2024 (C. Lizárraga)
 
