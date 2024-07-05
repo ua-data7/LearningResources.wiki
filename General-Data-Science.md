@@ -29,7 +29,8 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 * [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft, and Ravindran Kannan.
 * [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/). Claus O. Wilke.
-* [Geographic Data Science with R: Visualizing and Analyzing Environmental Change](https://bookdown.org/mcwimberly/gdswr-book/?utm_source=substack&utm_medium=email). Michael C. Wimberly. 
+* [Geographic Data Science with R: Visualizing and Analyzing Environmental Change](https://bookdown.org/mcwimberly/gdswr-book/). Michael C. Wimberly. 
+* [Geographic Data Science with Python](https://geographicdata.science/book/intro.html).  Sergio J. Rey, Dani Arribas-Bel, Levi J. Wolf.
 * [Linear Algebra for Data Science](https://shainarace.github.io/LinearAlgebra/index.html). Shaina Race Bennett.
 * [Mathematics for Computer Science](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf). Eric Lehman, Tom Leighton, and Albert Meyer. 
 * [The Fourth Paradigm. Data-Intensive Data Discovery](https://www.microsoft.com/en-us/research/wp-content/uploads/2009/10/Fourth_Paradigm.pdf). Eds. Tony Hey, Stewart Tansley, and Kristin Tolle. Microsoft, 2009.
@@ -48,4 +49,4 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 
 ***
 
-Updated: 03/21/2024 (C. Lizarraga)
+Updated: 07/04/2024 (C. Lizarraga)
