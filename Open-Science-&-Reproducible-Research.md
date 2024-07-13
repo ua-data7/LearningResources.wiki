@@ -28,6 +28,7 @@ A small list of available resources.
 
 * [Automated Research Workflows for Accelerated Discovery](https://nap.nationalacademies.org/catalog/26532/automated-research-workflows-for-accelerated-discovery-closing-the-knowledge-discovery). National Academy of Sciences. 
 * [Awesome Open Science](https://tyson-swetnam.github.io/awesome-open-science/). Cyverse.
+* [Building reproducible analytical pipelines with R](https://raps-with-r.dev). Bruno Rodrigues. 
 * [Challenges in irreproducible research](https://www.nature.com/collections/prbfkwmwvz). (2018) Nature.
 * [Data Science Cookie Cutter Template](https://github.com/khuyentran1401/data-science-template/tree/prefect-poetry).
 * [Data Management Plans: Implications for Automated Analyses](https://datascience.codata.org/articles/10.5334/dsj-2023-002). Ngoc-Minh Pham, Heather Moulaison-Sandy, Bradley Wade Bishop, Hannah Gunderman.
@@ -93,5 +94,5 @@ A small list of available resources.
 
 ***
 
-Updated: 01/08/2024. (C. Lizarraga)
+Updated: 07/12/2024. (C. Lizarraga)
 
