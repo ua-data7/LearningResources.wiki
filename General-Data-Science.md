@@ -25,6 +25,7 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 * [Data Science. Concepts and Practice](https://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf). 2nd. Ed. Vijay Kotu and Bal Deshpande.
 * [Data Science: Theories, Models, Algorithms, and Analytics](https://srdas.github.io/Papers/DSA_Book.pdf). S.R. Das.  
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
+* [Data Science in Education using R, 2nd. Ed.](https://datascienceineducation.com). Ryan A. Estrellado, Emily A. Freer, Joshua M. Rosenberg, and Isabella C. Velásquez.
 * [Democratizing Innovation](https://web.mit.edu/evhippel/www/books/DI/DemocInn.pdf). Erik von Hippel. MIT Press, 2005.
 * [Data Visualization. A practical introduction](https://socviz.co/index.html). Kieran Healy. 
 * [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book%20no%20so;utions%20March%202019.pdf). Avrim Blum, John Hopcroft, and Ravindran Kannan.
@@ -49,4 +50,4 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 
 ***
 
-Updated: 07/04/2024 (C. Lizarraga)
+Updated: 07/12/2024 (C. Lizarraga)
