@@ -77,6 +77,7 @@
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
 * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html). Michael Nielsen.
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
+* [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html). N. Thuerey, P. Holl, M. Mueller, P. Schnell, F. Trost, K. Um. 
 * [Reinforcement Learning. An introduction. 2nd. Ed.](http://www.incompleteideas.net/book/RLbook2020.pdf) ( [Lisp code](http://incompleteideas.net/book/code/code2nd.html) | [Python code](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | [References.](https://drive.google.com/drive/folders/1V9jAShWpccLvByv5S1DuOzo6GVvzd4LV)).  Richard S. Sutton, Andrew G. Barto.
 * [Speech and Language Processing. An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
 * [The Little Book of Deep Learning](https://fleuret.org/francois/lbdl.html). François Fleuret. 
@@ -125,4 +126,4 @@
 ***
 
 
-Updated: 07/04/2024 (C. Lizarraga)
+Updated: 07/12/2024 (C. Lizarraga)
