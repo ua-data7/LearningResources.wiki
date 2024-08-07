@@ -41,6 +41,11 @@
 
 ***
 
+### Online courses
+
+* [AI Python for Beginners](https://www.deeplearning.ai/short-courses/ai-python-for-beginners/). Deeplearning.AI
+
+
 ### Python Cheat Sheets.
 
 * [Python 3 Cheat Sheet](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
@@ -53,4 +58,4 @@
 ***
 
 
-Updated: 03/30/2023 (C. Lizarraga)
+Updated: 08/07/2024 (C. Lizárraga)
