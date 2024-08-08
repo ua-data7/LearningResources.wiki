@@ -102,6 +102,14 @@
 * [Reinforcement Learning Course](https://www.davidsilver.uk/teaching/). David Silver.
 * [MIT 6.S191: Introduction to Deep Learning](http://introtodeeplearning.com/). Alexander Amini. 
 
+**Microsoft AI lessons**
+
+* [Data Science for beginners](https://github.com/microsoft/Data-Science-For-Beginners)
+* [AI for beginners](https://github.com/microsoft/ai-for-beginners)
+* [Machine Learning for beginners](https://github.com/microsoft/ML-For-Beginners/tree/main)
+* [Generative AI for beginners](https://github.com/microsoft/generative-ai-for-beginners/tree/main)
+
+
 ***
 
 ### PyTorch
