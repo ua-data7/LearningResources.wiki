@@ -50,6 +50,10 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 * [The Four Pillars of Research Software Engineering](https://ieeexplore.ieee.org/document/8994167). J. Cohen, D. S. Katz, M. Barker, N. Chue Hong, R. Haines and C. Jay.
 * [Towards Sustainable Research Software](https://zenodo.org/record/6607396#.Y-E_K-zML0r). Daniel S. Kats. 
 
+**Microsoft Courses**
+
+* [Data Science for beginners](https://github.com/microsoft/Data-Science-For-Beginners)
+
 ***
 
 Updated: 07/29/2024 (C. Lizarraga)
