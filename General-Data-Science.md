@@ -54,6 +54,10 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 
 * [Data Science for beginners](https://github.com/microsoft/Data-Science-For-Beginners)
 
+**Recommended DS learning paths**
+
+* [Data Scientist Handbook 2024](https://github.com/andresvourakis/data-scientist-handbook?tab=readme-ov-file). Andres Vourakis. 
+ 
 ***
 
 Updated: 07/29/2024 (C. Lizarraga)
