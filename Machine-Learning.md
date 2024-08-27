@@ -79,10 +79,13 @@
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
 * [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html). N. Thuerey, P. Holl, M. Mueller, P. Schnell, F. Trost, K. Um. 
 * [Reinforcement Learning. An introduction. 2nd. Ed.](http://www.incompleteideas.net/book/RLbook2020.pdf) ( [Lisp code](http://incompleteideas.net/book/code/code2nd.html) | [Python code](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | [References.](https://drive.google.com/drive/folders/1V9jAShWpccLvByv5S1DuOzo6GVvzd4LV)).  Richard S. Sutton, Andrew G. Barto.
-* [Speech and Language Processing. An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition](https://web.stanford.edu/~jurafsky/slp3/ed3book_jan122022.pdf). 3rd. Ed. Daniel Jurafsky, James H. Martin.
+* [Speech and Language Processing. An Introduction to Natural Language Processing,
+Computational Linguistics, and Speech Recognition
+with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel Jurafsky, James H. Martin.
 * [The Engineer's Guide to Deep Learning](https://www.interdb.jp/dl/index.html). Hironobu Suzuki.
 * [The Little Book of Deep Learning](https://fleuret.org/francois/lbdl.html). François Fleuret. 
 * [The Principles of Deep Learning Theory](https://deeplearningtheory.com). Daniel A. Roberts, Sho Yaida, Boris Hanin. Cambridge University Press.
+* [Transformers for Natural Language Processing](https://github.com/Denis2054/Transformers-for-NLP-2nd-Edition). 2nd. Ed. Denis Rothman.
 * [Understanding Deep Learning](https://udlbook.github.io/udlbook/). Simon J.D. Prince. 
 
 
@@ -135,4 +138,4 @@
 ***
 
 
-Updated: 07/12/2024 (C. Lizarraga)
+Updated: 08/26/2024 (C. Lizarraga)
