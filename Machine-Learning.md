@@ -80,6 +80,7 @@
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
 * [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html). N. Thuerey, P. Holl, M. Mueller, P. Schnell, F. Trost, K. Um. 
 * [Reinforcement Learning. An introduction. 2nd. Ed.](http://www.incompleteideas.net/book/RLbook2020.pdf) ( [Lisp code](http://incompleteideas.net/book/code/code2nd.html) | [Python code](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | [References.](https://drive.google.com/drive/folders/1V9jAShWpccLvByv5S1DuOzo6GVvzd4LV)).  Richard S. Sutton, Andrew G. Barto.
+* [SamGeo](https://samgeo.gishub.org). Segment Anything Model for geospatial data. Wu, Q., Osco, L.
 * [Speech and Language Processing. An Introduction to Natural Language Processing,
 Computational Linguistics, and Speech Recognition
 with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel Jurafsky, James H. Martin.
