@@ -72,6 +72,7 @@
 * [Introduction to Reinforcement Learning](https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf). Richard S. Sutton, Andrew G. Barto. 
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory](https://arxiv.org/pdf/2310.20360.pdf). Arnulf Jentzen, Benno Kuckuck and Philippe von Wurstemberger.
+* [Mathematical theory of deep learning](https://arxiv.org/abs/2407.18384). Philipp Petersen, Jakob Zech. arXiv:2407.18384.
 * [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained). DAIR-AI, Democratizing Artificial Intelligence Research, Education, and Technologies. 
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
@@ -138,4 +139,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 08/26/2024 (C. Lizarraga)
+Updated: 09/15/2024 (C. Lizarraga)
