@@ -121,6 +121,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 
 * [PyTorch Tutorials](https://pytorch.org/tutorials/).
 * [Deep Learning Fundamentals (PyTorch Lightning)](https://lightning.ai/pages/courses/deep-learning-fundamentals/). Sebastian Raschka. 
+* [Programming PyTorch for Deep Learning](https://ia801308.us.archive.org/29/items/book1_202402/programming-pytorch-for-deep-learning-creating-and-deploying-deep-learning-applications.pdf). Ian Pointer.
 
 ***
 
@@ -140,4 +141,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 09/15/2024 (C. Lizarraga)
+Updated: 11/18/2024 (C. Lizarraga)
