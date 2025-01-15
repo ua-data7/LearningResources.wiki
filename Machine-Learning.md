@@ -79,6 +79,7 @@
 * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html). Michael Nielsen.
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
 * [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html). N. Thuerey, P. Holl, M. Mueller, P. Schnell, F. Trost, K. Um. 
+* [Programming PyTorch for Deep Learning](https://ia801308.us.archive.org/29/items/book1_202402/programming-pytorch-for-deep-learning-creating-and-deploying-deep-learning-applications.pdf#page=5.09). Creating and Deploying Deep Learning Applications. Ian Pointer. 
 * [Reinforcement Learning. An introduction. 2nd. Ed.](http://www.incompleteideas.net/book/RLbook2020.pdf) ( [Lisp code](http://incompleteideas.net/book/code/code2nd.html) | [Python code](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | [References.](https://drive.google.com/drive/folders/1V9jAShWpccLvByv5S1DuOzo6GVvzd4LV)).  Richard S. Sutton, Andrew G. Barto.
 * [SamGeo](https://samgeo.gishub.org). Segment Anything Model for geospatial data. Wu, Q., Osco, L.
 * [Speech and Language Processing. An Introduction to Natural Language Processing,
