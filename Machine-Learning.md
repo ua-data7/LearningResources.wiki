@@ -113,7 +113,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 * [Data Science for beginners](https://github.com/microsoft/Data-Science-For-Beginners)
 * [AI for beginners](https://github.com/microsoft/ai-for-beginners)
 * [Machine Learning for beginners](https://github.com/microsoft/ML-For-Beginners/tree/main)
-* [Generative Ai for beginners](https://github.com/microsoft/generative-ai-for-beginners/blob/main/README.md)
+* [Generative AI for beginners](https://github.com/microsoft/generative-ai-for-beginners/blob/main/README.md)
 
 ***
 
