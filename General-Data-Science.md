@@ -19,7 +19,7 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 * [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
 * [Applied Data Science](https://columbia-applied-data-science.github.io/appdatasci.pdf). Ian Langmore and Daniel Krasner, Columbia University.
-* [Computer Age Statistical Inference. Algorithms, Evidence and Data Science](https://hastie.su.domains/CASI_files/PDF/casi.pdf). Bradley Efron and Trevor Hastie. Stanford University. 
+* [Computer Age Statistical Inference. Algorithms, Evidence and Data Science](https://moodle2.units.it/pluginfile.php/414741/mod_resource/content/1/casi.pdf). Bradley Efron and Trevor Hastie. Stanford University. 
 * [Cookie Cutter Data Science](https://drivendata.github.io/cookiecutter-data-science/#getting-started). Driven Data. 
 * [Data Management in Large-Scale Education Research](https://datamgmtinedresearch.com/index.html). Crystal Lewis. 
 * [Data Science. Concepts and Practice](https://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf). 2nd. Ed. Vijay Kotu and Bal Deshpande.
