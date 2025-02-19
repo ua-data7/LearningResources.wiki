@@ -16,6 +16,7 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 
 
 * [50 years of Data Science](http://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf). David Donoho.
+* [A Guide for Ethical Data Science](https://rss.org.uk/RSS/media/News-and-publications/Publications/Reports%20and%20guides/A-Guide-for-Ethical-Data-Science-Final-Oct-2019.pdf). Royal Statistical Society.
 * [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/). Jeff Erickson. 
 * [An Introduction to Earth and Environmental Data Science](https://earth-env-data-science.github.io/intro.html). Ryan Abernathey. 
 * [Applied Data Science](https://columbia-applied-data-science.github.io/appdatasci.pdf). Ian Langmore and Daniel Krasner, Columbia University.
