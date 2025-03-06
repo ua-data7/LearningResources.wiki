@@ -15,6 +15,7 @@ A list of some available resources.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
 * [Computer Age Statistical Inference](https://hastie.su.domains/CASI_files/PDF/casi.pdf). Algorithms, Evidence, and Data Science. Bradley Efron, Trevor Hastie.
 * [Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12_toc.pdf). Data Mining, Inference, and Prediction.Trevor Hastie, Robert Tibshirani, Jerome Friedman. 
+* [Forecasting: Principles and Practice (2nd ed)](https://otexts.com/fpp2/). Rob J Hyndman and George Athanasopoulos. OTexts: Melbourne, Australia. 
 * [Forecasting in Economics, Business, Finance, and Beyond](https://www.sas.upenn.edu/~fdiebold/Teaching221/Forecasting.pdf). Francis X. Diebold. The University of Pennsylvania.
 * [Handbook on Statistical Distributions for Experimentalists](http://www.stat.rice.edu/~dobelman/textfiles/DistributionsHandbook.pdf). Christian Walck, University of Stockholm. 
 * [Introduction to Mathematical Statistics, 8 ed.](https://minerva.it.manchester.ac.uk/~saralees/statbook2.pdf). Rober V. Hogg, Joseph W. McKean, Allen T. Craig.
