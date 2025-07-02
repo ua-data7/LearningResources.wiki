@@ -33,6 +33,7 @@
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine Learning in Action](https://www.manning.com/books/machine-learning-in-action).Peter Harrington. 
 * [Machine Learning with PyTorch and Scikit-Learn Book](https://github.com/rasbt/machine-learning-book). Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili.
+* [Machine Learning Visualized](https://ml-visualized.com/index.html). Gavin Hung.
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
 * [Machine Learning Yearning](https://github.com/ajaymache/machine-learning-yearning/blob/master/full%20book/machine-learning-yearning.pdf). Andrew Ng.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
@@ -144,4 +145,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 04/08/2025 (C. Lizarraga)
+Updated: 07/02/2025 (C. Lizarraga)
