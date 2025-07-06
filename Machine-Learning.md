@@ -22,7 +22,7 @@
 * [CS229: Machine Learning](https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf). Andrew Ng, Tengyu Ma. Stanford University.  
 * [Concise Machine Learning](https://people.eecs.berkeley.edu/~jrs/papers/machlearn.pdf). Jonathan Richard Shewchuk, UC Berkeley.
 * [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
-* [Data Science and Machine Learning Mathematical and Statistical Methods](https://people.smp.uq.edu.au/DirkKroese/DSML/DSML.pdf). Dirk P. Kroese, Zdravko I. Botev, Thomas Taimre, Radislav Vaisman. 
+* [Data Science and Machine Learning. Mathematical and Statistical Methods](https://people.smp.uq.edu.au/DirkKroese/DSML/DSML.pdf). Dirk P. Kroese, Zdravko I. Botev, Thomas Taimre, Radislav Vaisman. 
 * [Designing Machine Learning Systems](https://github.com/chiphuyen/dmls-book/blob/main/README.md). Chip Huyen.
 * [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/). 2nd. ed.  Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
