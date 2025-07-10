@@ -6,6 +6,11 @@
 
 ***
 
+### Publications
+
+* [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained?tab=readme-ov-file)
+
+
 ### Online Books.
 
 #### Classical Machine Learning 
@@ -147,4 +152,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 07/06/2025 (C. Lizarraga)
+Updated: 07/10/2025 (C. Lizarraga)
