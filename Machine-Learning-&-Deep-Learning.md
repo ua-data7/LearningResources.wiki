@@ -36,6 +36,7 @@
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
 * [Intuitive Machine Learning](https://github.com/VincentGranville/Machine-Learning). Vincent Granville. 
 * [Machine Learning Engineering](https://www.mlebook.com/wiki/doku.php). Andriy Burkov.
+* [Machine Learning for Developers](https://madewithml.com/#course). Goku Mohandas.
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine Learning in Action](https://www.manning.com/books/machine-learning-in-action).Peter Harrington. 
 * [Machine Learning with PyTorch and Scikit-Learn Book](https://github.com/rasbt/machine-learning-book). Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili.
