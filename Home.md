@@ -18,7 +18,7 @@ Here you will find a collection of digital resources for helping to learn about 
 
 
 * [General Data Science](https://github.com/ua-data7/LearningResources/wiki/General-Data-Science)
-* [Machine Learning](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
+* [Machine Learning & Deep Learning](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
 * [Probability & Statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics)
 * [Time Series Analysis & Forecasting](https://github.com/ua-data7/LearningResources/wiki/Time-Series-Analysis-and-Forecasting)
 * [Open Science & Reproducible Research](https://github.com/ua-data7/LearningResources/wiki/Open-Science-&-Reproducible-Research)
