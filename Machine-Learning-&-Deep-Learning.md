@@ -1,5 +1,5 @@
 
-![Machine Learning](https://github.com/clizarraga-UAD7/Workshops/raw/main/ML_Landscape.png?raw=true)
+![Machine Learning & Deep Learning](https://github.com/clizarraga-UAD7/Workshops/raw/main/ML_Landscape.png?raw=true)
 
 ## Available resources online.
 
@@ -60,7 +60,7 @@
 * [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html). 2nd. ed. Richard S. Sutton and Andrew G. Barto.
 * [Rules of Machine Learning: Best Practices for ML Engineering](https://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf). Martin Zinkevich. 
 * [Scrapbook. Unorganized Notes](https://stephanosterburg.gitbook.io/scrapbook/). Stephan Osterburg. 
-*  [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) (3rd ed. draft). Dan Jurafsky and James H. Martin.
+* [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/) (3rd ed. draft). Dan Jurafsky and James H. Martin.
 * [Statistics and Machine Learning in Python](https://duchesnay.github.io/pystatsml/). Edouard Duchesnay, Tommy Löfstedt, Feki Younes.
 * [Text Mining with R](https://www.tidytextmining.com/index.html). Julia Silge and David Robinson.
 * [The Elements of Statistical Learning. Data Mining, Inference, and Prediction](https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12.pdf). Trevor Hastie, Robert Tibshirani, and Jerome Friedman.
@@ -101,6 +101,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 * [The Principles of Deep Learning Theory](https://deeplearningtheory.com). Daniel A. Roberts, Sho Yaida, Boris Hanin. Cambridge University Press.
 * [Transformers for Natural Language Processing](https://github.com/Denis2054/Transformers-for-NLP-2nd-Edition). 2nd. Ed. Denis Rothman.
 * [Understanding Deep Learning](https://udlbook.github.io/udlbook/). Simon J.D. Prince. 
+* [Zero to Mastery TensorFlow for Deep Learning Book](https://dev.mrdbourke.com/tensorflow-deep-learning/). Daniel Bourke.
 
 
 
