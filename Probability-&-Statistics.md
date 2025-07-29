@@ -11,6 +11,7 @@ A list of some available resources.
 * [Bayesian Methods for Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers). Cameron Davidson-Pilson.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
 * [Bayesian Statistics using Julia and Turing](https://storopoli.github.io/Bayesian-Julia/). José Eduardo Storopoli.
+* [Bayesian Statistics with R](https://pyoflife.com/bayesian-essential-with-r-pdf/). PYOFLIFE.
 * [Beyond Multiple Linear Regression. Applied Generalized Linear Models and Multilevel Models in R](https://bookdown.org/roback/bookdown-BeyondMLR/). Paul Roback and Julie Legler.
 * [Biostatistics](https://bolt.mph.ufl.edu/6050-6052/). University of Florida Open Learning Textbook. 
 * [Computer Age Statistical Inference](https://hastie.su.domains/CASI_files/PDF/casi.pdf). Algorithms, Evidence, and Data Science. Bradley Efron, Trevor Hastie.
