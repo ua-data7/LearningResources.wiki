@@ -79,6 +79,7 @@
 * [Deep Learning. Foundations and Concepts](https://issuu.com/cmb321/docs/deep_learning_ebook). Christopher M. Bishop, Hugh Bishop. 
 * [Deep Learning for Natural Language Processing: A Gentle Introduction](https://clulab.org/gentlenlp/text.html). Mihai Surdeanu and Marco A. Valenzuela-Escárcega.
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
+* [Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models). Jay Alammar and Maarten Grootendorst. 
 * [Introduction to Reinforcement Learning](https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf). Richard S. Sutton, Andrew G. Barto. 
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory](https://arxiv.org/pdf/2310.20360.pdf). Arnulf Jentzen, Benno Kuckuck and Philippe von Wurstemberger.
