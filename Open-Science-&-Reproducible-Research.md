@@ -34,7 +34,8 @@ A small list of available resources.
 * [Data Management Plans: Implications for Automated Analyses](https://datascience.codata.org/articles/10.5334/dsj-2023-002). Ngoc-Minh Pham, Heather Moulaison-Sandy, Bradley Wade Bishop, Hannah Gunderman.
 * [Data management plan scorecard](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.325). Bradley Wade Bishop, Judit Ungvari, Hannah Gunderman, Heather Moulaison-Sandy. 
 * [Data Management Short Course for Scientists](https://commons.esipfed.org/datamanagementshortcourse). ESIP Commons. 
-* [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries. 
+* [Data Management Resources](https://data.library.arizona.edu/data-management). Data Cooperative. University of Arizona Libraries.
+* [Data Skills for Reproducible Research](https://psyteachr.github.io/reprores-v5/). Lisa DeBruine, Dale Barr, Emily Nordmann, Rebecca Lai, David Pharis. 
 * [FOSTER Open Science](https://www.fosteropenscience.eu/resources) Open Science Portal.
 * [Foundational Open Science Skills (FOSS) ](https://foss.cyverse.org/). Cyverse.
 * [GIDA: Global Indigenous Data Allience](https://www.gida-global.org/). Promoting Indigenous Control of Indigenous Data. 
@@ -94,5 +95,5 @@ A small list of available resources.
 
 ***
 
-Updated: 07/12/2024. (C. Lizarraga)
+Updated: 09/18/2025. (C. Lizarraga)
 
