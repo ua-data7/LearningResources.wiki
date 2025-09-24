@@ -23,6 +23,7 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
 * [Computer Age Statistical Inference. Algorithms, Evidence and Data Science](https://moodle2.units.it/pluginfile.php/414741/mod_resource/content/1/casi.pdf). Bradley Efron and Trevor Hastie. Stanford University. 
 * [Cookie Cutter Data Science](https://drivendata.github.io/cookiecutter-data-science/#getting-started). Driven Data. 
 * [Data Management in Large-Scale Education Research](https://datamgmtinedresearch.com/index.html). Crystal Lewis. 
+* [Data Science and Machine Learning. Mathematical and Statistical Methods](https://people.smp.uq.edu.au/DirkKroese/DSML/DSML.pdf). Dirk P. Kroese, Zdravko Botev, Thomas Taimre, Radislav Vaisman.
 * [Data Science. Concepts and Practice](https://asolanki.co.in/wp-content/uploads/2019/04/Data-Science-Concepts-and-Practice-2nd-Edition-3.pdf). 2nd. Ed. Vijay Kotu and Bal Deshpande.
 * [Data Science: Theories, Models, Algorithms, and Analytics](https://srdas.github.io/Papers/DSA_Book.pdf). S.R. Das.  
 * [Data Science for Psychologists](https://bookdown.org/hneth/ds4psy/). Hansjörg Neth.
@@ -61,4 +62,4 @@ ACM Data Science Task Force](https://www.acm.org/binaries/content/assets/educati
  
 ***
 
-Updated: 07/29/2024 (C. Lizarraga)
+Updated: 09/24/2025 (C. Lizarraga)
