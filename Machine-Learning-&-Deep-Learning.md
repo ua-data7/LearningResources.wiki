@@ -145,6 +145,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 
 ### Other
 
+* [Best of Machine Learning with Python](https://github.com/lukasmasuch/best-of-ml-python)
 * [Machine Learning Glossary](https://developers.google.com/machine-learning/glossary/fundamentals)
 * [Machine Learning Glossary ](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5) ([in Github](https://github.com/mdnoorit/letslearnai/blob/master/awesome_machine_learning_visualizations.md)). Mohamed Kedir Noordeen. 
@@ -155,4 +156,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 07/10/2025 (C. Lizarraga)
+Updated: 10/21/2025 (C. Lizarraga)
