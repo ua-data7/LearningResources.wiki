@@ -17,6 +17,7 @@
 * [Full Stack Python](https://www.fullstackpython.com). Matt Makai.
 * [Introduction to Cultural Analytics & Python](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html). Melanie Walsh.
 * [Introduction to Python for Econometrics, Statistics and Data Analysis. 4th Edition](https://www.kevinsheppard.com/files/teaching/python/notes/python_introduction_2020.pdf). Kevin Shepard.
+* [Introduction to Python for Geographic Data Analysis](https://pythongis.org/). Henrikki Tenkanen, Vuokko Heikinheimo & David Whipp.
 * [Introduction to Scientific Computing with Python](https://github.com/jrjohansson/scientific-python-lectures/blob/master/Scientific-Computing-with-Python.pdf). Robert Johansson.
 * [Introduction to Scientific Programming with Python](https://library.oapen.org/bitstream/id/56d27e73-e92a-4398-8198-239be7aacc93/2020_Book_IntroductionToScientificProgra.pdf). Joakim Sundnes. 
 * [IPython Interactive Computing and Visualization Cookbook, Second Edition (2018)](https://github.com/ipython-books/cookbook-2nd). Cyrille Rossant. 
