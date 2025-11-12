@@ -40,6 +40,7 @@
 * [Machine Learning for Developers](https://madewithml.com/#course). Goku Mohandas.
 * [Machine Learning from Scratch. Derivations in Concepts and Code](https://dafriedman97.github.io/mlbook/content/introduction.html). Danny Friedman.
 * [Machine Learning in Action](https://www.manning.com/books/machine-learning-in-action).Peter Harrington. 
+* [Machine Learning Systems](https://www.mlsysbook.ai/). Vijay Janapa Reddi.
 * [Machine Learning with PyTorch and Scikit-Learn Book](https://github.com/rasbt/machine-learning-book). Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili.
 * [Machine Learning Visualized](https://ml-visualized.com/index.html). Gavin Hung.
 * [Machine Learning with TensorFlow.js](https://adnanhashmi.gitbook.io/machine-learning-with-tensorflow-js/). Annan Hashmi.
