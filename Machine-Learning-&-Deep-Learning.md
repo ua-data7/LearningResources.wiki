@@ -20,7 +20,9 @@
 * [A Comprehensive Guide to Machine Learning](https://www.eecs189.org/static/resources/comprehensive-guide.pdf). Soroush Nasiriany, Garrett Thomas, William Wang, Alex Yang, UC Berkeley.
 * [A course in Machine Learning](http://ciml.info/). Hal Daumé III. 
 * [Algorithms for Artificial Intelligence](https://web.stanford.edu/~mossr/pdf/alg4ai.pdf). Robert J. Moss, Stanford.
+* [Algorithms for Optimization](https://algorithmsbook.com/optimization/]. Mykel J. Kochenderfer, Tim A. Wheeler. MIT Press.
 * [Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
+* [Algorithms for Validation](https://algorithmsbook.com/validation/). Mykel J. Kochenderfer, Sydney M. Katz, Anthony L. Corso, and Robert Moss.  MIT Press.
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
 * [Big Data and AI Strategies](https://www.cfasociety.org/cleveland/Lists/Events%20Calendar/Attachments/1045/BIG-Data_AI-JPMmay2017.pdf). Marco Kolanovic, Rajesh T. Krishnamachari. JPMorgan Chase & Co.
@@ -30,6 +32,7 @@
 * [Data Clustering. Algorithms and Applications](https://haralick.org/ML/data_clustering.pdf). Charu C. Aggarwal and Chandan K. Reddy Editors.
 * [Data Science and Machine Learning. Mathematical and Statistical Methods](https://people.smp.uq.edu.au/DirkKroese/DSML/DSML.pdf). Dirk P. Kroese, Zdravko I. Botev, Thomas Taimre, Radislav Vaisman. 
 * [Designing Machine Learning Systems](https://github.com/chiphuyen/dmls-book/blob/main/README.md). Chip Huyen.
+* [Fairness and machine learning. Limitations and Opportunities](https://fairmlbook.org/). Solon Barocas, Moritz Hardt, Arvind Narayanan.
 * [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/). 2nd. ed.  Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar.
@@ -77,6 +80,7 @@
 
 #### Deep Learning
 
+* [Agents in the Long Game of AI](https://lnkd.in/gE-CgFTs). Marjorie McShane, Sergei Nirenburg, and Jesse English.
 * [AI Engineering](https://github.com/chiphuyen/aie-book/blob/main/README.md). Chip Huyen.
 * [Alice’s Adventures in a differentiable wonderland](https://www.sscardapane.it/alice-book#book-alices-adventures-in-a-differentiable-wonderland). A Primer on designing neural networks. Simone Scardapane.
 * [Deep Learning](https://www.deeplearningbook.org/). I. Goodfellow, Y. Bengio and A. Courville.
@@ -89,6 +93,7 @@
 * [Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory](https://arxiv.org/pdf/2310.20360.pdf). Arnulf Jentzen, Benno Kuckuck and Philippe von Wurstemberger.
 * [Mathematical theory of deep learning](https://arxiv.org/abs/2407.18384). Philipp Petersen, Jakob Zech. arXiv:2407.18384.
 * [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained). DAIR-AI, Democratizing Artificial Intelligence Research, Education, and Technologies. 
+* [Multi-Agent Reinforcement Learning: Foundations and Modern Approaches](https://marl-book.com/). Stefano V. Albrecht, Filippos Christianos, and Lukas Schäfer.
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
 * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html). Michael Nielsen.
