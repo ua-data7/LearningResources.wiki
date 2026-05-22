@@ -35,7 +35,7 @@
 * [Fairness and machine learning. Limitations and Opportunities](https://fairmlbook.org/). Solon Barocas, Moritz Hardt, Arvind Narayanan.
 * [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/). 2nd. ed.  Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
-* [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar.
+* [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar. 
 * [Introduction to Machine Learning](https://alex.smola.org/drafts/thebook.pdf). Alex Smola and S.V.N. Vishwanathan.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
 * [Intuitive Machine Learning](https://github.com/VincentGranville/Machine-Learning). Vincent Granville. 
