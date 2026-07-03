@@ -35,7 +35,6 @@
 * [Fairness and machine learning. Limitations and Opportunities](https://fairmlbook.org/). Solon Barocas, Moritz Hardt, Arvind Narayanan.
 * [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/). 2nd. ed.  Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
-* [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937). Haggai Roitman.
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar. 
 * [Introduction to Machine Learning](https://alex.smola.org/drafts/thebook.pdf). Alex Smola and S.V.N. Vishwanathan.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
@@ -51,7 +50,6 @@
 * [Machine Learning Yearning](https://github.com/ajaymache/machine-learning-yearning/blob/master/full%20book/machine-learning-yearning.pdf). Andrew Ng.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
-* [Mathematics for Neural Networks](https://arxiv.org/abs/2403.04807). Bart M.N. Smets.
 * [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman.
 * [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver, and Yordan Zaykov.
 * [Network Science](http://networksciencebook.com/). Albert-László Barabási.
@@ -91,10 +89,12 @@
 * [Distributional Reinforcement Learning](https://lnkd.in/gHt5Wiyt). Marc G. Bellemare, Will Dabney, and Mark Rowland.
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
 * [Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models). Jay Alammar and Maarten Grootendorst. 
+* [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937). Haggai Roitman.
 * [Introduction to Reinforcement Learning](https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf). Richard S. Sutton, Andrew G. Barto. 
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory](https://arxiv.org/pdf/2310.20360.pdf). Arnulf Jentzen, Benno Kuckuck and Philippe von Wurstemberger.
 * [Mathematical theory of deep learning](https://arxiv.org/abs/2407.18384). Philipp Petersen, Jakob Zech. arXiv:2407.18384.
+* [Mathematics for Neural Networks](https://arxiv.org/abs/2403.04807). Bart M.N. Smets.
 * [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained). DAIR-AI, Democratizing Artificial Intelligence Research, Education, and Technologies. 
 * [Multi-Agent Reinforcement Learning: Foundations and Modern Approaches](https://marl-book.com/). Stefano V. Albrecht, Filippos Christianos, and Lukas Schäfer.
 * [Natural Language Processing](https://github.com/jacobeisenstein/gt-nlp-class/blob/master/notes/eisenstein-nlp-notes.pdf). Jacob Einsenstein. 
