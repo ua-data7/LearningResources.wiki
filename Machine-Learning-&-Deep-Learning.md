@@ -35,6 +35,7 @@
 * [Fairness and machine learning. Limitations and Opportunities](https://fairmlbook.org/). Solon Barocas, Moritz Hardt, Arvind Narayanan.
 * [Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/). 2nd. ed.  Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
 * [Hands-on in Machine Learning with Scikit-Learn, Keras & Tensorflow, 3rd. Ed.](https://github.com/ageron/handson-ml3), [2nd. Ed.](https://github.com/ageron/handson-ml2) (ML Notebooks). Aurélien Géron.
+* [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937). Haggai Roitman.
 * [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/). A Guide for Making Black Box Models Explainable. Christoph Molnar. 
 * [Introduction to Machine Learning](https://alex.smola.org/drafts/thebook.pdf). Alex Smola and S.V.N. Vishwanathan.
 * [Introduction to Machine Learning with Python](https://github.com/amueller/introduction_to_ml_with_python). Andreas Muller and Sarah Guido.
@@ -50,6 +51,7 @@
 * [Machine Learning Yearning](https://github.com/ajaymache/machine-learning-yearning/blob/master/full%20book/machine-learning-yearning.pdf). Andrew Ng.
 * [Mathematics for Machine Learning](https://mml-book.github.io/). Marc Peter Deisenroth, A. Aldo Faisal, and Cheng Soon Ong.
 * [Mathematics for Machine Learning](https://gwthomas.github.io/docs/math4ml.pdf). Garret Thomas. UC Berkeley.
+* [Mathematics for Neural Networks](https://arxiv.org/abs/2403.04807). Bart M.N. Smets.
 * [Mining of Massive Data](http://www.mmds.org/). Jure Leskovec, Anand Rajaraman, Jeff Ullman.
 * [Model-based Machine Learning](https://www.mbmlbook.com/index.html). [John Winn](http://research.microsoft.com/en-us/people/jwinn/) with Christopher M. Bishop, Thomas Diethe, John Guiver, and Yordan Zaykov.
 * [Network Science](http://networksciencebook.com/). Albert-László Barabási.
@@ -167,4 +169,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 11/02/2025 (C. Lizarraga)
+Updated: 07/03/2026 (C. Lizarraga)
