@@ -90,6 +90,7 @@
 * [Dive into Deep Learning. Interactive deep learning book with code, math, and discussions](https://d2l.ai/index.html). Various authors.
 * [Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models). Jay Alammar and Maarten Grootendorst. 
 * [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937). Haggai Roitman.
+* [Introduction to Graph Neural Networks for Machine Learning Engineers](https://arxiv.org/abs/2412.19419). James H. Tanis, Chris Giannella, Adrian V. Mariano, and Daoud Meerzaman.
 * [Introduction to Reinforcement Learning](https://www.andrew.cmu.edu/course/10-703/textbook/BartoSutton.pdf). Richard S. Sutton, Andrew G. Barto. 
 * [Machine and Deep Learning Compendium](https://mlcompendium.gitbook.io/machine-and-deep-learning-compendium/). Ori Cohen.
 * [Mathematical Introduction to Deep Learning: Methods, Implementations, and Theory](https://arxiv.org/pdf/2310.20360.pdf). Arnulf Jentzen, Benno Kuckuck and Philippe von Wurstemberger.
