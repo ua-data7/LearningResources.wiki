@@ -23,6 +23,7 @@
 * [Algorithms for Optimization](https://algorithmsbook.com/optimization/]. Mykel J. Kochenderfer, Tim A. Wheeler. MIT Press.
 * [Algorithms for Decision Making](https://algorithmsbook.com/#). Mykel J. Kochenderfer, Tim A. Wheeler,and Kyle H. Wra. MIT Press.
 * [Algorithms for Validation](https://algorithmsbook.com/validation/). Mykel J. Kochenderfer, Sydney M. Katz, Anthony L. Corso, and Robert Moss.  MIT Press.
+* [Applied Machine Learning in Python: A Hands-on Guide with Code](https://geostatsguy.github.io/GeostatsPyDemos_Book/intro.html). Pyrcz, M.J., 2024.
 * [Approaching (almost) any Machine Learning Problem](https://github.com/abhishekkrthakur/approachingalmost/blob/master/AAAMLP.pdf). Abhishek Thakur. 
 * [Bayesian Modeling and Computation in Python](https://bayesiancomputationbook.com/welcome.html). Martin Osvaldo A, Kumar Ravin; Lao Junpeng, 2021.
 * [Big Data and AI Strategies](https://www.cfasociety.org/cleveland/Lists/Events%20Calendar/Attachments/1045/BIG-Data_AI-JPMmay2017.pdf). Marco Kolanovic, Rajesh T. Krishnamachari. JPMorgan Chase & Co.
@@ -170,4 +171,4 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/). 3rd. Ed. Daniel
 ***
 
 
-Updated: 07/03/2026 (C. Lizarraga)
+Updated: 07/31/2026 (C. Lizarraga)
