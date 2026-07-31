@@ -7,6 +7,7 @@ A list of some available resources.
 
 * [Advanced Data Analysis from an Elementary Point of View](https://www.huber.embl.de/msmb/). Cosma Rohilla Shalizi. 
 * [An Introduction to Statistical Learning](https://emilhvitfeldt.github.io/ISLR-tidymodels-labs/index.html). Gareth James, Daniela Witten, Trevor Hastie, and Rob Tibshirani.
+* [Applied Geostatistics in Python: a Hands-on Guide with GeostatsPy](https://geostatsguy.github.io/GeostatsPyDemos_Book/intro.html). Pyrcz, M.J., 2024.
 * [A User's Guide to Statistical Inference and Regression](https://mattblackwell.github.io/gov2002-book/). Matthew Blackwell. 
 * [Bayesian Methods for Hackers](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers). Cameron Davidson-Pilson.
 * [Bayesian Optimization](https://bayesoptbook.com/). Roman Garnett.
