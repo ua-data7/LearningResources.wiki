@@ -25,6 +25,11 @@ Here you will find a collection of digital resources for helping to learn about 
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 
 ***
+### AI Assisted Learning
+
+* 🔖 [**ChapterPal**](https://www.chapterpal.com/bookstore)
+
+***
 
 ### Training Workshops & Events
 
@@ -34,7 +39,7 @@ Here you will find a collection of digital resources for helping to learn about 
 ***
 
 Created: 01/22/2022 (C. Lizárraga); 
-Last update: 06/02/2024 (C. Lizárraga)
+Last update: 10/16/2026 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
