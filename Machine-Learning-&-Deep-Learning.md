@@ -103,7 +103,7 @@
 * [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper. 
 * [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html). Michael Nielsen.
 * [Papers with Code](https://paperswithcode.com/): free and open resource with Machine Learning papers, code, datasets, methods and evaluation tables.
-* [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html). N. Thuerey, P. Holl, M. Mueller, P. Schnell, F. Trost, K. Um. 
+* [Physics-based Deep Learning](https://physicsbaseddeeplearning.org/intro.html). N. Thuerey, B. Holzschuh, P. Holl, G. Kohl, M. Lino, Q. Liu, P. Schnell  and F. Trost
 * [Practical Deep Learning for Coders](https://course.fast.ai/) | [Book](https://course.fast.ai/Resources/book.html). Jeremy Howard.
 * [Principles of Deep Learning Theory](https://arxiv.org/abs/2106.10165). Daniel A. Roberts, Sho Yaida, Boris Hanin.
 * [Programming PyTorch for Deep Learning](https://ia801308.us.archive.org/29/items/book1_202402/programming-pytorch-for-deep-learning-creating-and-deploying-deep-learning-applications.pdf#page=5.09). Creating and Deploying Deep Learning Applications. Ian Pointer. 
